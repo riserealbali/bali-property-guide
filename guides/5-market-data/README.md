@@ -1,0 +1,118 @@
+# Market data: prices, land and yields by area
+
+Compare asking prices, land costs and rental figures by area and property type.
+
+- [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md) — The median asking price of a square meter in Bali new builds is Rp 53.3 mn, based on 1,048 unit types in 364 projects in the Rise Real Bali database as of 9 October 2026.
+- [Bali Leasehold in Numbers: Terms of 254 Projects](bali-leasehold-terms-data.md) — The median leasehold term in Bali new builds is 29 years, based on 254 projects in the Rise Real Bali database as of 9 October 2026.
+- [Bali New-Build Yields: What 57 Projects Advertise](bali-advertised-rental-yields.md) — The median rental yield advertised by Bali new builds is 14% a year, across 176 unit types in 57 projects in the Rise Real Bali database as of 9 October 2026.
+- [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](cost-to-build-a-villa-in-bali.md) — Building a villa in Bali costs about Rp 5.5–15 million per m² from Indonesian contractors and Rp 15–44 million per m² from Western-run firms, excluding land (2026 price lists).
+- [Bali New-Build Zoning: Data From 486 Projects](bali-zoning-permits-data.md) — In the Rise Real Bali database as of 9 October 2026, 63% of Bali new builds with a known zone (308 of 486 projects) sit in a tourism or mixed zone and 33% in a residential zone.
+- [Bali Off-Plan: Down Payment, Handover, Management](bali-off-plan-payments-handover-management.md) — In the Rise Real Bali database as of 9 October 2026, the median down payment on a Bali new build is 30% of the price (136 projects); a quarter ask 50% or more.
+- [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md) — The median asking price of a square meter in Canggu new builds is Rp 53.1 mn, from 127 unit types in 60 projects in the Rise Real Bali database as of 13 October 2026.
+- [Uluwatu Property Prices: Data From 79 Projects](uluwatu-property-prices-data.md) — The median asking price per square meter in Uluwatu and Bukit new builds is Rp 58.6 mn, from 255 unit types in 79 projects in the Rise Real Bali database as of 13 October 2026.
+- [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md) — The median asking price per square meter in Ubud new builds is Rp 46.0 mn, from 131 unit types in 59 projects in the Rise Real Bali database as of 13 October 2026.
+- [Business in Indonesia for Foreigners: Where They Invest Beyond Villas](business-in-indonesia-for-foreigners.md) — Foreigners do business in Indonesia through a PT PMA, a foreign-owned company registered in OSS with at least Rp 2.5 bn paid in under rules in force since October 2025.
+- [Pererenan and Seseh Property Prices: 29 Projects](pererenan-seseh-property-prices-data.md) — The median asking price per square meter in Pererenan and Seseh new builds is Rp 58.9 mn, from 62 unit types in 29 projects in the Rise Real Bali database as of 13 October 2026.
+- [Bali vs Turkey Property: Ownership, Yield, Citizenship](bali-vs-turkey-property.md) — Rp 4 billion buys a two-bedroom Canggu villa or roughly 190 m² in Istanbul at the citywide average.
+- [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md) — The median asking price per square meter in Nusa Dua and Sanur new builds is Rp 56.2 mn, from 137 unit types in 30 projects in the Rise Real Bali database as of 13 October 2026.
+- [Bali Property Under Rp 2.65 bn: 321 New-Build Units](bali-property-under-150k-data.md) — 321 of 1,111 new-build unit types in the Rise Real Bali database cost Rp 2.65 bn or less, as of 16 October 2026.
+- [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md) — The median villa in the Rise Real Bali database costs Rp 5.29 bn, the median apartment Rp 2.65 bn.
+- [Bali Ocean View Property: What the View Adds to Price](bali-ocean-view-property-price-data.md) — In the Rise Real Bali database on 16 October 2026, an ocean view adds 8–16% to the price per square meter.
+- [Furnished Property in Bali: Turnkey vs Unfurnished Data](bali-furnished-property-data.md) — In the Rise Real Bali database on 16 October 2026, furnishing is stated for 212 unit types: 99 turnkey, 81 fully furnished and 32 semi-furnished.
+- [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md) — The median Bali villa with a private pool costs Rp 5.08 bn, across 254 unit types in the Rise Real Bali database on 16 October 2026.
+- [Bali Studio Apartment Prices: 100 Studios in Data](bali-studio-apartment-prices-data.md) — A new-build studio in Bali costs a median Rp 2.30 bn, based on 100 studios in the Rise Real Bali database as of 20 October 2026.
+- [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md) — A new-build 3-bedroom villa in Bali costs a median Rp 7.30 bn, based on 138 villas in the Rise Real Bali database as of 20 October 2026.
+- [Bali Townhouse and Penthouse Prices in Data](bali-townhouse-penthouse-prices-data.md) — A new-build townhouse in Bali costs a median Rp 4.99 bn and a penthouse Rp 5.04 bn, per the Rise Real Bali database as of 20 October 2026.
+- [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md) — A completed villa in Bali lists at almost the same rate per m² as an off-plan one: Rp 42.1 mn against Rp 41.2 mn.
+- [How Much Space Does Your Money Buy in Bali? Size by Budget](bali-property-size-for-money-data.md) — Rp 1 bn buys a median 18.8 m² of new-build property in Bali, based on 1,050 unit types in the Rise Real Bali database as of 20 October 2026.
+- [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md) — A new-build apartment in Bali costs a median Rp 2.65 bn, based on 315 apartments in the Rise Real Bali database as of 22 October 2026.
+- [Bali Property for Sale: Prices by Type and Area](bali-property-for-sale-prices.md) — New-build property in Bali costs a median Rp 3.98 bn, based on 1,112 unit types in the Rise Real Bali database as of 22 October 2026.
+- [Completed Villas and Apartments for Sale in Bali: Price Data](bali-completed-property-for-sale-data.md) — A finished villa in Bali costs a median Rp 5.66 bn and a finished apartment Rp 2.82 bn, based on 245 unit types in completed projects in the Rise Real Bali database as of 22 October 2026.
+- [Bali Leasehold Cost per Year: Area Ranking](bali-leasehold-cost-per-year-data.md) — One year of leasehold in Bali costs a median Rp 125 mn: price divided by lease length across 750 unit types in the Rise Real Bali database as of 22 October 2026.
+- [Bali Freehold Property: What's for Sale and Prices](bali-freehold-property-data.md) — Freehold is rare in Bali: 25 of 1,112 unit types in the Rise Real Bali database as of 22 October 2026.
+- [Bali House for Sale: Prices of 2–4 Bedroom Villas by Area](bali-house-for-sale-prices.md) — A two- to four-bedroom house in Bali costs a median Rp 6.02 bn, based on 409 villas in the Rise Real Bali database as of 23 October 2026.
+- [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md) — An ocean view or beach-close apartment in Bali costs a median Rp 2.79 bn, based on 262 units in the Rise Real Bali database as of 23 October 2026.
+- [Beach Distance and Property Prices in Bali](bali-beach-distance-property-prices.md) — In Bali, villa price per m² is almost flat within 2 km of the beach at Rp 46.9 mn.
+- [Bali Off-Plan Handover Dates by Area](bali-handover-dates-by-area.md) — Bali projects under construction are due for handover in a median 9 months, according to developer dates in the Rise Real Bali database as of 23 October 2026.
+- [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md) — A ready villa sold by its owner in Bali costs a median Rp 5.21 bn, based on 303 homes in the Rise Real Bali database as of 23 October 2026.
+- [Bali Villa for Rental Income: What to Buy and What Developers Claim](bali-villa-for-rental-income.md) — Developers advertise a median 13.3% a year on Bali villas, based on 72 villas in the Rise Real Bali database as of 24 October 2026.
+- [Bali Total Cost of Buying: Villa and Apartment Entry Budgets](bali-total-cost-of-buying.md) — The median villa leasehold scenario totals Rp 5.83 bn without included furniture, BPHTB or BPN fees.
+- [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md) — Nusa Dua apartments cost a median Rp 2.48 bn, based on 63 unit types in the Rise Real Bali database as of 24 October 2026.
+- [Bali Tsunami Risk: History, Warnings and Where to Buy](bali-tsunami-risk.md) — Yes, but rarely. The worst recorded wave hit the north coast in 1815 and stood 2 to 3 meters high, and a 1994 wave reached up to 5 meters in the southwest.
+- [Canggu Villas for Sale: Prices, Bedrooms and Lease Terms](canggu-villas-for-sale.md) — Canggu villas cost a median Rp 6.20 bn, based on 59 unit types in the Rise Real Bali database as of 24 October 2026.
+- [Bali Population in 2026: Size, Density and Religion](bali-population.md) — Bali has about 4.3 to 4.5 million residents, depending on the source.
+- [Uluwatu Villas for Sale: Prices, Views and Build Stages](uluwatu-villas-for-sale.md) — Uluwatu villas cost a median Rp 5.13 bn, based on 125 unit types in the Rise Real Bali database as of 24 October 2026.
+- [Ubud Villas for Sale: Prices, Bedrooms and Ready Homes](ubud-villas-for-sale.md) — Ubud villas cost a median Rp 4.96 bn, based on 91 unit types in the Rise Real Bali database as of 24 October 2026.
+- [Bali Land Price Growth by Area: Three- to Ten-Year Series](bali-land-price-growth-by-area.md) — Indo-Terra puts land price growth in premium areas at 200–400% for 2014–2024, in a January 2026 review.
+- [Ubud Land Prices per Are by Micro-Area](ubud-land-prices.md) — Land in central Ubud asks Rp 1.5–2.5 bn per are, according to Indo-Terra in January 2026.
+- [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md) — Land in Uluwatu and Bukit is listed at Rp 0.5–1.5 bn per are, according to Magnum Estate in May 2026.
+- [Tabanan and Kedungu Land Prices: Lower-Cost Entry Points](tabanan-kedungu-land-prices.md) — Brighton's February 2026 review often places land in Tabanan, Nyanyi, and Seseh below Rp 300 mn per are.
+- [Munduk Land Prices per Are, Climate and Building Rules](munduk-land-prices.md) — Land in Munduk asks Rp 15–200 mn per are. The lower end covers estates of at least five hectares; the upper end covers valley-view building plots.
+- [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md) — Land in Lovina's beach area asks Rp 300–400 mn per are, based on Brighton listings from October 2026.
+- [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md) — Brighton's October 2026 asking prices for Amed run from Rp 25 mn per are inland to Rp 450 mn at the beach.
+- [Bali Villa Strategy by Goal: Live, Rent Out or Preserve Capital](bali-villa-strategy-by-goal.md) — For living, completed two- to four-bedroom villas cost a median Rp 5.66 bn; for renting, one- to three-bedroom villas cost Rp 4.94 bn.
+- [Bali Land Size per Villa: 1–4 Bedrooms and a Pool](bali-land-size-per-villa.md) — Rise Real Bali's catalog snapshot on 24 October 2026 puts median plots at 100 m² for one bedroom, 140 m² for two, 248 m² for three, and 420 m² for four bedrooms.
+- [Bali Beachfront Land: 100 m Setback and Building Rules](bali-beachfront-land-setback-rules.md) — Bali's coastal strip must be at least 100 m wide, measured inland from the highest tide point.
+- [One Large Villa or Two Small Villas in Bali for the Same Money](one-large-villa-or-two-small-bali.md) — Two median two-bedroom villas cost Rp 9.98 bn, compared with Rp 14.16 bn for one four-plus-bedroom villa.
+- [Gianyar Coast: Keramas, Saba and Lebih Land Prices](gianyar-coast-keramas-saba-guide.md) — Keramas land asks Rp 150–950 mn per are in Brighton's October overview.
+- [Tanah Lot and Kaba-Kaba: Land and Roads Near Nuanu](tanah-lot-kaba-kaba-area-guide.md) — Kaba-Kaba freehold starts at Rp 385 mn per are. Leasehold costs Rp 10–13.5 mn per are per year, based on October DotProperty listings and a Betterplace overview.
+- [Northern Ubud: Tegallalang and Payangan Land Prices](north-ubud-tegallalang-payangan.md) — Bektu starts Payangan land at Rp 50 mn per are, while Brighton starts at Rp 250 mn.
+- [West Bali: Balian and Medewi Surf, Roads and Land Prices](west-bali-balian-medewi-guide.md) — Beachfront land in Balian is offered at Rp 500 mn to Rp 1 bn per are in a 2025 Bali Home Immo overview.
+- [Bedugul Highlands: Climate, Roads and Lake Beratan Land](bedugul-highlands-guide.md) — An undated Brighton overview offers Bedugul villa plots at Rp 150 mn to Rp 300 mn per are.
+- [Bali Rice-Field View Villas: Prices and Land Checks](bali-rice-field-view-villas-price.md) — The Rise Real Bali catalog has 15 properties marked with rice-field views.
+- [Where Bali's New Construction Is Going: Area Shares](bali-emerging-areas-new-projects.md) — Among projects in the 2026 cohort, Bukit holds 37.5%, the Tabanan coast 22.1%, and Canggu–Seminyak 25.0%.
+- [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md) — Freehold land on main roads in Canggu and Pererenan asks Rp 1.5–2.5 bn per are, according to Brighton in February 2026.
+- [Ungasan Villas for Sale: Prices, Bedrooms and Lease Terms](ungasan-villas-for-sale.md) — A villa in Ungasan has a median price of Rp 5.18 bn.
+- [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md) — A 4-bedroom villa in Bali has a median asking price of Rp 13.06 bn across 44 villas.
+- [Buy a Villa in Nusa Dua: Family Homes by Bedrooms](nusa-dua-villas-for-sale.md) — A villa in Nusa Dua has a median asking price of Rp 5.04 bn.
+- [Umalas Villas for Sale: Prices, Land and Nearby Schools](umalas-villas-for-sale.md) — A villa in Umalas has a median asking price of Rp 8.09 bn across 16 villas in 9 projects.
+- [Ungasan Apartments for Sale: Prices and Lease Terms](ungasan-apartments-for-sale.md) — An apartment in Ungasan has a median asking price of Rp 2.83 bn across 31 listings in 9 projects.
+- [Pandawa Villas for Sale: Prices on a Small Market](pandawa-villas-for-sale.md) — A villa near Pandawa Beach has a median asking price of Rp 4.87 bn across 14 villas in 8 projects.
+- [Two-Bedroom Units in Bali: Price per m² and Areas](bali-2-bedroom-apartments-for-sale.md) — A two-bedroom apartment in Bali has a median asking price of Rp 5.56 bn across 33 listings in 22 projects.
+- [Uluwatu Apartments for Sale: Prices, Stages, Lease Terms](uluwatu-apartments-for-sale.md) — Apartments in Uluwatu have a median asking price of Rp 2.76 bn across 83 units in 13 projects.
+- [Ubud Apartments for Sale: Completed Units and Entry Price](ubud-apartments-for-sale.md) — Apartments in Ubud have a median asking price of Rp 2.43 bn across 28 units in 10 projects.
+- [Nuanu Villas for Sale: Prices and Ownership Type](nuanu-villas-for-sale.md) — A villa in Nuanu has a median asking price of Rp 10.44 bn across 19 villas in 9 projects.
+- [Canggu Apartments and Studios for Sale: Prices](canggu-apartments-for-sale.md) — Apartments in Canggu have a median asking price of Rp 2.88 bn across 48 apartments, studios, and lofts in 22 projects.
+- [Tabanan Villas for Sale: Prices and Entry Budget](tabanan-villas-for-sale.md) — A villa in Tabanan has a median asking price of Rp 4.00 bn across 17 villas in 13 projects.
+- [Bukit Villas for Sale Outside Uluwatu: Prices](bukit-villas-for-sale.md) — A villa on the Bukit outside Uluwatu has a median asking price of Rp 5.13 bn across 18 villas in 10 projects.
+- [Cemagi Villas for Sale: Prices and House Size](cemagi-villas-for-sale.md) — A villa in Cemagi has a median asking price of Rp 5.23 bn across 12 villas in 10 projects.
+- [Pecatu Villas for Sale: Prices and House Size](pecatu-villas-for-sale.md) — A villa in Pecatu has a median asking price of Rp 7.67 bn across 12 villas in 7 projects.
+- [Sanur Villas for Sale: Prices and Completed Homes](sanur-villas-for-sale.md) — A villa in Sanur has a median asking price of Rp 4.56 bn across 10 villas in 7 projects.
+- [Seseh Villas for Sale: Catalog Prices and Sizes](seseh-villas-for-sale.md) — A villa in Seseh has a median asking price of Rp 6.41 bn across 10 villas in 8 projects.
+- [Pererenan Villas for Sale: Prices and Build Stages](pererenan-villas-for-sale.md) — A villa in Pererenan has a median asking price of Rp 7.06 bn across 27 villas in 13 projects.
+- [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md) — A luxury villa in Bali has a median asking price of Rp 26.20 bn across 31 villas priced from Rp 17.7 bn.
+- [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md) — An affordable villa in Bali, priced under Rp 5.31 bn, has a median asking price of Rp 3.80 bn across 244 villas.
+- [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md) — A two-bedroom villa for sale in Bali has a median asking price of Rp 5.00 bn across 210 listings from 165 projects.
+- [Villas for Sale in Bingin, Bali: Prices and Build Stages](bingin-villas-for-sale.md) — Villas for sale in Bingin, Bali, range from Rp 3.35 bn to Rp 6.99 bn across 9 listings in 3 projects.
+- [New Villa Developments in Bali Selling Now, by Area](new-villa-developments-bali.md) — New villa developments in Bali offer 280 villas in 132 projects that are off-plan or under construction.
+- [East Bali Villas for Sale: Amed and Karangasem Prices](east-bali-villas-for-sale.md) — East Bali villas for sale list from Rp 1.75 bn to Rp 5.84 bn in Amed and Karangasem, across 8 villas.
+- [Property for Sale in Kerobokan, Bali: Prices by Type](kerobokan-property-for-sale.md) — Property for sale in Kerobokan, Bali, ranges from Rp 1.27 bn to Rp 6.20 bn across 26 listings in 10 projects.
+- [Property for Sale in Jimbaran, Bali: Villas and Prices](jimbaran-property-for-sale.md) — Property for sale in Jimbaran, Bali, ranges from Rp 2.83 bn to Rp 19.66 bn across 14 listings in 7 projects.
+- [Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms](nuanu-apartments-for-sale.md) — Apartments for sale in Nuanu, Bali, range from Rp 1.94 bn to Rp 37.17 bn across 26 units in 6 projects.
+- [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md) — Mid-range villas for sale in Bali, priced from Rp 5.31 bn to just under Rp 17.70 bn, number 231 in 142 projects.
+- [Property for Sale in Kedungu, Bali: Villas and Apartments](kedungu-property-for-sale.md) — Property for sale in Kedungu, Bali, ranges from Rp 2.00 bn to Rp 15.48 bn across 13 listings in 4 projects.
+- [Sanur Apartments for Sale: Studios, Lofts, Townhouses](sanur-apartments-for-sale.md) — Apartments for sale in Sanur, Bali, range from Rp 1.75 bn to Rp 8.58 bn across 18 units in 8 projects.
+- [Seseh Apartments and Studios for Sale: Prices](seseh-apartments-for-sale.md) — Apartments for sale in Seseh, Bali, range from Rp 1.40 bn to Rp 5.27 bn across 14 units in 4 projects.
+- [Canggu Townhouses and Lofts for Sale: Prices](canggu-townhouses-and-lofts-for-sale.md) — Townhouses and lofts in Canggu, Bali, cost Rp 2.12 bn to Rp 8.97 bn across 15 units in 12 projects.
+- [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md) — One-bedroom villas for sale in Bali cost from Rp 1.01 bn to Rp 11.73 bn across 129 villas in 99 projects.
+- [Lombok Villas for Sale: Island Prices and Projects](lombok-villas-for-sale.md) — Villas for sale in Lombok range from Rp 1.17 bn to Rp 21.24 bn across 31 villas in 12 projects.
+- [Seminyak Property for Sale: Villas and Lofts](seminyak-property-for-sale.md) — Property for sale in Seminyak, Bali, ranges from Rp 2.69 bn to Rp 8.55 bn across 7 units in 5 projects.
+- [Bukit Apartments for Sale: Prices and Penthouses](bukit-apartments-for-sale.md) — Apartments for sale on the Bukit, Bali, range from Rp 1.59 bn to Rp 4.25 bn across 19 units in 6 projects.
+- [Pecatu Apartments for Sale: Suites and Prices](pecatu-apartments-for-sale.md) — Apartments for sale in Pecatu, Bali, range from Rp 4.07 bn to Rp 44.25 bn across 10 units in 4 projects.
+- [Berawa Property for Sale: Villas, Townhouses, Lofts](berawa-property-for-sale.md) — Property for sale in Berawa, Bali, ranges from Rp 1.77 bn to Rp 25.88 bn across 7 units in 6 projects.
+- [Bali Penthouses for Sale: Prices by Area](bali-penthouses-for-sale.md) — Penthouses for sale in Bali range from Rp 1.59 bn to Rp 37.17 bn across 30 units in 21 projects.
+- [Pererenan Apartments for Sale: Studios and Prices](pererenan-apartments-for-sale.md) — Apartments for sale in Pererenan, Bali, range from Rp 1.68 bn to Rp 4.96 bn across 16 units in 8 projects.
+- [Nusa Penida Villas for Sale: Prices and Sizes](nusa-penida-villas-for-sale.md) — Villas for sale on Nusa Penida range from Rp 779 mn to Rp 25.91 bn across 13 homes in 3 projects.
+- [Off-Plan Apartments for Sale in Bali: Prices](bali-off-plan-apartments-for-sale.md) — Off-plan apartments for sale in Bali range from Rp 920 mn to Rp 37.17 bn across 173 units in 49 projects.
+- [Sumba Villas for Sale: Prices and Lease Terms](sumba-villas-for-sale.md) — Villas for sale on Sumba range from Rp 708 mn to Rp 10.80 bn across 18 homes in 8 projects.
+- [Apartments for Sale in Umalas: Prices and Layouts](umalas-apartments-for-sale.md) — Our catalog has 6 listings in 2 projects marked for sale, with asking prices of Rp 2.39 bn to Rp 11.05 bn.
+- [Ocean-View Villas for Sale in Bali: Prices by Area](bali-ocean-view-villas-for-sale.md) — Our catalog has 27 listings in 17 projects marked for sale, with asking prices of Rp 3.23 bn to Rp 16.28 bn.
+- [Studios for Sale in Ungasan: Prices and Floor Plans](ungasan-studios-for-sale.md) — Our catalog has 9 listings in 5 projects marked for sale, with asking prices of Rp 1.57 bn to Rp 2.83 bn.
+- [Completed Apartments for Sale in Bali: Prices by Area](bali-completed-apartments-for-sale.md) — Our catalog has 66 listings in 33 projects marked for sale, with asking prices of Rp 1.41 bn to Rp 58.41 bn.
+- [Completed Villas in Ubud: Asking Prices and Layouts](ubud-completed-villas-for-sale.md) — Our catalog has 29 listings in 24 projects marked for sale, with asking prices of Rp 2.66 bn to Rp 31.86 bn.
+- [Apartments for sale near Pandawa: prices, layouts and stages](pandawa-apartments-for-sale.md) — The Rise Real Bali catalog snapshot for Pandawa contains 8 priced listings across 3 listed developments.
+- [Apartments for sale in Karangasem: an East Bali price snapshot](karangasem-apartments-for-sale.md) — The Rise Real Bali catalog snapshot for Karangasem contains 7 priced listings across 1 listed developments.
+- [Uluwatu vs Ungasan: Comparing Completed Homes for Sale](uluwatu-vs-ungasan-ready-villas.md) — December 10 snapshot. Asking prices in this sample range from Rp 2.19 bn – Rp 12.56 bn.
+- [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md) — December 10 snapshot. Asking prices in this sample range from Rp 4.95 bn – Rp 12.78 bn.
+
+[All sections](../../README.md)
