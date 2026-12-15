@@ -1,21 +1,10 @@
----
-title: "Fiscalité de la location en Indonésie : PPh 26, PHR et qui paie quoi"
-description: "Loyer brut d’une villa à Bali : 20 % de PPh 26 pour non-résidents, 10 % pour résidents (baux longs), 10 % de PBJT pour voyageurs. Qui retient, échéances."
-canonical_url: "https://riserealbali.com/fr/guides/indonesia-rental-income-tax/"
-language: fr
-topics: ["PPh 26", "impôt sur les revenus locatifs", "PBJT", "PHR", "retenue à la source"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Impôt sur les revenus locatifs en Indonésie : PPh 26, l'ancienne PHR et qui paie quoi
 
 > **En bref**
 >
 > Un propriétaire non-résident paie 20 % de retenue à la source (PPh 26) sur le loyer brut d'un bien à Bali, sans déduction ni allègement conventionnel. Un résident fiscal indonésien qui loue à long terme paie un impôt libératoire de 10 % selon le PP 34/2017. Les locations à la nuitée supportent aussi une taxe régionale de 10 % (PBJT, anciennement PHR), payée par le voyageur.
 
-[En savoir plus](https://riserealbali.com/fr/guides/indonesia-rental-income-tax/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/impot-revenus-locatifs-indonesie/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Non. L'hôte s'enregistre pour obtenir un numéro fiscal régional, paie la PBJT
 ### Quand l'impôt sur les loyers est-il dû en Indonésie ?
 
 Vous payez l'impôt d'un mois avant le 15 du mois suivant et le déclarez avant le 20 dans le système Coretax. Les particuliers déposent une déclaration annuelle avant le 31 mars, les sociétés avant le 30 avril.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

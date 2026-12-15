@@ -1,21 +1,10 @@
----
-title: "Assurance santé et soins à Bali : le guide des expatriés"
-description: "Assurance santé des expatriés à Bali : hôpitaux, prix d’une consultation, BPJS public, assurances internationales, clauses scooter et maternité."
-canonical_url: "https://riserealbali.com/fr/guides/healthcare-and-insurance-in-bali/"
-language: fr
-topics: ["santé", "assurance", "hôpitaux", "BPJS", "maternité"]
-areas: ["sanur", "nusa-dua", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Santé et assurance à Bali : hôpitaux, coûts et clauses de contrat qui décident d'un remboursement
 
 > **En bref**
 >
 > Bali compte des hôpitaux privés avec des médecins anglophones, et une consultation de généraliste dans un grand établissement coûte environ Rp 350 000 en heures ouvrables. L'assurance santé n'est pas exigée à l'entrée, mais l'État ne couvre pas l'évacuation. La plupart des expatriés associent une assurance internationale à la BPJS publique, à Rp 150 000 par mois en première classe en 2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/healthcare-and-insurance-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/assurance-sante-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Seulement si vous déteniez un permis valable pour ce deux-roues et portiez un c
 ### Combien coûte un accouchement à Bali ?
 
 Environ Rp 15 à 30 M pour un accouchement par voie basse et Rp 40 à 80 M pour une césarienne dans un hôpital privé, selon les estimations 2026. La plupart des contrats d'expatrié ne couvrent la maternité qu'après un délai de carence de 10 à 12 mois.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

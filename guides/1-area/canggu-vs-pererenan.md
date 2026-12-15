@@ -1,21 +1,10 @@
----
-title: "Canggu vs Pererenan: Prices, Rents and Who Each Suits"
-description: "Canggu or Pererenan: villa prices, long-term rents, nightly rental returns, surf, traffic and zoning compared side by side, in rupiah, for buyers."
-canonical_url: "https://riserealbali.com/guides/canggu-vs-pererenan/"
-language: en
-topics: ["Canggu", "Pererenan", "area comparison", "rental income", "long-term rent"]
-areas: ["canggu", "pererenan", "umalas", "berawa"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Canggu vs Pererenan: two neighbors, one guest, different trade-offs
 
 > **Short answer**
 >
 > Canggu suits buyers who want an easy exit and everything within walking distance. Pererenan suits those who want the same guests on a quieter street. Over the year to July 2026, Pererenan listings earned Rp 386 million each against Canggu's Rp 376 million (AirROI), but Pererenan's supply grew 45.6% while Canggu's shrank 8%.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-vs-pererenan/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-vs-pererenan/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Rental performance figures are AirROI's twelve-month averages for each area, Aug
 - [Ubud vs Canggu: Rents, Yields and Who Each Suits](../7-areas-and-living/ubud-vs-canggu.md)
 - [Seminyak vs Canggu: Where to Live, Stay and Invest](../7-areas-and-living/seminyak-vs-canggu.md)
 - [Uluwatu vs Canggu: Rent, Prices and Daily Life](../7-areas-and-living/uluwatu-vs-canggu.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

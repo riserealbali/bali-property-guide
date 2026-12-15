@@ -1,21 +1,10 @@
----
-title: "Gastos de mantenimiento de una villa en Bali: luz, piscina, personal"
-description: "Cuánto cuesta mantener una villa con piscina en Bali: tarifa de la luz, agua, sueldos del personal, piscina, humedad y las reparaciones de los años 3 a 5."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-running-costs/"
-language: es
-topics: ["gastos de mantenimiento", "electricidad", "agua", "personal", "humedad"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Gastos de mantenimiento de una villa en Bali: luz, agua, piscina y personal
 
 > **En resumen**
 >
 > Mantener una villa con piscina de uno a tres dormitorios en Bali cuesta unos Rp 10,5–18,2 millones al mes antes de la comisión de gestión (Alpha Partner Bali, mayo de 2026). El personal es la partida más grande. La luz cuesta Rp 1.699,53 por kWh en conexiones de 3.500 VA o más (PLN, tercer trimestre de 2026).
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-running-costs/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/gastos-mantenimiento-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Manteniendo la humedad interior por debajo del 60 % con ventilación, aire acond
 ### ¿Cuánto cuesta el personal de una villa en Bali?
 
 Un jardinero o técnico de piscina gana Rp 3–4 millones al mes; un vigilante nocturno, Rp 3,1–4 millones, y un encargado de villa, Rp 8–12 millones. Súmale la paga extra THR de un mes de sueldo al año y cerca de un 10–11,7 % de cotizaciones a BPJS.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

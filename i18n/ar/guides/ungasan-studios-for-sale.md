@@ -1,21 +1,10 @@
----
-title: "استوديوهات للبيع في أونغاسان: الأسعار والمخططات"
-description: "استوديوهات للبيع في أونغاسان · نطاق الأسعار 1.57 مليار روبية – 2.83 مليار روبية. العروض · 9."
-canonical_url: "https://riserealbali.com/ar/guides/ungasan-studios-for-sale/"
-language: ar
-topics: ["استوديوهات للبيع في أونغاسان"]
-areas: ["ungasan"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # استوديوهات للبيع في أونغاسان: الأسعار والمخططات
 
 > **باختصار**
 >
 > يضم الكتالوج 9 عرضاً للبيع في 5 مشاريع، من 1.57 مليار روبية إلى 2.83 مليار روبية. الأرقام من لقطة Airtable في 3 ديسمبر 2026. يساعدك النطاق على اختيار وحدات للمعاينة قبل المقارنة بين العقود.
 
-[المزيد](https://riserealbali.com/ar/guides/ungasan-studios-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/ungasan-studios-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُستخدم هذه الأسعار لتقييم إعادة البيع؟
 
 لتقييم إعادة البيع، قارن الصفقات الحديثة مع مراعاة حالة العقار ومدة العقد والموقع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

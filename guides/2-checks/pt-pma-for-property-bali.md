@@ -1,21 +1,10 @@
----
-title: "PT PMA for Property in Bali: When It Makes Sense and What It Costs"
-description: "PT PMA for a Bali villa: the Rp 2.5 bn capital rule since October 2025, HGB title, running costs and taxes, and when a company is overkill."
-canonical_url: "https://riserealbali.com/guides/pt-pma-for-property-bali/"
-language: en
-topics: ["PT PMA", "Freehold", "company setup", "villa rental", "Bali property"]
-areas: ["melasti", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PT PMA for property in Bali: when a company makes sense and what it costs
 
 > **Short answer**
 >
 > A PT PMA is an Indonesian company with foreign shareholders, registered through the OSS system. Since October 2025 its minimum paid-up capital is Rp 2.5 bn, with an investment plan above Rp 10 bn per business code, excluding land and buildings (BKPM Regulation 5/2025). It holds HGB for up to 80 years, never Hak Milik.
 
-[Read the full guide](https://riserealbali.com/guides/pt-pma-for-property-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pt-pma-for-property-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Capital figures come from BKPM Regulation 5/2025, checked against three independ
 - [Can Foreigners Buy Property in Bali? What the Law Allows](can-foreigners-buy-property-in-bali.md)
 - [Bali Leasehold Extensions: What Happens When the Lease Runs Out](bali-leasehold-extension.md)
 - [Hak Pakai for Foreigners: Right-to-Use Title, HGB and Hak Milik Compared](hak-pakai-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

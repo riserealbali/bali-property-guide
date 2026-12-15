@@ -1,21 +1,10 @@
----
-title: "Sanidad y seguro médico en Bali para residentes extranjeros"
-description: "Seguro médico en Bali para extranjeros: hospitales, precio de una consulta, el BPJS estatal, pólizas internacionales y las cláusulas de moto y maternidad."
-canonical_url: "https://riserealbali.com/es/guides/healthcare-and-insurance-in-bali/"
-language: es
-topics: ["sanidad", "seguro médico", "hospitales", "BPJS", "maternidad"]
-areas: ["sanur", "nusa-dua", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Sanidad y seguro médico en Bali: hospitales, costes y las cláusulas que deciden un siniestro
 
 > **En resumen**
 >
 > Bali tiene hospitales privados con médicos que hablan inglés, y una consulta de médico de cabecera en uno grande cuesta unos Rp 350.000 en horario de oficina. El seguro médico no es obligatorio para entrar, pero el Estado no cubre la evacuación. La mayoría de los extranjeros combina una póliza internacional con el BPJS estatal, que cuesta Rp 150.000 al mes en primera clase en 2026.
 
-[Leer más](https://riserealbali.com/es/guides/healthcare-and-insurance-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/seguro-medico-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Solo si llevabas un carnet válido para esa moto y casco puesto. El visitante ne
 ### ¿Cuánto cuesta dar a luz en Bali?
 
 Unos Rp 15–30 millones por un parto natural y Rp 40–80 millones por una cesárea en un hospital privado, según estimaciones de 2026. La mayoría de las pólizas para extranjeros cubren la maternidad solo después de una carencia de 10 a 12 meses.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "PT PMA para comprar en Bali: cuándo compensa y cuánto cuesta"
-description: "PT PMA en Bali: el capital de Rp 2.500 millones desde octubre de 2025, el derecho HGB, los costes e impuestos anuales y cuándo una sociedad sobra."
-canonical_url: "https://riserealbali.com/es/guides/pt-pma-for-property-bali/"
-language: es
-topics: ["PT PMA", "HGB", "constituir sociedad", "alquiler de villas", "comprar en Bali"]
-areas: ["melasti", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PT PMA para comprar en Bali: cuándo compensa una sociedad y cuánto cuesta
 
 > **En resumen**
 >
 > Una PT PMA es una sociedad indonesia con socios extranjeros que compra la villa con un derecho de superficie (HGB) de hasta 80 años, nunca con Hak Milik. Compensa si vas a alquilar con licencia o tener varias villas; para una sola casa donde vivir, sobra. Desde octubre de 2025 exige Rp 2.500 millones de capital desembolsado y un plan de inversión de más de Rp 10.000 millones sin suelo ni edificios (Reglamento BKPM 5/2025).
 
-[Leer más](https://riserealbali.com/es/guides/pt-pma-for-property-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/pt-pma-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Para ser socio, no. El visado importa solo si vas a vivir o trabajar en Indonesi
 ### ¿Puede una PT PMA tener varias villas?
 
 Sí. Es una de sus ventajas prácticas frente al Hak Pakai, que se limita a una vivienda por persona o familia.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

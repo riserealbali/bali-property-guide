@@ -1,21 +1,10 @@
----
-title: "Villa Handover Checklist for Bali: Inspect Before You Sign"
-description: "A snagging list for a Bali villa handover: seven areas to inspect, who is liable for defects, which papers to collect and how to sign a conditional acceptance."
-canonical_url: "https://riserealbali.com/guides/villa-handover-checklist-bali/"
-language: en
-topics: ["Handover", "Snagging", "Defects liability", "SLF", "Inspection"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Villa handover in Bali: the snagging list to walk before you sign the acceptance record
 
 > **Short answer**
 >
 > A villa handover checklist covers seven areas: pool, electrics, water, air conditioning, roof and joinery, drainage and the furniture package. Walk them before you sign the acceptance record and log every fault in writing. Law 2/2017 keeps a contractor liable for structural failure up to 10 years after final handover, but small defects are easiest to claim at inspection.
 
-[Read the full guide](https://riserealbali.com/guides/villa-handover-checklist-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/villa-handover-checklist-bali/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ The liability period comes from the Construction Services Law (2/2017), Articles
 - [Buying Off-Plan in Bali: Deposits, Payment Schedules and Handover](../2-checks/buying-off-plan-villa-bali.md)
 - [Bali New-Build Zoning: Data From 486 Projects](../5-market-data/bali-zoning-permits-data.md)
 - [PBG and SLF: Building Approval and Certificate of Occupancy in Bali](../2-checks/pbg-slf-building-permits-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

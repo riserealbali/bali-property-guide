@@ -1,21 +1,10 @@
----
-title: "Praca zdalna z Bali: wiza cyfrowego nomady, internet i co jest legalne"
-description: "Kto może legalnie pracować z Bali, zezwolenie E33G w rupiach, zmierzone prędkości internetu, ceny planów domowych i pokrywanie się stref czasowych."
-canonical_url: "https://riserealbali.com/pl/guides/working-remotely-from-bali/"
-language: pl
-topics: ["praca zdalna", "E33G", "wiza cyfrowego nomady", "internet", "zezwolenie na pracę"]
-areas: ["berawa", "canggu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Praca zdalna z Bali: wiza, internet i granica tego, co legalne
 
 > **W skrócie**
 >
 > Z Bali można legalnie pracować zdalnie, jeśli pracodawca i klienci są za granicą – na zezwoleniu E33G: dochód zagraniczny rzędu Rp 1,07 mld rocznie i roczny okres ważności. Praca dla kogokolwiek w Indonezji na wizie turystycznej to przestępstwo zagrożone do pięciu lat więzienia i karą do Rp 500 mln.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/working-remotely-from-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/praca-zdalna-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zwykle tak, jeśli dokładnie wybierzesz dom. Mediana prędkości stacjonarnej w
 ### Czy pracujący zdalnie na Bali płacą indonezyjski podatek?
 
 Często tak. Pobyt dłuższy niż 183 dni w oknie 12 miesięcy czyni Cię rezydentem podatkowym, a roczne zezwolenie może liczyć się jako sygnał zamiaru zamieszkania tutaj. Rezydenci są opodatkowani od dochodu z całego świata.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Due diligence nieruchomości na Bali: lista przed wpłatą rezerwacji"
-description: "Jak sprawdzić certyfikat gruntu na Bali, ile kosztuje weryfikacja w urzędzie ziemskim, dlaczego girik już nie wystarcza i checklista przed rezerwacją."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-due-diligence-checklist/"
-language: pl
-topics: ["due diligence", "certyfikat gruntu", "girik", "PPAT", "oszustwa"]
-areas: ["uluwatu", "pecatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Due diligence nieruchomości na Bali: co sprawdzić przed wpłatą rezerwacji
 
 > **W skrócie**
 >
 > Due diligence nieruchomości na Bali zaczyna się od certyfikatu gruntu. Bezpłatne sprawdzenie w aplikacji Sentuh Tanahku agencji gruntowej pokazuje rodzaj prawa, powierzchnię i okres, a oficjalna weryfikacja w urzędzie ziemskim kosztuje Rp 50 000 (rozporządzenie PP 128/2015). Obciążenia, strefę i pozwolenia sprawdza się osobno – zawsze przed wpłatą rezerwacji.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-due-diligence-checklist/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/due-diligence-nieruchomosci-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie. Na mocy ustawy agrarnej każdy transfer pełnej własności na cudzoziemca,
 ### Kiedy powinno się przeprowadzić due diligence?
 
 Przed wpłatą rezerwacji, dopóki możesz się jeszcze wycofać bez kosztów. Gdy pieniądze już przejdą, Twoja pozycja słabnie, a zwrot zależy od zapisów umowy. Podstawowe sprawdzenie tytułu, strefy i pozwoleń zajmuje kilka dni.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Villas de lujo en venta en Bali: precios y zonas"
-description: "Villas de lujo en venta en Bali: mediana de Rp 26,20 mil millones en 31 villas desde Rp 17,7 mil millones. Zonas, superficie, dormitorios y fase de obra."
-canonical_url: "https://riserealbali.com/es/guides/bali-luxury-villas-for-sale/"
-language: es
-topics: ["villas de lujo en Bali", "inmuebles de lujo en Bali", "villas", "estudios", "precios"]
-areas: ["ungasan", "nuanu", "ubud", "pererenan"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Villas de lujo en venta en Bali: 31 villas desde Rp 17,7 mil millones
 
 > **En resumen**
 >
 > Una villa de lujo en Bali tiene un precio pedido mediano de Rp 26,20 mil millones. La muestra son 31 villas desde Rp 17,7 mil millones. Las cifras salen de la instantánea de Rise Real Bali del 24 de octubre de 2026. La casa mediana tiene 445 m² sobre una parcela de 489,5 m². Ungasan y Nuanu concentran más villas de este segmento.
 
-[Leer más](https://riserealbali.com/es/guides/bali-luxury-villas-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/villas-de-lujo-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Sí, 9 villas de la muestra están terminadas.
 ### ¿Se puede comprar en freehold?
 
 Consta freehold en 4 villas; los extranjeros lo tienen mediante una PT PMA.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

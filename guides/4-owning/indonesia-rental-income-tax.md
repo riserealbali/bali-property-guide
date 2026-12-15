@@ -1,21 +1,10 @@
----
-title: "Rental Income Tax in Indonesia: PPh 26, PHR and Who Pays"
-description: "Non-residents pay 20% PPh 26 on gross rent from a Bali villa, residents 10% on long leases, and guests 10% PBJT. Who withholds, deadlines and Airbnb's role."
-canonical_url: "https://riserealbali.com/guides/indonesia-rental-income-tax/"
-language: en
-topics: ["PPh 26", "rental income tax", "PBJT", "PHR", "withholding tax"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Rental income tax in Indonesia: PPh 26, the old PHR and who pays each one
 
 > **Short answer**
 >
 > A non-resident owner pays 20% withholding tax (PPh 26) on gross rent from a Bali property, with no deductions and no treaty relief. An Indonesian tax resident leasing long term pays a final 10% under PP 34/2017. Nightly lets also carry a 10% regional tax (PBJT, formerly PHR) that the guest pays.
 
-[Read the full guide](https://riserealbali.com/guides/indonesia-rental-income-tax/)
+Source: Rise Real Bali, https://riserealbali.com/guides/indonesia-rental-income-tax/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Rates and deadlines come from PP 34/2017, Article 26 of the Income Tax Law, PMK 
 - [Bali Property Management Fees and Rental Guarantees: What the Agreement Should Say](bali-property-management-fees.md)
 - [Bali Villa Rental Yield by Area: Gross vs Net](bali-villa-rental-yield.md)
 - [Bali Villa Rental License: What You Need to Rent Out Short-Term](bali-villa-rental-license.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

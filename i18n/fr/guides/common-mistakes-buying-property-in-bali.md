@@ -1,21 +1,10 @@
----
-title: "Acheter à Bali : les erreurs fréquentes et ce qu'elles coûtent"
-description: "Neuf erreurs coûteuses d’achat à Bali : prête-nom, zonage, acomptes PPJB, impôts, modèles d’occupation, licence de location, avec loi, prix et vérification."
-canonical_url: "https://riserealbali.com/fr/guides/common-mistakes-buying-property-in-bali/"
-language: fr
-topics: ["Vérifications préalables (due diligence)", "Erreurs d'acheteur", "Prête-nom", "Zonage", "PPJB"]
-areas: ["uluwatu", "canggu", "seminyak"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Acheter un bien à Bali : les erreurs fréquentes, et ce que chacune coûte
 
 > **En bref**
 >
 > Les erreurs les plus coûteuses à Bali : un achat de terrain par prête-nom, un zonage non vérifié, un acompte sans conditions de sortie. Un montage par prête-nom est nul en droit indonésien : l'acheteur perd le terrain et l'argent. Renoncer après la signature d'un PPJB fait perdre au moins 20 % des sommes versées. Un audit juridique coûte Rp 8 à 30 M, très en deçà de chacune de ces pertes.
 
-[En savoir plus](https://riserealbali.com/fr/guides/common-mistakes-buying-property-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/erreurs-acheter-bien-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Pas celui des hôtels. Les hôtels classés de Bali ont atteint 64,87 % en juin
 ### Combien coûte un audit juridique avant d'acheter à Bali ?
 
 Les cabinets facturent en général Rp 8 à 30 M pour un dossier complet, sur une à trois semaines. Un contrôle foncier express revient plutôt à Rp 15 M environ, en une semaine à peu près. C'est une fraction du coût de chacune des erreurs qu'il sert à détecter.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

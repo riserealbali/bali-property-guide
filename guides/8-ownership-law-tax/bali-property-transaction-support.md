@@ -1,21 +1,10 @@
----
-title: "Bali Property Transaction Support: What a Buyer's Agent Handles"
-description: "What transaction support in Bali covers: who does what from reservation to keys, who pays the agent, where your money goes, and how long it takes."
-canonical_url: "https://riserealbali.com/guides/bali-property-transaction-support/"
-language: en
-topics: ["Transaction support", "Buyer's agent", "Commission", "Notary", "Buying process"]
-areas: []
-last_updated: "2026-11-15"
-author: "Dmitrii Rogov"
----
-
 # Transaction Support in Bali: Who Does What From Reservation to Keys
 
 > **Short answer**
 >
 > Transaction support in Bali means a buyer's agent runs the deal from reservation to handover. The agent shortlists properties, arranges the MOU, passes documents to the notary, follows the title and permit checks, and attends handover. The seller or developer pays the commission, which averages 5–7% on sales to foreign buyers. A clean deal closes in four to eight weeks.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-transaction-support/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-transaction-support/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ This guide draws on the site's existing guides to buying, notaries, due diligenc
 - [Bali Real Estate Agent: License, Commission, How to Vet](bali-real-estate-agent.md)
 - [Notary and PPAT in Bali: What They Do and What They Charge](../3-closing/notary-ppat-bali.md)
 - [Selling a Villa in Bali: Tax, Commission and Time on Market](../4-owning/selling-a-villa-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

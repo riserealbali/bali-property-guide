@@ -1,21 +1,10 @@
----
-title: "Emprender en Bali: cómo montar una empresa y dónde invierten los extranjeros más allá de las villas"
-description: "Cómo hacen negocios los extranjeros en Indonesia: PT PMA con Rp 2.500 M de capital, sectores abiertos, datos de inversión 2025 y dónde está la demanda en Bali."
-canonical_url: "https://riserealbali.com/es/guides/business-in-indonesia-for-foreigners/"
-language: es
-topics: ["Negocio", "PT PMA", "Inversión", "Pádel", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Emprender en Bali: cómo funciona la vía societaria y dónde invierten los extranjeros más allá de las villas
 
 > **En resumen**
 >
 > Un extranjero hace negocios en Indonesia a través de una PT PMA, una sociedad de capital extranjero registrada en OSS con al menos Rp 2.500 millones desembolsados, según las normas en vigor desde octubre de 2025. La mayoría de sectores admiten el 100 % de capital extranjero. En Bali, el dinero privado que no va a villas se dirige a hostelería, servicios y deporte. En todo el país, las pistas de pádel casi se cuadruplicaron en 2025.
 
-[Leer más](https://riserealbali.com/es/guides/business-in-indonesia-for-foreigners/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/emprender-en-bali-extranjero/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Los que dan servicio a visitantes y expatriados: hostelería, servicios y deport
 ### ¿Puedo invertir en un negocio de Bali sin constituir una sociedad?
 
 Sí, comprando una participación en un negocio que ya funciona. En la red Jungle Padel, un paquete del 0,5 % costó Rp 1.370 millones y cubría cada club. Comprueba la estructura societaria, las cuentas auditadas y cómo se paga el beneficio antes de firmar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

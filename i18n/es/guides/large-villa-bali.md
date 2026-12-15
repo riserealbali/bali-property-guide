@@ -1,21 +1,10 @@
----
-title: "Villa grande en Bali: 6–8 dormitorios, precios y costes"
-description: "Villas de seis a ocho dormitorios en Bali: tamaño, precio por dormitorio, tarifa por noche necesaria, gastos de personal y luz, licencia y zonificación."
-canonical_url: "https://riserealbali.com/es/guides/large-villa-bali/"
-language: es
-topics: ["villa grande", "villa de 8 dormitorios", "villa de 6 dormitorios", "gastos de mantenimiento", "alquiler para grupos"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # ¿Cuánto cuesta una villa grande en Bali? De seis a ocho dormitorios, por dormitorio y en gastos al año
 
 > **En resumen**
 >
 > Una villa de seis a ocho dormitorios de nuestro catálogo tiene entre 379 y 865 m² y se pide entre Rp 9.520 y Rp 66.450 millones: de Rp 1.590 a 8.310 millones por dormitorio. Para dar un 6 % neto debe facturar el 10 % de su precio. Solo el personal cuesta unos Rp 28–38 millones al mes (estimación nuestra).
 
-[Leer más](https://riserealbali.com/es/guides/large-villa-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/villa-grande-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Un equipo de siete personas, con un gerente, tres de limpieza, un jardinero y do
 ### ¿Puede un extranjero comprar una villa grande en Bali?
 
 Sí, con un leasehold, con un derecho de uso (Hak Pakai) si tiene permiso de residencia o a través de una PT PMA que reciba el suelo con un derecho HGB. La plena propiedad del suelo está cerrada a un extranjero, y eso incluye villas como la de ocho dormitorios.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

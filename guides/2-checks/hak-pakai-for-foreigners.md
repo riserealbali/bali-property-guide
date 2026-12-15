@@ -1,21 +1,10 @@
----
-title: "Hak Pakai for Foreigners: Right-to-Use Title, HGB and Hak Milik Compared"
-description: "Hak Pakai for foreigners: who qualifies, the Rp 5 bn floor in Bali, why the term is 80 or 30 years, and how it compares with HGB and Hak Milik."
-canonical_url: "https://riserealbali.com/guides/hak-pakai-for-foreigners/"
-language: en
-topics: ["Hak Pakai", "Freehold", "Hak Milik", "land titles", "foreign buyers"]
-areas: ["nyanyi", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Hak Pakai for foreigners: how the right-to-use title works next to HGB and Hak Milik
 
 > **Short answer**
 >
 > Hak Pakai is a right-to-use title registered in a foreign resident's name at Indonesia's land agency. On state land it can last up to 80 years in three stages (PP 18/2021). In Bali it covers only houses priced from Rp 5 bn and apartments from Rp 2 bn (Ministerial Decree 1241/2022).
 
-[Read the full guide](https://riserealbali.com/guides/hak-pakai-for-foreigners/)
+Source: Rise Real Bali, https://riserealbali.com/guides/hak-pakai-for-foreigners/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Terms for each title come from PP 18/2021 as summarized by Indonesian legal sour
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](../3-closing/bali-mortgage-for-foreigners.md)
 - [Leasehold vs Freehold in Bali: What You Own and What It Costs](leasehold-vs-freehold-bali.md)
 - [Nominee Arrangements in Bali: What the Law Says](nominee-arrangements-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

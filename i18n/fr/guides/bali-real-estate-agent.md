@@ -1,21 +1,10 @@
----
-title: "Agent immobilier à Bali : licence, commission et vérifications"
-description: "Ce que la loi exige d’un agent immobilier à Bali, comment le vérifier dans l’AHU et l’OSS, la commission de 2 à 5 % et où doit aller votre argent."
-canonical_url: "https://riserealbali.com/fr/guides/bali-real-estate-agent/"
-language: fr
-topics: ["Agent immobilier", "Commission", "Licence de courtier", "AREBI", "Vérifications préalables (due diligence)"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Agent immobilier à Bali : ce que la loi exige et ce qu'il facture
 
 > **En bref**
 >
 > Un agent immobilier en règle à Bali travaille pour une société titulaire d'un NIB au code d'activité de courtage, avec des courtiers certifiés par le BNSP. Le règlement du ministère du Commerce 33/2025 fixe une commission de 2 à 5 % sur les ventes et de 5 à 8 % sur les locations, et impose un contrat écrit. Vos paiements vont sur un compte de notaire ou de promoteur, jamais sur le compte personnel d'un agent.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-real-estate-agent/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/agent-immobilier-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ L'AREBI est l'association indonésienne des courtiers immobiliers, avec un code 
 ### Peut-on verser un acompte à un agent à Bali sans risque ?
 
 Non. Un acompte va sur le compte du notaire ou du promoteur inscrit dans le contrat signé. L'agent touche une commission et ne doit pas détenir l'argent de votre achat. Le règlement 33/2025 impose aussi aux courtiers de régler les paiements par le système de paiement national. Un compte personnel est une raison de s'arrêter.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

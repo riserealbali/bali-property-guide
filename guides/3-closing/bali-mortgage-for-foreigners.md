@@ -1,21 +1,10 @@
----
-title: "Can Foreigners Get a Mortgage in Bali? Financing Options That Exist"
-description: "Why a leasehold can't carry an Indonesian mortgage, who can borrow on Hak Pakai, BCA's 1.23% promo vs 11% floating rate, and the developer plans buyers use."
-canonical_url: "https://riserealbali.com/guides/bali-mortgage-for-foreigners/"
-language: en
-topics: ["mortgage", "financing", "payment plan", "Hak Tanggungan", "Hak Pakai"]
-areas: ["ungasan", "nyanyi"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Can foreigners get a mortgage in Bali? The financing that actually exists
 
 > **Short answer**
 >
 > In practice, no. Indonesian banks lend against a registered title, and most foreigners buy Bali villas on leasehold, which can't be pledged. A resident foreigner with a KITAS or KITAP can finance Hak Pakai property through a few programs, such as Permata's sharia plan for foreign workers. Most buyers use developer payment plans or borrow at home.
 
-[Read the full guide](https://riserealbali.com/guides/bali-mortgage-for-foreigners/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-mortgage-for-foreigners/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ What can secure a mortgage comes from Law 4/1996 and PP 18/2021, read with Hukum
 - [Can Foreigners Buy Property in Bali? What the Law Allows](../2-checks/can-foreigners-buy-property-in-bali.md)
 - [Bali Property Taxes for Foreigners: Buying, Owning, Selling](bali-property-taxes-for-foreigners.md)
 - [How to Buy Property in Bali, Step by Step (Including From Abroad)](how-to-buy-property-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

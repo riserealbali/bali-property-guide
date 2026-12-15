@@ -1,21 +1,10 @@
----
-title: "Pererenan Villas for Sale: Prices and Build Stages"
-description: "Pererenan villas cost a median Rp 7.06 bn across 27 villas in 13 projects. Prices by bedrooms, build stage, lease terms, and neighbors."
-canonical_url: "https://riserealbali.com/guides/pererenan-villas-for-sale/"
-language: en
-topics: ["Pererenan villas for sale", "Pererenan", "villas", "research", "prices"]
-areas: ["pererenan"]
-last_updated: "2026-11-09"
-author: "Dmitrii Rogov"
----
-
 # Pererenan Villas for Sale: 27 Villas Near the Beach Past Canggu
 
 > **Short answer**
 >
 > A villa in Pererenan has a median asking price of Rp 7.06 bn across 27 villas in 13 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. The middle half of villas costs Rp 5.22–13.58 bn. Two-bedroom villas are the most common.
 
-[Read the full guide](https://riserealbali.com/guides/pererenan-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pererenan-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Appartements à vendre à Karangasem : les prix dans l’est de Bali"
-description: "Comparez les prix affichés à Karangasem, la configuration des lots et l’avancement des travaux avant une visite. Rp 5,04 Md – Rp 11,15 Md."
-canonical_url: "https://riserealbali.com/fr/guides/karangasem-apartments-for-sale/"
-language: fr
-topics: ["Karangasem"]
-areas: []
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Appartements à vendre à Karangasem : les prix dans l’est de Bali
 
 > **En bref**
 >
 > Le relevé du catalogue Rise Real Bali à Karangasem comprend 7 lots avec prix dans 1 programmes. Les surfaces renseignées sont comprises entre 47,49 et 105,4 m². Les tableaux permettent de comparer les prix affichés, les types de lots et l’avancement des travaux avant de préparer une visite. Tous les lots de cet échantillon relèvent du même programme. La fourchette concerne cette seule opération.
 
-[En savoir plus](https://riserealbali.com/fr/guides/karangasem-apartments-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/appartements-a-vendre-karangasem/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Consultez les fiches du catalogue et demandez le plan à jour du lot qui vous in
 ### Comment préparer un budget de visite ?
 
 Dans un même programme, comparez l’étage, l’orientation et la surface intérieure. Pour un achat avant la livraison, demandez l’échéancier des paiements et un descriptif des finitions.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

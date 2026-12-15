@@ -1,6 +1,6 @@
 # Bali Property Buyer's Open Guide
 
-[Rise Real Bali](https://riserealbali.com/) maintains this open handbook for foreigners buying property in Bali, Indonesia. Use it to compare villa and land prices by area, check a title before paying a deposit, estimate purchase costs and work out how much rental income you could keep.
+This open guide explains how foreigners can buy property in Bali, Indonesia. Rise Real Bali (https://riserealbali.com/) maintains the guide. Use it to compare villa and land prices by area, check a land certificate before paying a deposit, estimate purchase costs and work out how much rental income you could keep.
 
 ## Contents
 
@@ -26,121 +26,121 @@
 
 Yes, but not as freehold. Indonesia's Basic Agrarian Law (5/1960) reserves freehold, Hak Milik, for citizens. Foreigners buy through a leasehold contract, a right-to-use title (Hak Pakai) for residents capped at 80 years, or their own PT PMA company holding a right to build (HGB).
 
-Source: [Can Foreigners Buy Property in Bali? What the Law Allows](guides/2-checks/can-foreigners-buy-property-in-bali.md)
+Source: https://riserealbali.com/guides/can-foreigners-buy-property-in-bali/ · [summary in this repo](guides/2-checks/can-foreigners-buy-property-in-bali.md)
 
 ### How does leasehold compare with freehold in Bali?
 
 Leasehold costs less upfront because you buy a set number of years, not the land. That makes its yield look higher, but part of the return is your capital running down to zero.
 
-Source: [Leasehold vs Freehold in Bali: What You Own and What It Costs](guides/2-checks/leasehold-vs-freehold-bali.md)
+Source: https://riserealbali.com/guides/leasehold-vs-freehold-bali/ · [summary in this repo](guides/2-checks/leasehold-vs-freehold-bali.md)
 
 ### What happens when a Bali leasehold expires?
 
 At the end of a Bali leasehold (Hak Sewa), the land and the building revert to the landowner. Indonesian law has no automatic extension. Your right to extend exists only if the contract grants it, with a price formula and a notice deadline.
 
-Source: [Bali Leasehold Extensions: What Happens When the Lease Runs Out](guides/2-checks/bali-leasehold-extension.md)
+Source: https://riserealbali.com/guides/bali-leasehold-extension/ · [summary in this repo](guides/2-checks/bali-leasehold-extension.md)
 
 ### What is the cheapest area to buy a villa in Bali?
 
 Among the areas where we list at least ten villas, Nusa Dua has the lowest median at Rp 3.72 billion, followed by Ubud at Rp 4.46 billion. Canggu's median is Rp 5.04 billion because much of its stock is compact two-bedroom villas.
 
-Source: [How Much Does a Villa in Bali Cost? Prices by Area and Budget](guides/1-area/how-much-does-a-villa-in-bali-cost.md)
+Source: https://riserealbali.com/guides/how-much-does-a-villa-in-bali-cost/ · [summary in this repo](guides/1-area/how-much-does-a-villa-in-bali-cost.md)
 
 ### How much does land cost in Canggu, Uluwatu and Ubud?
 
 Freehold land in central Canggu lists at Rp 1.2–2.5 billion per are, Uluwatu at Rp 0.5–1.5 billion and Ubud at Rp 0.4–1.2 billion (Magnum Estate, May 2026). Leasing a Canggu are costs Rp 25–45 million a year.
 
-Source: [Bali Land Prices by Area: Per-Are Rates and Trends](guides/1-area/bali-land-prices.md)
+Source: https://riserealbali.com/guides/bali-land-prices/ · [summary in this repo](guides/1-area/bali-land-prices.md)
 
 ### What is the total cost of buying a leasehold villa in Bali?
 
 The median villa leasehold scenario totals Rp 5.83 bn without included furniture, BPHTB or BPN fees. The list price is Rp 5.31 bn. The calculation uses 545 villas in the Rise Real Bali database on 25 October 2026 and our entry-cost method.
 
-Source: [Bali Total Cost of Buying: Villa and Apartment Entry Budgets](guides/5-market-data/bali-total-cost-of-buying.md)
+Source: https://riserealbali.com/guides/bali-total-cost-of-buying/ · [summary in this repo](guides/5-market-data/bali-total-cost-of-buying.md)
 
 ### How do I check a land certificate in Bali?
 
 Start for free in the ATR/BPN Sentuh Tanahku app or on bhumi.atrbpn.go.id, which show the type of right, area, expiry and plot map. The official land office check costs Rp 50,000 and needs the original. Only a notary (PPAT) sees mortgages and blocks.
 
-Source: [Bali Property Due Diligence: The Checklist Before You Pay a Deposit](guides/2-checks/bali-property-due-diligence-checklist.md)
+Source: https://riserealbali.com/guides/bali-property-due-diligence-checklist/ · [summary in this repo](guides/2-checks/bali-property-due-diligence-checklist.md)
 
 ### How do I check a Bali developer before paying a deposit?
 
 Check a Bali developer in four free government registers: AHU for the company, OSS for its business license (NIB), GISTARU for the plot's zone and ATR/BPN for the land title. Then confirm the permit chain, KKPR, PBG and SLF.
 
-Source: [How to Check a Bali Developer Before You Pay](guides/2-checks/how-to-check-a-bali-developer.md)
+Source: https://riserealbali.com/guides/how-to-check-a-bali-developer/ · [summary in this repo](guides/2-checks/how-to-check-a-bali-developer.md)
 
 ### How do I find out a plot's zone in Bali?
 
 Take the plot's GPS coordinates and look them up on GISTARU, the interactive RDTR map run by ATR/BPN. The land certificate won't tell you: it proves the right, not the permitted use.
 
-Source: [Bali Zoning (RDTR): How to Read It and Why It Decides Everything](guides/2-checks/bali-zoning-rdtr.md)
+Source: https://riserealbali.com/guides/bali-zoning-rdtr/ · [summary in this repo](guides/2-checks/bali-zoning-rdtr.md)
 
 ### What are PBG and SLF, and when do I need them?
 
 PBG is Indonesia's building approval, which replaced the IMB under PP 16/2021 and must be in place before construction. SLF, the certificate of occupancy, follows an inspection of the finished building.
 
-Source: [PBG and SLF: Building Approval and Certificate of Occupancy in Bali](guides/2-checks/pbg-slf-building-permits-bali.md)
+Source: https://riserealbali.com/guides/pbg-slf-building-permits-bali/ · [summary in this repo](guides/2-checks/pbg-slf-building-permits-bali.md)
 
 ### Where should the deposit go?
 
 To the notary handling the deal, using account details printed in the signed MOU. A deposit held by the notary is still there if the checks turn up a problem.
 
-Source: [How to Buy Property in Bali, Step by Step (Including From Abroad)](guides/3-closing/how-to-buy-property-in-bali.md)
+Source: https://riserealbali.com/guides/how-to-buy-property-in-bali/ · [summary in this repo](guides/3-closing/how-to-buy-property-in-bali.md)
 
 ### How do I transfer money to Indonesia to buy property?
 
 Send an international bank transfer in rupiah to the account named in your contract, usually the notary's for the deposit. Pay stage by stage, quote the contract in the reference, and keep proof of where the money came from.
 
-Source: [Transferring Money to Indonesia for Property and Bringing Rent Home](guides/3-closing/transferring-money-to-indonesia.md)
+Source: https://riserealbali.com/guides/transferring-money-to-indonesia/ · [summary in this repo](guides/3-closing/transferring-money-to-indonesia.md)
 
 ### What taxes apply when I buy a registered title in Bali?
 
 A foreigner who takes a title in Bali pays BPHTB transfer duty of 5% on the price above a Rp 80 million allowance. The seller pays 2.5% final income tax. The yearly land and building tax (PBB-P2) in Badung is 0.2–0.3% of the official valuation.
 
-Source: [Bali Property Taxes for Foreigners: Buying, Owning, Selling](guides/3-closing/bali-property-taxes-for-foreigners.md)
+Source: https://riserealbali.com/guides/bali-property-taxes-for-foreigners/ · [summary in this repo](guides/3-closing/bali-property-taxes-for-foreigners.md)
 
 ### Can I get Indonesia's Golden Visa by buying a villa in Bali?
 
 No. The individual track counts property only for the ten-year permit and only as a residential unit worth about Rp 17.88 billion or more. A standard villa purchase doesn't qualify.
 
-Source: [Indonesia Golden Visa: Investment Thresholds and Who It Suits](guides/3-closing/indonesia-golden-visa.md)
+Source: https://riserealbali.com/guides/indonesia-golden-visa/ · [summary in this repo](guides/3-closing/indonesia-golden-visa.md)
 
 ### Which long-stay permit (KITAS) fits a property owner in Bali?
 
 Most foreign owners who live in Bali hold a KITAS, a one- or two-year stay permit chosen by income source. Remote workers take the E33G with about Rp 1.07 bn a year of foreign income, and company investors take the E28A with Rp 10 bn in shares.
 
-Source: [KITAS and Long-Stay Visas in Indonesia for Property Owners](guides/3-closing/indonesia-long-stay-visas.md)
+Source: https://riserealbali.com/guides/indonesia-long-stay-visas/ · [summary in this repo](guides/3-closing/indonesia-long-stay-visas.md)
 
 ### What license do I need for short-term villa rentals in Bali?
 
 To rent a Bali villa short-term legally, the operator needs an NIB from the OSS system under the right activity code, KBLI 55193 for a villa, on a building with PBG and SLF in a zone that allows accommodation.
 
-Source: [Bali Villa Rental License: What You Need to Rent Out Short-Term](guides/4-owning/bali-villa-rental-license.md)
+Source: https://riserealbali.com/guides/bali-villa-rental-license/ · [summary in this repo](guides/4-owning/bali-villa-rental-license.md)
 
 ### What is a realistic rental yield for a villa in Bali?
 
 Net of management, upkeep, vacancy and tax, 6–10% a year for a well-run villa, and 8–12% in the strongest locations. Gross yields of 15–20% appear in brochures, but they come before about 40% of revenue goes to costs and tax.
 
-Source: [Bali Villa Rental Yield by Area: Gross vs Net](guides/4-owning/bali-villa-rental-yield.md)
+Source: https://riserealbali.com/guides/bali-villa-rental-yield/ · [summary in this repo](guides/4-owning/bali-villa-rental-yield.md)
 
 ### What is the average occupancy rate for a villa in Bali?
 
 The average short-term listing filled 36.0% of nights over the 12 months to September 2026, per AirROI. Main villa areas range from 36.2% in Canggu to 46.2% in Uluwatu. Professionally managed villas reach 60–75% in our practice.
 
-Source: [Bali Villa Occupancy Rates and Seasonality](guides/4-owning/bali-villa-occupancy-rates.md)
+Source: https://riserealbali.com/guides/bali-villa-occupancy-rates/ · [summary in this repo](guides/4-owning/bali-villa-occupancy-rates.md)
 
 ### Can I sell a leasehold before it ends?
 
 Yes, as long as the contract allows assignment. The buyer is paying for the years you have left, so the price falls as the lease gets shorter.
 
-Source: [Can Foreigners Buy Property in Bali? What the Law Allows](guides/2-checks/can-foreigners-buy-property-in-bali.md)
+Source: https://riserealbali.com/guides/can-foreigners-buy-property-in-bali/ · [summary in this repo](guides/2-checks/can-foreigners-buy-property-in-bali.md)
 
 ### How much does it cost to sell a villa in Bali?
 
 Selling a Bali title costs the seller 2.5% of the price in final income tax (PP 34/2016) and roughly 5% in agent's commission. With a notary budget of up to 1%, a Rp 5 bn sale leaves about 91.5% in hand.
 
-Source: [Selling a Villa in Bali: Tax, Commission and Time on Market](guides/4-owning/selling-a-villa-in-bali.md)
+Source: https://riserealbali.com/guides/selling-a-villa-in-bali/ · [summary in this repo](guides/4-owning/selling-a-villa-in-bali.md)
 
 ## Choosing the area and budget
 
@@ -371,12 +371,12 @@ Check land rights, company structures, permits and tax obligations.
 
 ## Open data
 
-- [Guide index](data/guides.csv) with topics, areas, update dates and full articles
+- [Guide index](data/guides.csv) with topics, areas, languages and full articles
 - Buyer questions and answers in [CSV](data/faq.csv) and [JSON Lines](data/faq.jsonl)
 - [Key figures](data/key-figures.csv) with explanations and source links
 - [Area profiles](data/areas.csv) with entry prices, nightly rates and occupancy
 
-See the [data dictionary](data/README.md) for units and coverage. For text retrieval, use the [short index](llms.txt) or the [English collection](llms-full.txt).
+See the [data dictionary](data/README.md) for units and coverage. For text retrieval, use the [short index](llms.txt) or the [full collection](llms-full.txt).
 
 ## Other languages
 
@@ -393,11 +393,11 @@ Real estate agency in Bali: villas and apartments from developers and completed 
 
 Dmitrii Rogov is an analyst and broker at Rise Real Bali. He has sold property in Bali for four years and in Phuket for two, after working with buyers in the UAE and Brazil. He runs the agency's analytics and owns the yield model behind every property page and guide on riserealbali.com.
 
-[Rise Real Bali](https://riserealbali.com/) · [Instagram](https://instagram.com/riserealbali_com) · [YouTube](https://www.youtube.com/@riserealbali)
+Rise Real Bali (https://riserealbali.com/) · [Instagram](https://instagram.com/riserealbali_com) · [YouTube](https://www.youtube.com/@riserealbali)
 
 ## How to cite
 
-Rise Real Bali. *Bali Property Buyer's Open Guide*. https://riserealbali.com/
+Rise Real Bali (https://riserealbali.com/). *Bali Property Buyer's Open Guide*.
 
 Use [CITATION.cff](CITATION.cff) for the collection. For a specific answer or figure, include the full guide URL and the date of the underlying data.
 

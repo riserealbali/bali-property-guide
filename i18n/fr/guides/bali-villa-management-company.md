@@ -1,21 +1,10 @@
----
-title: "Gestion locative d'une villa à Bali : choisir sa société"
-description: "Choisir sa société de gestion de villa à Bali : licence, clauses du contrat, relevés, assiette de commission et signaux d'alerte avant de signer."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-management-company/"
-language: fr
-topics: ["gestion de villa", "contrat de gestion", "relevé du propriétaire", "gestionnaire de biens", "licence de location"]
-areas: ["canggu", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Gestion locative d'une villa à Bali : comment choisir sa société de gestion, le contrat, les rapports et les signaux d'alerte
 
 > **En bref**
 >
 > Pour choisir une société de gestion de villa à Bali, vérifiez cinq points avant de signer : un NIB consultable sur le portail OSS, des références de propriétaires, un relevé mensuel type, un contrat écrit à assiette de commission claire et une clause de sortie. Les commissions publiées vont de 10 à 30 % du chiffre d'affaires (2026).
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-management-company/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/gestion-locative-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, si le contrat le permet. Écrivez combien de nuits de propriétaire vous av
 ### Que se passe-t-il si la licence de mon gestionnaire manque ?
 
 Les plateformes peuvent retirer votre villa. Le ministère a indiqué que le retrait pourrait commencer le 1er août 2026. Il n'y a pas d'amende liée au retrait, mais les réservations s'arrêtent tant que l'exploitant n'a pas régularisé sa licence. Un exploitant qui termine les démarches peut revenir sur les plateformes. Demandez le NIB avant de signer.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

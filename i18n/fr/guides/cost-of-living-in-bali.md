@@ -1,21 +1,10 @@
----
-title: "Coût de la vie à Bali : budget mensuel par foyer"
-description: "Le budget mensuel d’un expatrié à Bali pour une personne seule, un couple et une famille : loyer, alimentation, charges, transport, assurance et scolarité."
-canonical_url: "https://riserealbali.com/fr/guides/cost-of-living-in-bali/"
-language: fr
-topics: ["coût de la vie", "budget", "loyer", "courses", "écoles"]
-areas: ["seminyak", "nusa-dua"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Coût de la vie à Bali : le budget mensuel d'une personne seule, d'un couple et d'une famille
 
 > **En bref**
 >
 > Hors loyer, une personne vit à Bali avec environ Rp 5,2 M par mois, un couple avec Rp 11,8 M et une famille dont l'enfant fréquente une école internationale avec Rp 31,8 M, selon notre relevé de septembre 2026. Le loyer s'y ajoute : de Rp 6,8 M pour un appartement à Denpasar à Rp 36 M pour une villa à Canggu.
 
-[En savoir plus](https://riserealbali.com/fr/guides/cost-of-living-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/cout-de-la-vie-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ L'assurance publique, BPJS Kesehatan, coûte Rp 150 000 par mois en première 
 ### Combien coûtent les écoles internationales à Bali ?
 
 Les frais de scolarité annuels vont d'environ Rp 117 M pour la maternelle à la Canggu Community School à Rp 319 M pour les deux dernières années du lycée à la Green School en 2025-2026, avant les frais d'inscription et les contributions annuelles.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

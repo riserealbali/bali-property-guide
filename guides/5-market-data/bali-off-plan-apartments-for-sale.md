@@ -1,21 +1,10 @@
----
-title: "Off-Plan Apartments for Sale in Bali: Prices"
-description: "Off-plan apartments for sale in Bali: 173 units in 49 projects, median Rp 2.83 bn. Prices by type, area, bedrooms, and lease term."
-canonical_url: "https://riserealbali.com/guides/bali-off-plan-apartments-for-sale/"
-language: en
-topics: ["Bali off-plan apartments for sale", "off-plan", "apartments", "research"]
-areas: ["uluwatu", "ungasan", "nuanu"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Off-Plan Apartments for Sale in Bali: 173 Units in 49 Projects
 
 > **Short answer**
 >
 > Off-plan apartments for sale in Bali range from Rp 920 mn to Rp 37.17 bn across 173 units in 49 projects. The median asking price is Rp 2.83 bn, and the median size is 44.1 m². Completed apartments have the same median. Most off-plan units are in Uluwatu, Ungasan, and Nuanu. The figures come from the Rise Real Bali snapshot.
 
-[Read the full guide](https://riserealbali.com/guides/bali-off-plan-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-off-plan-apartments-for-sale/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 27 November 2026. Main sample: 
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md)
 - [Buying Off-Plan in Bali: Deposits, Payment Schedules and Handover](../2-checks/buying-off-plan-villa-bali.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

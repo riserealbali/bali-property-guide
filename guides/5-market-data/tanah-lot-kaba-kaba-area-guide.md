@@ -1,21 +1,10 @@
----
-title: "Tanah Lot and Kaba-Kaba: Land and Roads Near Nuanu"
-description: "Kaba-Kaba land from Rp 385 mn per are, leasehold at Rp 10–13.5 mn yearly, drives to Canggu and Nuanu, and RDTR checks before any deposit."
-canonical_url: "https://riserealbali.com/guides/tanah-lot-kaba-kaba-area-guide/"
-language: en
-topics: ["Kaba-Kaba", "Tanah Lot", "Beraban", "Tabanan land", "research"]
-areas: ["nyanyi"]
-last_updated: "2026-10-29"
-author: "Dmitrii Rogov"
----
-
 # Tanah Lot and Kaba-Kaba: Roads, Land and Checks Near Nuanu
 
 > **Short answer**
 >
 > Kaba-Kaba freehold starts at Rp 385 mn per are. Leasehold costs Rp 10–13.5 mn per are per year, based on October DotProperty listings and a Betterplace overview. Canggu is 20–25 minutes away, and Nuanu is 10–15 minutes away. Bali Home Immo puts average Beraban freehold at Rp 650 mn per are.
 
-[Read the full guide](https://riserealbali.com/guides/tanah-lot-kaba-kaba-area-guide/)
+Source: Rise Real Bali, https://riserealbali.com/guides/tanah-lot-kaba-kaba-area-guide/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Land figures come from DotProperty listings and Bali Home Immo and Betterplace o
 - [Bali Land Price Growth by Area: Three- to Ten-Year Series](bali-land-price-growth-by-area.md)
 - [Bedugul Highlands: Climate, Roads and Lake Beratan Land](bedugul-highlands-guide.md)
 - [Gianyar Coast: Keramas, Saba and Lebih Land Prices](gianyar-coast-keramas-saba-guide.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

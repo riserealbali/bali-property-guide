@@ -1,21 +1,10 @@
----
-title: "Three-bedroom apartments for sale in Bali: asking prices and sizes"
-description: "Compare current asking prices in Bali. Find the layouts and stages worth checking before a viewing. Rp 4.95 bn – Rp 12.78 bn."
-canonical_url: "https://riserealbali.com/guides/bali-3-bedroom-apartments-for-sale/"
-language: en
-topics: ["Bali"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # Three-bedroom apartments for sale in Bali: asking prices and sizes
 
 > **Short answer**
 >
 > December 10 snapshot. Asking prices in this sample range from Rp 4.95 bn – Rp 12.78 bn. The Rise Real Bali catalog snapshot for Bali contains 8 priced listings across 8 listed developments. Where sizes are recorded, floor areas run from 108 to 310 m². The tables show the asking prices by layout and construction stage so you can select comparable units before arranging a viewing.
 
-[Read the full guide](https://riserealbali.com/guides/bali-3-bedroom-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-3-bedroom-apartments-for-sale/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ Rise Real Bali Airtable Units snapshot, December 10, 2026. Includes listings mar
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

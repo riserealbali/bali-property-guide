@@ -1,21 +1,10 @@
----
-title: "Límite de altura en Bali: la regla de los 15 metros"
-description: "Límite de altura en Bali: 15 metros según la Perda 2/2023, artículo 100. Cómo se mide, quién queda exento, qué supone para tu vista y la idea de los 45 metros."
-canonical_url: "https://riserealbali.com/es/guides/bali-building-height-limit/"
-language: es
-topics: ["Límite de altura", "Regla de los 15 metros", "Zonificación", "Perda 2/2023", "Comprar villa"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # La regla de los 15 metros: hasta dónde puedes construir en Bali, quién se libra y si va a cambiar
 
 > **En resumen**
 >
 > El límite de altura en Bali es de 15 metros sobre el suelo (Perda 2/2023, artículo 100), medidos hasta donde la pared se une con el tejado inclinado. Torres de telecomunicaciones, templos, hospitales y pocas categorías más pueden superarlo. Villas y apartamentos, no. Una propuesta de 2026 para llegar a 45 metros en algunas zonas costeras sigue sin decisión.
 
-[Leer más](https://riserealbali.com/es/guides/bali-building-height-limit/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/limite-altura-edificios-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Todavía no. En 2026 una comisión especial del parlamento planteó hasta 45 met
 ### ¿Protege la regla de los 15 metros mi vista al mar?
 
 Solo en parte. Impide las torres, pero un vecino puede construir cuatro o cinco niveles dentro de los retranqueos y coeficientes de su parcela. Mira en el mapa de zonificación GISTARU qué pueden albergar las parcelas que tienes delante, y escribe en el contrato la posición de la parcela y los retranqueos.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

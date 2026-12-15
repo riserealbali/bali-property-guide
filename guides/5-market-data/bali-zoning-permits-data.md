@@ -1,21 +1,10 @@
----
-title: "Bali New-Build Zoning: Data From 486 Projects"
-description: "63% of Bali new builds are in tourism zones, 33% residential; Ungasan 54% residential. PBG and SLF status by stage. Rise Real Bali research."
-canonical_url: "https://riserealbali.com/guides/bali-zoning-permits-data/"
-language: en
-topics: ["zoning", "RDTR", "PBG", "SLF", "research"]
-areas: ["uluwatu", "canggu", "ubud", "ungasan", "pererenan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Zoning and Permits of Bali New Builds: Where Short-Term Rental Works and What About PBG and SLF
 
 > **Short answer**
 >
 > In the Rise Real Bali database as of 9 October 2026, 63% of Bali new builds with a known zone (308 of 486 projects) sit in a tourism or mixed zone and 33% in a residential zone. The residential share ranges from 14% in Seseh and 19% in Uluwatu to 54% in Ungasan. 61% of off-plan projects hold a PBG building permit, and another 31% are applying.
 
-[Read the full guide](https://riserealbali.com/guides/bali-zoning-permits-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-zoning-permits-data/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Source: Rise Real Bali project database (Airtable), zone and permit data from de
 - [PBG and SLF: Building Approval and Certificate of Occupancy in Bali](../2-checks/pbg-slf-building-permits-bali.md)
 - [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](cost-to-build-a-villa-in-bali.md)
 - [Bali Property Market Report 2026: Demand, Rents and Zoning](../1-area/bali-property-market-report-2026.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

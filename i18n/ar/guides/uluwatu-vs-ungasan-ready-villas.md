@@ -1,21 +1,10 @@
----
-title: "Uluwatu أم Ungasan؟ أين تشتري منزلاً مكتملاً؟"
-description: "قارن أسعار العروض في Uluwatu / Ungasan وأنواع الوحدات ومراحل البناء قبل تحديد موعد المعاينة. 2.19 مليار روبية – 12.56 مليار روبية."
-canonical_url: "https://riserealbali.com/ar/guides/uluwatu-vs-ungasan-ready-villas/"
-language: ar
-topics: ["Uluwatu / Ungasan"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu أم Ungasan؟ أين تشتري منزلاً مكتملاً؟
 
 > **باختصار**
 >
 > عينة 10 ديسمبر. نطاق الأسعار المطلوبة 2.19 مليار روبية – 12.56 مليار روبية. تتضمن عينة دليل Rise Real Bali في Uluwatu / Ungasan نحو 26 عروض بأسعار محددة ضمن 18 مشاريع في السجل. تتراوح المساحات المذكورة بين 50 و284 م². تساعدك الجداول على مقارنة الأسعار المطلوبة وأنواع الوحدات ومراحل البناء قبل ترتيب معاينة.
 
-[المزيد](https://riserealbali.com/ar/guides/uluwatu-vs-ungasan-ready-villas/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/uluwatu-vs-ungasan-ready-villas/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كيف أحدد ميزانية المعاينة؟
 
 قارن مساحة المنزل والأرض وعدد غرف النوم وقائمة التجهيزات المكتوبة. أثناء المعاينة افحص الوحدة المحددة وجرّب المعدات واسأل عن الموعد الذي يمكن فيه تسليم الفيلا خالية من الشاغلين.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

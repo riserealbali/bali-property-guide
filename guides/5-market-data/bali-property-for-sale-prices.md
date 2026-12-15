@@ -1,21 +1,10 @@
----
-title: "Bali Property for Sale: Prices by Type and Area"
-description: "Bali property for sale: median Rp 3.98 bn across 1,112 new builds. Prices by type and area, leasehold and freehold, how foreigners buy."
-canonical_url: "https://riserealbali.com/guides/bali-property-for-sale-prices/"
-language: en
-topics: ["Bali property for sale", "research", "prices", "buying", "new builds"]
-areas: ["uluwatu", "ubud", "canggu", "nusa-dua"]
-last_updated: "2026-10-22"
-author: "Dmitrii Rogov"
----
-
 # Bali Property for Sale: What's on the Market, What It Costs and How to Buy — 1,112 Unit Types
 
 > **Short answer**
 >
 > New-build property in Bali costs a median Rp 3.98 bn, based on 1,112 unit types in the Rise Real Bali database as of 22 October 2026. Villas make up half the market at a median Rp 5.29 bn; apartments cost Rp 2.65 bn. Foreigners buy on leasehold or hold freehold through a PT PMA company. Uluwatu has the most supply.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-for-sale-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-for-sale-prices/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [Bali House for Sale: Prices of 2–4 Bedroom Villas by Area](bali-house-for-sale-prices.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

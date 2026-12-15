@@ -1,21 +1,10 @@
----
-title: "Villas à vendre à Canggu : prix, chambres et durée du bail"
-description: "Villa à vendre à Canggu : prix médian Rp 6,20 Md sur 59 typologies. Prix par chambres et stade de chantier, biens achevés, leasehold et pleine propriété."
-canonical_url: "https://riserealbali.com/fr/guides/canggu-villas-for-sale/"
-language: fr
-topics: ["villa à vendre Canggu", "Canggu", "étude", "villas", "prix"]
-areas: ["canggu"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Villas à vendre à Canggu : prix de 59 typologies, chambres et durée du bail
 
 > **En bref**
 >
 > Une villa à vendre à Canggu coûte Rp 6,20 Md en médiane. Le calcul porte sur 59 typologies de la base Rise Real Bali au 24 octobre 2026. La moitié centrale va de Rp 4,41 Md à Rp 10,97 Md. La médiane est de Rp 39,8 M le m². 25 typologies sont achevées ; les autres sont encore en construction.
 
-[En savoir plus](https://riserealbali.com/fr/guides/canggu-villas-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/villas-a-vendre-canggu/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Oui, en leasehold, ou en pleine propriété via une société PT PMA.
 ### Combien de projets sont recensés ?
 
 36 projets, dont 45 typologies marquées en vente.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

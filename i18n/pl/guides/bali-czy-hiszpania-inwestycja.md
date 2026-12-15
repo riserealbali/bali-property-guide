@@ -1,21 +1,10 @@
----
-title: "Bali czy Hiszpania: gdzie apartament wakacyjny daje więcej netto"
-description: "Bali czy Hiszpania dla polskiego inwestora: rejestr najmu od lipca 2025, podatek IRNR, polski ryczałt od czynszu za granicą i stopa zwrotu netto."
-canonical_url: "https://riserealbali.com/pl/guides/bali-czy-hiszpania-inwestycja/"
-language: pl
-topics: ["Hiszpania", "porównanie", "stopa zwrotu netto", "podatek od najmu", "leasehold"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-27"
-author: "Dmitrii Rogov"
----
-
 # Bali czy Hiszpania: gdzie apartament wakacyjny daje więcej netto
 
 > **W skrócie**
 >
 > Willa na Bali w dobrym zarządzaniu daje 6–10% netto rocznie, a w najlepszych lokalizacjach 8–12% – to już po kosztach i podatku. W Hiszpanii ogólnokrajowa rentowność brutto z najmu spadła pod koniec 2025 r. do około 3% (Banco de España), a od lipca 2025 r. każdy najem krótkoterminowy wymaga wpisu do jednego, krajowego rejestru. Polski rezydent podatkowy płaci od czynszu w obu krajach, tylko w innej kolejności.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-czy-hiszpania-inwestycja/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/bali-czy-hiszpania-inwestycja/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ W naszym modelu willa na Bali daje więcej netto – 6–10% rocznie, 8–12% w 
 ### Czym różni się własność w Hiszpanii od własności na Bali?
 
 W Hiszpanii kupujesz nieruchomość na pełną własność (freehold), którą dziedziczą spadkobiercy. Na Bali cudzoziemiec zwykle kupuje leasehold na 25–30 lat; rezydenci mogą zarejestrować Hak Pakai, prawo użytkowania, na dom od Rp 5 mld.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

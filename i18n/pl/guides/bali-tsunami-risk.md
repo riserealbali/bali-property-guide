@@ -1,21 +1,10 @@
----
-title: "Tsunami na Bali: historia, ostrzeżenia i wybór działki"
-description: "Ryzyko tsunami na Bali w faktach: fale zapisane od 1815 r., czasy ostrzeżeń, syreny, ewakuacja, wysokość według okolic i co sprawdzić przed zakupem nad morzem."
-canonical_url: "https://riserealbali.com/pl/guides/bali-tsunami-risk/"
-language: pl
-topics: ["tsunami", "trzęsienia ziemi", "BMKG", "nieruchomości nad morzem", "bezpieczeństwo"]
-areas: ["kuta", "sanur", "nusa-dua", "uluwatu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Tsunami na Bali: co się zdarzyło, jak działają ostrzeżenia i co sprawdzić przed zakupem
 
 > **W skrócie**
 >
 > Tak, ale rzadko. Najgorsza zapisana fala uderzyła w północne wybrzeże w 1815 r. i miała 2–3 metry, a fala z 1994 r. dotarła do 5 metrów na południowym zachodzie. BMKG podaje, że alarmy wychodzą dziś w ciągu 3 minut. Przy willi nad morzem sprawdź wysokość działki nad poziomem morza i drogę pieszo na wyżej położony teren.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-tsunami-risk/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/tsunami-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie w polisie podstawowej. Ochrona od trzęsienia ziemi to rozszerzenie, które 
 ### Ile trzęsień ziemi ma Bali rocznie?
 
 Stacja geofizyczna w Denpasar zarejestrowała 547 w regionie Bali w 2025 r. i 582 w 2024 r. W zeszłym roku ludzie odczuli dziesięć z nich, a najsilniejsze miało magnitudę 5,4. Większość zdarzeń jest za mała, by je zauważyć, ale płytkie wstrząsy przy źle zbudowanych domach nadal mogą narobić szkód.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

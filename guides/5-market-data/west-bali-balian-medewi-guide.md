@@ -1,21 +1,10 @@
----
-title: "West Bali: Balian and Medewi Surf, Roads and Land Prices"
-description: "Balian and Medewi: land from Rp 210 mn per are in isolated listings, surf conditions, airport drives, and conflicting Gilimanuk–Mengwi schedules."
-canonical_url: "https://riserealbali.com/guides/west-bali-balian-medewi-guide/"
-language: en
-topics: ["West Bali", "Balian", "Medewi", "Bali land", "research"]
-areas: []
-last_updated: "2026-10-30"
-author: "Dmitrii Rogov"
----
-
 # West Bali: Balian and Medewi Surf, Roads and Land Prices
 
 > **Short answer**
 >
 > Beachfront land in Balian is offered at Rp 500 mn to Rp 1 bn per are in a 2025 Bali Home Immo overview. These are asking prices, not completed sales. Individual listings away from the water and around Medewi range from Rp 210 mn to Rp 450 mn per are. Two sources put the airport-to-Balian drive at 1.5–2 hours.
 
-[Read the full guide](https://riserealbali.com/guides/west-bali-balian-medewi-guide/)
+Source: Rise Real Bali, https://riserealbali.com/guides/west-bali-balian-medewi-guide/
 
 ## Key figures
 
@@ -87,3 +76,5 @@ Land figures come from overviews and listings published in 2025–2026 or undate
 - [Gianyar Coast: Keramas, Saba and Lebih Land Prices](gianyar-coast-keramas-saba-guide.md)
 - [Tanah Lot and Kaba-Kaba: Land and Roads Near Nuanu](tanah-lot-kaba-kaba-area-guide.md)
 - [Bali Land Size per Villa: 1–4 Bedrooms and a Pool](bali-land-size-per-villa.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

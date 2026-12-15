@@ -1,21 +1,10 @@
----
-title: "How to Buy Property in Bali, Step by Step (Including From Abroad)"
-description: "How to buy property in Bali as a foreigner: pick leasehold, Hak Pakai or PT PMA, park a 10% deposit with the notary, then close from abroad by apostille."
-canonical_url: "https://riserealbali.com/guides/how-to-buy-property-in-bali/"
-language: en
-topics: ["buying process", "leasehold", "Hak Pakai", "apostille", "notary"]
-areas: ["uluwatu", "kedungu", "virgin-beach"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # How to buy property in Bali, step by step, including from abroad
 
 > **Short answer**
 >
 > A foreigner buys Bali property through one of three legal structures: leasehold, Hak Pakai or a PT PMA company. The sequence: pick a structure, reserve with a deposit the notary holds, run due diligence, sign before a notary or PPAT, then take the keys. A clean deal closes in four to eight weeks, per Excel Bali's 2026 guide.
 
-[Read the full guide](https://riserealbali.com/guides/how-to-buy-property-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/how-to-buy-property-in-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ The sequence follows the deals we've handled in Bali from 2023 to 2026. Timings 
 - [Bali Property Transaction Support: What a Buyer's Agent Handles](../8-ownership-law-tax/bali-property-transaction-support.md)
 - [Leasehold vs Freehold in Bali: What You Own and What It Costs](../2-checks/leasehold-vs-freehold-bali.md)
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](bali-mortgage-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

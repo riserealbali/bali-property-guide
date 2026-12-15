@@ -1,21 +1,10 @@
----
-title: "¿Merece la pena invertir en Bali? Un modelo a 10 años"
-description: "Modelo a 10 años de una villa en leasehold en Bali: ingresos por alquiler, consumo del leasehold, precio de salida y TIR en tres escenarios de ocupación."
-canonical_url: "https://riserealbali.com/es/guides/is-bali-property-a-good-investment/"
-language: es
-topics: ["inversión", "TIR", "leasehold", "Canggu", "rentabilidad del alquiler"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # ¿Merece la pena invertir en Bali? Un modelo a 10 años
 
 > **En resumen**
 >
 > Puede serlo, si compras para tener ingresos por alquiler y pagas un precio justo por los años que le quedan al leasehold. En nuestro modelo a 10 años, una villa en Canggu de Rp 4.000 millones devuelve cerca de 1,5 veces lo invertido, una TIR cercana al 5 %. Al 50 % de ocupación y con tarifas planas, apenas recupera el dinero. Si en España te han prometido un «10–15 % neto» en Bali, pide que te lo desglosen: casi siempre es bruto.
 
-[Leer más](https://riserealbali.com/es/guides/is-bali-property-a-good-investment/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/merece-la-pena-invertir-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Las agencias sitúan el crecimiento del precio del suelo entre el 15 % y el 30 %
 ### ¿Está saturado el mercado de Bali?
 
 En parte sí. En el año hasta septiembre de 2026, los anuncios de corta estancia en Pererenan crecieron un 45,6 % mientras el ingreso por anuncio caía un 27,9 % (AirROI). Uluwatu fue la única zona que mantuvo su ingreso por anuncio, de las que sigue AirROI para nosotros.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

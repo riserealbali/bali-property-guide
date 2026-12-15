@@ -1,21 +1,10 @@
----
-title: "Sprzedaż willi na Bali: podatki, prowizja, czas sprzedaży"
-description: "Sprzedaż willi na Bali: podatek 2,5% od ceny, cesja leasehold 10% albo 20%, prowizja 5%, limity notariusza, przykład Rp 5 mld i czas sprzedaży."
-canonical_url: "https://riserealbali.com/pl/guides/selling-a-villa-in-bali/"
-language: pl
-topics: ["sprzedaż", "podatek od zbycia", "PPh final", "prowizja", "leasehold"]
-areas: ["canggu", "ungasan", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Sprzedaż willi na Bali: podatki, prowizja i czas sprzedaży
 
 > **W skrócie**
 >
 > Sprzedaż nieruchomości na Bali z pełnym prawem własności kosztuje sprzedającego 2,5% ceny w podatku dochodowym (PP 34/2016) i około 5% prowizji agenta. Przy notariuszu budżetowanym do 1% sprzedaż za Rp 5 mld zostawia w ręku około 91,5%. Cesję leasehold często opodatkowuje się jak dochód z najmu – stawką 10% albo 20%.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/selling-a-villa-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/sprzedaz-willi-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Dla cesji leasehold nie napisano osobnego przepisu. Wielu praktyków traktuje j�
 ### Czy mogę wyprowadzić środki ze sprzedaży z Indonezji?
 
 Tak, przez autoryzowany bank. Od 2026 r. banki proszą o dokumenty potwierdzające przy mniejszych niż wcześniej przelewach wychodzących, więc trzymaj gotowe akt, umowę i potwierdzenie podatku.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

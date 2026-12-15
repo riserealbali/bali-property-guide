@@ -1,21 +1,10 @@
----
-title: "Uluwatu ou Ungasan : où acheter une maison achevée ?"
-description: "Comparez les prix affichés à Uluwatu / Ungasan, la configuration des lots et l’avancement des travaux avant une visite. Rp 2,19 Md – Rp 12,56 Md."
-canonical_url: "https://riserealbali.com/fr/guides/uluwatu-vs-ungasan-ready-villas/"
-language: fr
-topics: ["Uluwatu / Ungasan"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu ou Ungasan : où acheter une maison achevée ?
 
 > **En bref**
 >
 > Relevé du 10 décembre. Prix affichés : Rp 2,19 Md – Rp 12,56 Md. Le relevé du catalogue Rise Real Bali à Uluwatu / Ungasan comprend 26 lots avec prix dans 18 programmes. Les surfaces renseignées sont comprises entre 50 et 284 m². Les tableaux permettent de comparer les prix affichés, les types de lots et l’avancement des travaux avant de préparer une visite.
 
-[En savoir plus](https://riserealbali.com/fr/guides/uluwatu-vs-ungasan-ready-villas/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/uluwatu-ungasan-acheter-maison-achevee/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Catalogue immobilier. Commencez par des villas de taille similaire dans des sect
 ### Comment préparer un budget de visite ?
 
 Comparez les surfaces de la maison et du terrain, le nombre de chambres et l’inventaire écrit. Lors de la visite, inspectez le lot exact, testez les équipements et demandez à quelle date la villa pourra être remise libre d’occupation.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Cemagi Villas for Sale: Prices and House Size"
-description: "Cemagi villas cost a median Rp 5.23 bn across 12 villas in 10 projects. Price per m², completed villas, and Canggu comparison."
-canonical_url: "https://riserealbali.com/guides/cemagi-villas-for-sale/"
-language: en
-topics: ["Cemagi villas for sale", "Cemagi", "villas", "research", "prices"]
-areas: ["cemagi"]
-last_updated: "2026-11-07"
-author: "Dmitrii Rogov"
----
-
 # Cemagi Villas for Sale: 12 Villas With More House for the Money
 
 > **Short answer**
 >
 > A villa in Cemagi has a median asking price of Rp 5.23 bn across 12 villas in 10 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. Each square meter costs less here than in Canggu and Pererenan. Half of the villas are already completed.
 
-[Read the full guide](https://riserealbali.com/guides/cemagi-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/cemagi-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Cómo comprobar una promotora en Bali antes de pagar"
-description: "Cómo elegir y comprobar una promotora en Bali: cuatro registros gratuitos (AHU, OSS, GISTARU, BPN), KKPR, PBG y SLF, y la regla del 20 % para firmar el PPJB."
-canonical_url: "https://riserealbali.com/es/guides/how-to-check-a-bali-developer/"
-language: es
-topics: ["promotoras", "PPJB", "PBG", "OSS", "depósito en garantía"]
-areas: ["canggu", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Cómo comprobar una promotora en Bali antes del primer pago
 
 > **En resumen**
 >
 > Una promotora de Bali se comprueba en cuatro registros públicos y gratuitos: AHU para la sociedad, OSS para su licencia de actividad (NIB), GISTARU para la zona de la parcela y ATR/BPN para el certificado del suelo. Después se confirma la cadena de licencias: KKPR, PBG y SLF. Según el PP 12/2021, el contrato privado de compraventa (PPJB) exige tener construido el 20 % del proyecto.
 
-[Leer más](https://riserealbali.com/es/guides/how-to-check-a-bali-developer/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/como-elegir-promotora-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Tan seguro como los papeles de lo que compras. Con suelo comprobado, PBG concedi
 ### ¿Dónde encuentro opiniones sobre promotoras de Bali?
 
 En foros y grupos de chat de expatriados hay muchas, y muy desiguales. Es más fiable visitar un proyecto que la promotora ya haya entregado, preguntar a sus propietarios cómo fue la entrega y comprobar si ese edificio tiene SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

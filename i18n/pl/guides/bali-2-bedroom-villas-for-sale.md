@@ -1,21 +1,10 @@
----
-title: "Wille z dwiema sypialniami na sprzedaż na Bali: co kupisz za swój budżet"
-description: "Wille z dwiema sypialniami na sprzedaż na Bali: mediana Rp 5,00 mld dla 210 ofert. Co kupisz w każdym budżecie, lokalizacje i etapy budowy."
-canonical_url: "https://riserealbali.com/pl/guides/bali-2-bedroom-villas-for-sale/"
-language: pl
-topics: ["willa z dwiema sypialniami Bali", "wille na sprzedaż", "wille", "analizy", "ceny"]
-areas: ["ubud", "uluwatu", "canggu", "ungasan"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Wille z dwiema sypialniami na sprzedaż na Bali: 210 ofert według budżetu i lokalizacji
 
 > **W skrócie**
 >
 > Willa z dwiema sypialniami na sprzedaż na Bali ma medianę ceny ofertowej Rp 5,00 mld. To wynik dla 210 ofert ze 165 projektów. Środkowa połowa kosztuje Rp 4,01–6,16 mld. Najwięcej wyboru jest w Ubud, Uluwatu i Canggu. Dane pochodzą z bazy Rise Real Bali, stan na 15 listopada 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-2-bedroom-villas-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wille-z-dwiema-sypialniami-na-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Gotowe wille mają medianę Rp 4,94 mld, blisko mediany ogólnej.
 ### Czy obcokrajowiec może kupić willę z dwiema sypialniami?
 
 Tak, w leasehold albo przez spółkę PT PMA z tytułem HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Ceny nowych inwestycji na Bali: dane z 395 projektów"
-description: "Cena za m² na Bali w 2026: mediana Rp 53,3 mln w 395 nowych inwestycjach. Ceny według rejonów, odległości od plaży i typu. Badanie Rise Real Bali."
-canonical_url: "https://riserealbali.com/pl/guides/bali-new-build-prices-2026/"
-language: pl
-topics: ["ceny nieruchomości na Bali", "badanie", "cena za m²", "rejony", "nowe inwestycje"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Ile kosztuje nieruchomość na Bali? Ceny z 395 nowych inwestycji według rejonów
 
 > **W skrócie**
 >
 > Mediana ceny ofertowej metra kwadratowego w nowych inwestycjach na Bali wynosi Rp 53,3 mln. Dane obejmują 1 048 typów lokali w 364 projektach z bazy Rise Real Bali, stan na 9 października 2026. Najdroższy rejon to Nuanu, Rp 70,7 mln za m². Najtańsze są Umalas, Cemagi i Ubud. Mediana ceny studia to Rp 2,27 mld, a willi z dwiema sypialniami Rp 5,04 mld.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-new-build-prices-2026/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ceny-nowych-inwestycji-bali-2026/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tak, ale rzadko: w naszej bazie to 7% typów lokali, głównie studia i małe ap
 ### Skąd pochodzą te dane?
 
 Z bazy projektów Rise Real Bali: cenniki deweloperów, tabele dostępności i prezentacje zebrane w jednej tabeli, stan na 9 października 2026. Mediany są dostępne w pliku CSV.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

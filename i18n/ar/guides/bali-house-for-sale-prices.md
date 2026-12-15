@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في بالي: أسعار فلل 2–4 غرف نوم حسب المنطقة"
-description: "فلل للبيع في بالي: الوسيط 6.02 مليار روبية عبر 409 فلل من غرفتين إلى أربع. شراء فيلا في بالي: الأسعار حسب الغرف والمنطقة، الأرض والمسبح."
-canonical_url: "https://riserealbali.com/ar/guides/bali-house-for-sale-prices/"
-language: ar
-topics: ["فلل للبيع في بالي", "أبحاث", "فلل", "منزل عائلي", "أسعار"]
-areas: ["uluwatu", "ubud", "canggu", "ungasan"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في بالي: أسعار 409 فلل من غرفتين إلى أربع غرف نوم، والأراضي والمناطق
 
 > **باختصار**
 >
 > وسيط سعر فيلا من غرفتين إلى أربع غرف نوم في بالي 6.02 مليار روبية، بحسب 409 فلل في قاعدة بيانات Rise Real Bali بتاريخ 23 أكتوبر 2026. وسيط المنزل 150 م² على أرض 177 م². غرفتا نوم بـ 5.04 مليار روبية، وثلاث غرف بـ 7.30 مليار روبية. أولواتو وأوبود الأكثر عرضاً. يشتري الأجانب بالإيجار الطويل.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-house-for-sale-prices/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-house-for-sale-prices/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن للأجانب شراء فيلا في بالي؟
 
 نعم، بالإيجار الطويل، أو بالتملك الحر عبر شركة PT PMA.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

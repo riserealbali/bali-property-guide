@@ -1,21 +1,10 @@
----
-title: "التملك الحر أم الإيجار الطويل في بالي: ماذا تشتري بالضبط"
-description: "الإيجار الطويل أم التملك الحر في بالي: أسعار الدخول، حد Hak Pakai، لماذا يبدو عائد الإيجار الطويل أعلى، ولماذا يقل سعره كلما قصرت مدته."
-canonical_url: "https://riserealbali.com/ar/guides/leasehold-vs-freehold-bali/"
-language: ar
-topics: ["الإيجار الطويل", "التملك الحر", "Hak Pakai", "العائد الإيجاري", "عقارات بالي"]
-areas: ["ungasan", "bingin", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # الإيجار الطويل أم التملك الحر في بالي: ماذا تملك فعلاً وكم يكلفك
 
 > **باختصار**
 >
 > الإيجار الطويل أقل تكلفة عند الدخول لأنك تشتري عدد سنوات محدداً لا الأرض نفسها. لهذا يبدو عائده أعلى، لكن جزءاً من هذا العائد هو استرداد رأس مالك تدريجياً حتى الصفر. أما Hak Pakai أو HGB عبر شركة PT PMA فتكلفة دخولهما أعلى ومدتهما حتى 80 سنة. لحيازة أقل من 15 سنة تقريباً، يفوز الإيجار الطويل عادة.
 
-[المزيد](https://riserealbali.com/ar/guides/leasehold-vs-freehold-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/leasehold-vs-freehold-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل إيجار مدته 20 سنة صفقة سيئة؟
 
 ليس بالضرورة. يجب أن يكلف أقل بوضوح من إيجار 30 سنة لفيلا مماثلة، وأن تحسب الدخل على 20 سنة فقط. الخطر هو دفع سعر إيجار 30 سنة مقابل 20 سنة فعلياً.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

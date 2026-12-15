@@ -1,21 +1,10 @@
----
-title: "Common Mistakes Buying Property in Bali (and Their Cost)"
-description: "Nine costly Bali buyer mistakes: nominee land, zoning, PPJB deposits, taxes, occupancy models and rental licensing, with the law, the price and the check."
-canonical_url: "https://riserealbali.com/guides/common-mistakes-buying-property-in-bali/"
-language: en
-topics: ["Due diligence", "Buyer mistakes", "Nominee", "Zoning", "PPJB"]
-areas: ["uluwatu", "canggu", "seminyak"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Common mistakes buying property in Bali, and what each one costs
 
 > **Short answer**
 >
 > The costliest Bali buyer mistakes: a nominee land deal, a skipped zoning check, a deposit with no exit terms. A nominee structure is void under Indonesian law, so the buyer loses the land and the money. Walking away from a signed PPJB forfeits at least 20% paid. Legal due diligence runs Rp 8–30 million, far below any of these losses.
 
-[Read the full guide](https://riserealbali.com/guides/common-mistakes-buying-property-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/common-mistakes-buying-property-in-bali/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Legal thresholds and penalties are read from the texts of the Basic Agrarian Law
 - [Bali Building Height Limit: The 15 Meter Rule Explained](bali-building-height-limit.md)
 - [Bali Property Market Report 2026: Demand, Rents and Zoning](../1-area/bali-property-market-report-2026.md)
 - [Bali New-Build Zoning: Data From 486 Projects](../5-market-data/bali-zoning-permits-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

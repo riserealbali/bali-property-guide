@@ -1,21 +1,10 @@
----
-title: "Umalas Villas for Sale: Prices, Land and Nearby Schools"
-description: "Umalas villas cost a median Rp 8.09 bn across 16 villas in 9 projects. Compare bedrooms, completed homes, land prices, and nearby schools."
-canonical_url: "https://riserealbali.com/guides/umalas-villas-for-sale/"
-language: en
-topics: ["Umalas villas for sale", "Umalas", "villas", "research", "prices"]
-areas: ["umalas"]
-last_updated: "2026-10-31"
-author: "Dmitrii Rogov"
----
-
 # Umalas Villas for Sale: 16 Villas, Land Prices and School Access
 
 > **Short answer**
 >
 > A villa in Umalas has a median asking price of Rp 8.09 bn across 16 villas in 9 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. That is above the island median for a three-bedroom villa. Houses are larger, though, with a median of 180 m² on a 270 m² plot.
 
-[Read the full guide](https://riserealbali.com/guides/umalas-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/umalas-villas-for-sale/
 
 ## Key figures
 
@@ -82,3 +71,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

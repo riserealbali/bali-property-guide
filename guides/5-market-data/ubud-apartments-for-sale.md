@@ -1,21 +1,10 @@
----
-title: "Ubud Apartments for Sale: Completed Units and Entry Price"
-description: "Ubud apartments cost a median Rp 2.43 bn across 28 units in 10 projects. Completed units, lease terms, and a comparison with the south."
-canonical_url: "https://riserealbali.com/guides/ubud-apartments-for-sale/"
-language: en
-topics: ["Ubud apartments for sale", "Ubud", "apartments", "research", "prices"]
-areas: ["ubud"]
-last_updated: "2026-11-08"
-author: "Dmitrii Rogov"
----
-
 # Ubud Apartments for Sale: 28 Units, Almost Half Completed
 
 > **Short answer**
 >
 > Apartments in Ubud have a median asking price of Rp 2.43 bn across 28 units in 10 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. 12 units are completed, with a median of Rp 2.60 bn. Almost all units have one bedroom.
 
-[Read the full guide](https://riserealbali.com/guides/ubud-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ubud-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

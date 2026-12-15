@@ -1,21 +1,10 @@
----
-title: "أخطاء شائعة عند شراء عقار في بالي (وتكلفة كل خطأ)"
-description: "تسعة أخطاء مكلفة عند الشراء في بالي: أرض الواجهة، التصنيف، عربون PPJB، الضرائب، نموذج الإشغال، ورخصة التأجير، مع القانون والسعر والفحص."
-canonical_url: "https://riserealbali.com/ar/guides/common-mistakes-buying-property-in-bali/"
-language: ar
-topics: ["الفحص القانوني", "أخطاء المشتري", "nominee", "التصنيف", "PPJB"]
-areas: ["uluwatu", "canggu", "seminyak"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # أخطاء شائعة عند شراء عقار في بالي، وتكلفة كل خطأ
 
 > **باختصار**
 >
 > أكثر أخطاء مشتري بالي تكلفة: صفقة أرض باسم واجهة محلية (nominee)، وتخطّي فحص التصنيف، وعربون بلا شروط خروج. صفقة الواجهة باطلة بموجب القانون الإندونيسي، فيخسر المشتري الأرض والمال معاً. الانسحاب من عقد PPJB موقَّع يصادر 20% على الأقل مما دُفع. الفحص القانوني يكلّف 8–30 مليون روبية، أقل بكثير من أي من هذه الخسائر.
 
-[المزيد](https://riserealbali.com/ar/guides/common-mistakes-buying-property-in-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/common-mistakes-buying-property-in-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### كم يكلّف الفحص القانوني قبل الشراء في بالي؟
 
 تقدّر مكاتب المحاماة عادة 8–30 مليون روبية لحزمة كاملة، غالباً خلال أسبوع إلى ثلاثة أسابيع. فحص أرض سريع يقترب من 15 مليون روبية خلال نحو أسبوع. هذا جزء بسيط من أي من الأخطاء التي صُمم لاكتشافها.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

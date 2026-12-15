@@ -1,21 +1,10 @@
----
-title: "Bali Villa Rental Yield by Area: Gross vs Net"
-description: "Bali villa rental yield by area: nightly rates, occupancy and revenue for Seminyak, Uluwatu, Canggu, Pererenan and Ubud, and why 6–10% net is realistic."
-canonical_url: "https://riserealbali.com/guides/bali-villa-rental-yield/"
-language: en
-topics: ["rental yield", "net yield", "occupancy", "Canggu", "Uluwatu"]
-areas: ["uluwatu", "canggu", "pererenan", "seminyak", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali villa rental yield by area: gross vs net
 
 > **Short answer**
 >
 > A well-run Bali villa returns 6–10% net a year, and 8–12% in the strongest locations, even when the brochure quotes 15–20% gross. Over the 12 months to September 2026, the average Seminyak listing earned about Rp 514 million (AirROI). Roughly 60% of revenue reaches the owner after management, upkeep, vacancy and tax.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-rental-yield/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-rental-yield/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Nightly rates, occupancy and revenue per listing come from AirROI's trailing 12-
 - [Bali New-Build Yields: What 57 Projects Advertise](../5-market-data/bali-advertised-rental-yields.md)
 - [Bali Villa Rental License: What You Need to Rent Out Short-Term](bali-villa-rental-license.md)
 - [Bali Villa for Rental Income: What to Buy and What Developers Claim](../5-market-data/bali-villa-for-rental-income.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

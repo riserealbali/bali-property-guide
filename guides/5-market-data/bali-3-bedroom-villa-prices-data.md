@@ -1,21 +1,10 @@
----
-title: "Bali 3-Bedroom Villa Prices: 138 Villas in Data"
-description: "A 3-bedroom new-build villa in Bali costs a median Rp 7.30 bn for 192 m². Areas, pools, land, finished villas. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-3-bedroom-villa-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "villas", "3 bedrooms", "families"]
-areas: ["uluwatu", "ubud", "canggu", "ungasan"]
-last_updated: "2026-10-20"
-author: "Dmitrii Rogov"
----
-
 # How Much Is a 3-Bedroom Villa in Bali? Prices, Sizes and Areas of 138 New Builds
 
 > **Short answer**
 >
 > A new-build 3-bedroom villa in Bali costs a median Rp 7.30 bn, based on 138 villas in the Rise Real Bali database as of 20 October 2026. The median size is 192 m² at Rp 42.9 mn per m². The third bedroom adds about Rp 2.27 bn to the median. Uluwatu has the most of them.
 
-[Read the full guide](https://riserealbali.com/guides/bali-3-bedroom-villa-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-3-bedroom-villa-prices-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md)
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

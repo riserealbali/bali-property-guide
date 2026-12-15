@@ -1,21 +1,10 @@
----
-title: "Coût de construction d'une villa à Bali : prix au m² et postes du budget"
-description: "Coût de construction d’une villa à Bali au m², parts par étape, piscines, honoraires d’architecte et de permis, budget d’une villa de 200 m² en leasehold."
-canonical_url: "https://riserealbali.com/fr/guides/cost-to-build-a-villa-in-bali/"
-language: fr
-topics: ["coût de construction", "construire une villa", "prix au m²", "piscine", "PBG"]
-areas: ["pererenan", "canggu", "seseh"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Coût de construction d'une villa à Bali : prix au m² et postes qui s'additionnent
 
 > **En bref**
 >
 > Construire une villa à Bali coûte environ Rp 5,5 à 15 M le m² chez les entrepreneurs indonésiens et Rp 15 à 44 M le m² chez les sociétés à direction occidentale, hors terrain (barèmes 2026). Fondations et gros œuvre représentent 30 à 35 % du budget. Le mobilier ajoute encore 20 à 35 %, et les matériaux de construction ont renchéri de 9,52 % sur un an à août 2026 (BPS).
 
-[En savoir plus](https://riserealbali.com/fr/guides/cost-to-build-a-villa-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/cout-construction-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Environ 10 à 16 mois des fondations à la remise des clés, et 12 à 18 mois en
 ### Est-il moins cher de construire ou d'acheter une villa à Bali ?
 
 Sur le papier, construire revient en général 25 à 40 % moins cher qu'acheter une villa terminée comparable. Cette économie s'accompagne de 12 à 18 mois sans revenu locatif, d'un risque de chantier et de beaucoup de votre propre temps.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

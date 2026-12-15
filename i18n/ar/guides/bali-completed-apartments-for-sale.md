@@ -1,21 +1,10 @@
----
-title: "شقق مكتملة للبيع في بالي: الأسعار حسب المنطقة"
-description: "شقق مكتملة في بالي · نطاق الأسعار 1.41 مليار روبية – 58.41 مليار روبية. العروض · 66."
-canonical_url: "https://riserealbali.com/ar/guides/bali-completed-apartments-for-sale/"
-language: ar
-topics: ["شقق مكتملة في بالي"]
-areas: ["uluwatu", "ungasan", "canggu", "ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # شقق مكتملة للبيع في بالي: الأسعار حسب المنطقة
 
 > **باختصار**
 >
 > يضم الكتالوج 66 عرضاً للبيع في 33 مشاريع، من 1.41 مليار روبية إلى 58.41 مليار روبية. الأرقام من لقطة Airtable في 4 ديسمبر 2026. يساعدك النطاق على اختيار وحدات للمعاينة قبل المقارنة بين العقود.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-completed-apartments-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-completed-apartments-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُستخدم هذه الأسعار لتقييم إعادة البيع؟
 
 لتقييم إعادة البيع، قارن الصفقات الحديثة مع مراعاة حالة العقار ومدة العقد والموقع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

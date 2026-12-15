@@ -1,21 +1,10 @@
----
-title: "Bali Villa Strategy by Goal: Live, Rent Out or Preserve Capital"
-description: "Choose a Bali villa by goal: median Rp 5.66 bn for living and Rp 4.94 bn for renting. Sizes, plots, locations, lease terms and yield data."
-canonical_url: "https://riserealbali.com/guides/bali-villa-strategy-by-goal/"
-language: en
-topics: ["Bali villa strategy", "villa for living", "rental villa", "freehold", "research"]
-areas: ["ubud", "uluwatu", "canggu", "nuanu", "ungasan"]
-last_updated: "2026-10-25"
-author: "Dmitrii Rogov"
----
-
 # Which Bali Villa Fits Your Goal: Living, Renting or Preserving Capital?
 
 > **Short answer**
 >
 > For living, completed two- to four-bedroom villas cost a median Rp 5.66 bn; for renting, one- to three-bedroom villas cost Rp 4.94 bn. These are medians from 110 and 471 unit types in the Rise Real Bali database on 25 October 2026. For capital preservation, we identified 18 villas marked freehold, with a median price of Rp 13.18 bn.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-strategy-by-goal/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-strategy-by-goal/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali project database (Airtable), built from developer price l
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md)
 - [One Large Villa or Two Small Villas in Bali for the Same Money](one-large-villa-or-two-small-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

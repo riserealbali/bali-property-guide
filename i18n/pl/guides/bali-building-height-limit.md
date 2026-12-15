@@ -1,21 +1,10 @@
----
-title: "Limit wysokości budynków na Bali: zasada 15 metrów"
-description: "Limit wysokości budynków na Bali to 15 metrów (Perda 2/2023, art. 100): jak się go mierzy, kto jest wyjątkiem, co znaczy dla widoku i czy wzrośnie do 45 metrów."
-canonical_url: "https://riserealbali.com/pl/guides/bali-building-height-limit/"
-language: pl
-topics: ["Limit wysokości", "Zasada 15 metrów", "Plan zagospodarowania", "Perda 2/2023", "Zakup willi"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Zasada 15 metrów: jak wysoko można budować na Bali, kto jest wyjątkiem i czy to się zmieni
 
 > **W skrócie**
 >
 > Limit wysokości zabudowy na Bali to 15 metrów nad poziomem gruntu (Perda 2/2023, art. 100), liczone do miejsca, gdzie ściana styka się ze skośnym dachem. Wyżej mogą budować m.in. wieże telekomunikacyjne, świątynie i szpitale. Wille i apartamenty – nie. Propozycja 45 metrów w niektórych strefach nadmorskich z 2026 r. nie została rozstrzygnięta.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-building-height-limit/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/limit-wysokosci-budynkow-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Jeszcze nie. W 2026 r. specjalna komisja parlamentu rzuciła pomysł do 45 metr�
 ### Czy zasada 15 metrów chroni widok na ocean z mojej willi?
 
 Tylko częściowo. Zatrzymuje wieże, ale sąsiad nadal może postawić cztery albo pięć poziomów w granicach odsunięć i wskaźników działki. Sprawdź na mapie planu GISTARU, co wolno zbudować na działkach przed Tobą, i wpisz do umowy położenie działki oraz odsunięcia.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

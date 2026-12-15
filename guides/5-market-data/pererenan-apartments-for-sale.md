@@ -1,21 +1,10 @@
----
-title: "Pererenan Apartments for Sale: Studios and Prices"
-description: "Apartments for sale in Pererenan, Bali: 16 studios, apartments, and townhouses in 8 projects, median Rp 2.21 bn. Prices by type and stage."
-canonical_url: "https://riserealbali.com/guides/pererenan-apartments-for-sale/"
-language: en
-topics: ["Pererenan apartments for sale", "Pererenan", "apartments", "research"]
-areas: ["pererenan", "canggu"]
-last_updated: "2026-11-26"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Pererenan: 16 Studios, Apartments, and Townhouses
 
 > **Short answer**
 >
 > Apartments for sale in Pererenan, Bali, range from Rp 1.68 bn to Rp 4.96 bn across 16 units in 8 projects. The median asking price is Rp 2.21 bn, and the median size is 34.5 m². Studios cost Rp 1.68–2.65 bn. 11 units are sold off-plan. The figures come from the Rise Real Bali snapshot.
 
-[Read the full guide](https://riserealbali.com/guides/pererenan-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pererenan-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 26 November 2026. Main sample: 
 - [Canggu Apartments and Studios for Sale: Prices](canggu-apartments-for-sale.md)
 - [Pererenan and Seseh Property Prices: 29 Projects](pererenan-seseh-property-prices-data.md)
 - [Pererenan Villas for Sale: Prices and Build Stages](pererenan-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

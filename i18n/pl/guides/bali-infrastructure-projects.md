@@ -1,21 +1,10 @@
----
-title: "Infrastruktura na Bali: drogi ekspresowe, kolej i lotnisko na północy"
-description: "Infrastruktura na Bali we wrześniu 2026: droga ekspresowa Gilimanuk–Mengwi, tramwaj lotnisko–Canggu zamiast LRT, lotnisko na północy i woda."
-canonical_url: "https://riserealbali.com/pl/guides/bali-infrastructure-projects/"
-language: pl
-topics: ["infrastruktura", "droga ekspresowa", "balijskie LRT", "lotnisko na północy Bali", "Canggu"]
-areas: ["canggu", "umalas", "kedungu", "nyanyi", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Infrastruktura na Bali: drogi ekspresowe, kolej i lotnisko na północy
 
 > **W skrócie**
 >
 > We wrześniu 2026 r. w budowie są dwa duże projekty na Bali: droga Subak Sari–Umalas w Canggu za Rp 74 mld i 7,6-kilometrowy podwodny rurociąg wodny. Droga ekspresowa, tramwaj lotnisko–Canggu, tunel w Canggu i lotnisko na północy Bali pozostają na etapie planów. Przetarg na drogę ekspresową ma się odbyć do końca 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-infrastructure-projects/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/infrastruktura-bali-lotnisko-polnoc/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Połączenie Subak Sari–Umalas za Rp 74 mld jest w budowie od 12 maja 2026 r.,
 ### Czy na Bali brakuje wody?
 
 Regencja Badung ma deficyt rzędu 1200 litrów na sekundę. 7,6-kilometrowy podwodny rurociąg podłączony w sierpniu 2026 r. dodaje około 300 litrów na sekundę, więc wille powinny mieć studnię albo zbiornik jako zapas.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

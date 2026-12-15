@@ -1,21 +1,10 @@
----
-title: "Sumba Villas for Sale: Prices and Lease Terms"
-description: "Villas for sale on Sumba: 18 homes in 8 projects, median Rp 3.42 bn. Prices by bedrooms and type, lease terms, and what to check."
-canonical_url: "https://riserealbali.com/guides/sumba-villas-for-sale/"
-language: en
-topics: ["Sumba villas for sale", "Sumba", "villas", "research"]
-areas: []
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Villas for Sale on Sumba: 18 Homes in 8 Projects
 
 > **Short answer**
 >
 > Villas for sale on Sumba range from Rp 708 mn to Rp 10.80 bn across 18 homes in 8 projects. The median asking price is Rp 3.42 bn, and the median built area is 104 m². One-bedroom villas ask Rp 1.56–4.16 bn. 14 listings are sold off-plan. The figures come from the Rise Real Bali snapshot.
 
-[Read the full guide](https://riserealbali.com/guides/sumba-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/sumba-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 27 November 2026. Main sample: 
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

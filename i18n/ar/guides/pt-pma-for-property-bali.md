@@ -1,21 +1,10 @@
----
-title: "شركة PT PMA لشراء عقار في بالي: متى تستحق وكم تكلف"
-description: "شركة PT PMA لفيلا في بالي: قاعدة رأس المال 2.5 مليار روبية منذ أكتوبر 2025، حق HGB، التكاليف المستمرة والضرائب، ومتى تكون الشركة مبالغة."
-canonical_url: "https://riserealbali.com/ar/guides/pt-pma-for-property-bali/"
-language: ar
-topics: ["PT PMA", "التملك الحر", "تأسيس الشركات", "تأجير الفلل", "عقارات بالي"]
-areas: ["melasti", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # شركة PT PMA لعقار في بالي: متى تكون الشركة الخيار الصحيح وكم تكلف
 
 > **باختصار**
 >
 > شركة PT PMA شركة إندونيسية بمساهمين أجانب، تُسجَّل عبر نظام OSS. منذ أكتوبر 2025 أصبح الحد الأدنى لرأس مالها المدفوع 2.5 مليار روبية، مع خطة استثمار تفوق 10 مليار روبية لكل رمز نشاط، لا تُحتسب فيها الأرض والمباني (لائحة BKPM 5/2025). تحوز حق المساطحة HGB حتى 80 سنة، ولا تحوز أبداً Hak Milik.
 
-[المزيد](https://riserealbali.com/ar/guides/pt-pma-for-property-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/pt-pma-for-property-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن لشركة PT PMA واحدة حيازة عدة فلل؟
 
 نعم. هذه إحدى مزاياها العملية مقارنة بـ Hak Pakai، المقصور على عقار واحد للفرد أو الأسرة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

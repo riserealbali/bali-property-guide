@@ -1,21 +1,10 @@
----
-title: "Statistiques du tourisme à Bali : arrivées, marchés et plateau de 2026"
-description: "Bali : 6 948 754 visiteurs étrangers en 2025, 3,9 millions en janvier–juillet 2026 (−1,98 %). Arrivées par mois, pays, occupation hôtelière, chambres neuves."
-canonical_url: "https://riserealbali.com/fr/guides/bali-tourism-statistics/"
-language: fr
-topics: ["statistiques du tourisme", "arrivées de touristes", "taux d'occupation hôtelier", "marchés émetteurs", "Australia"]
-areas: ["sanur", "canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Tourisme à Bali en chiffres : arrivées, marchés d'origine et plateau de 2026
 
 > **En bref**
 >
 > Bali a enregistré 6 948 754 arrivées d'étrangers en 2025, un record, soit 9,72 % de plus qu'en 2024 (BPS Bali). De janvier à juillet 2026, on en compte 3 900 965, en baisse de 1,98 % sur les mêmes mois de 2025. Juillet est repassé en positif, à +0,10 %. L'Australie fournit environ un quart des visiteurs, loin devant la Chine et l'Inde.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-tourism-statistics/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/statistiques-tourisme-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Selon le BPS Bali, les hôtels classés ont rempli 67,29 % de leurs chambres en
 ### Quel est le mois le plus fréquenté à Bali ?
 
 Juillet et août. En 2026, juillet a attiré 697 809 visiteurs étrangers, 48 % de plus que mars, le mois le plus calme. Les vacances scolaires australiennes créent ce pic ; Noël en ajoute un second, plus court.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

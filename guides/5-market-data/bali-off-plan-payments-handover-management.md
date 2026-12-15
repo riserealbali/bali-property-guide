@@ -1,21 +1,10 @@
----
-title: "Bali Off-Plan: Down Payment, Handover, Management"
-description: "Bali new builds: median 30% down payment, handover peak in 2027, managers take 20% of revenue. Data from 136 projects. Rise Real Bali research."
-canonical_url: "https://riserealbali.com/guides/bali-off-plan-payments-handover-management/"
-language: en
-topics: ["payment plan", "handover", "property management", "research", "off-plan"]
-areas: ["uluwatu", "canggu", "ubud", "nusa-dua", "ungasan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Buying a Bali New Build in Numbers: Down Payment, Handover Dates and Management Fees
 
 > **Short answer**
 >
 > In the Rise Real Bali database as of 9 October 2026, the median down payment on a Bali new build is 30% of the price (136 projects); a quarter ask 50% or more. Of unfinished projects with a handover date, 59 promise 2026, 74 promise 2027 and 27 promise 2028. The median management fee is 20% of revenue (68 projects), and in 22 of 63 projects the manager cannot be changed.
 
-[Read the full guide](https://riserealbali.com/guides/bali-off-plan-payments-handover-management/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-off-plan-payments-handover-management/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable), payment, handover and manage
 - [Buying Off-Plan in Bali: Deposits, Payment Schedules and Handover](../2-checks/buying-off-plan-villa-bali.md)
 - [Off-Plan Apartments for Sale in Bali: Prices](bali-off-plan-apartments-for-sale.md)
 - [Bali Property Management Fees and Rental Guarantees: What the Agreement Should Say](../4-owning/bali-property-management-fees.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

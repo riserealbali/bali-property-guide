@@ -1,21 +1,10 @@
----
-title: "Seseh Apartments and Studios for Sale: Prices"
-description: "Apartments for sale in Seseh, Bali: 14 apartments and studios from Rp 1.40 bn. Prices by type, build stage, and lease term."
-canonical_url: "https://riserealbali.com/guides/seseh-apartments-for-sale/"
-language: en
-topics: ["Seseh apartments for sale", "Seseh", "apartments", "studios", "research"]
-areas: ["pererenan", "cemagi", "canggu"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Seseh: 14 Apartments and Studios
 
 > **Short answer**
 >
 > Apartments for sale in Seseh, Bali, range from Rp 1.40 bn to Rp 5.27 bn across 14 units in 4 projects. Studios cost Rp 1.40–2.79 bn, and apartments Rp 1.68–5.27 bn. All units are leasehold, with terms of 23 to 30 years. The figures come from the Rise Real Bali snapshot of 18 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/seseh-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/seseh-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 18 November 2026. Main sample: 
 - [Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms](nuanu-apartments-for-sale.md)
 - [Sanur Apartments for Sale: Studios, Lofts, Townhouses](sanur-apartments-for-sale.md)
 - [Pererenan Apartments for Sale: Studios and Prices](pererenan-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

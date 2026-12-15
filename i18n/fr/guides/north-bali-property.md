@@ -1,21 +1,10 @@
----
-title: "Immobilier dans le nord de Bali : Lovina, prix et risques"
-description: "Immobilier au nord de Bali : terrains de Lovina environ 80 % moins chers qu’à Canggu, trajet de 2 h 30 à 3 h 30, aéroport sans site arrêté, zonage lacunaire."
-canonical_url: "https://riserealbali.com/fr/guides/north-bali-property/"
-language: fr
-topics: ["Nord de Bali", "Lovina", "Buleleng", "prix des terrains", "aéroport"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Immobilier dans le nord de Bali : terrains bon marché, longue route et aéroport encore sur le papier
 
 > **En bref**
 >
 > Dans le nord de Bali, les terrains sont affichés environ 80 % moins cher qu'à Canggu : Rp 2,59 M par m² à Lovina et Singaraja, contre Rp 13 M à Canggu (OwnPropertyAbroad, mai 2026). Il faut compter de 2 h 30 à 3 h 30 de route depuis l'aéroport, et aucun nouvel aéroport n'a de site confirmé. Achetez pour le marché propre du nord, pas pour l'aéroport.
 
-[En savoir plus](https://riserealbali.com/fr/guides/north-bali-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/immobilier-nord-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Les règles sont les mêmes que dans le reste de Bali, sans exception pour le no
 ### Le nord de Bali convient-il à la location ?
 
 Nous n'avons pas trouvé de données d'occupation fiables pour Lovina, et les chiffres du sud ne s'y transposent pas. Fondez vos calculs sur la location longue durée ou votre propre usage. Ne comptez des revenus à la nuitée qu'une fois que le bien a présenté ses propres 12 mois d'historique de réservations et qu'il détient une licence de location valide.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

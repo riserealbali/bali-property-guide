@@ -1,21 +1,10 @@
----
-title: "Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages"
-description: "Nusa Dua apartments for sale: median Rp 2.48 bn across 63 unit types. Prices by bedrooms and build stage, ready properties, leasehold and freehold."
-canonical_url: "https://riserealbali.com/guides/nusa-dua-apartments-for-sale/"
-language: en
-topics: ["Nusa Dua apartments for sale", "Nusa Dua", "research", "apartments", "prices"]
-areas: ["nusa-dua"]
-last_updated: "2026-10-24"
-author: "Dmitrii Rogov"
----
-
 # Nusa Dua Apartments for Sale: Prices of 63 Unit Types, Bedrooms and Lease Terms
 
 > **Short answer**
 >
 > Nusa Dua apartments cost a median Rp 2.48 bn, based on 63 unit types in the Rise Real Bali database as of 24 October 2026. The middle half runs from Rp 2.00 bn to Rp 3.95 bn. The median is Rp 60.5 mn per m². 13 unit types are completed; the rest are still being built.
 
-[Read the full guide](https://riserealbali.com/guides/nusa-dua-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nusa-dua-apartments-for-sale/
 
 ## Key figures
 
@@ -61,7 +50,7 @@ Yes, on leasehold, or freehold through a PT PMA company.
 
 ## How we got these numbers
 
-Source: Rise Real Bali project database (Airtable) built from developer price lists, availability charts and decks; snapshot 24 October 2026. Sample: apartments in Nusa Dua, 63 unit types in 10 projects. The sample includes 3 unit types marked sold and 7 blocked, as in the Bali-wide prices article. Prices are the minimum list price per unit type, in rupiah. Price per m² uses 63 unit types with price and floor area; outliers below Rp 8.9 mn and above Rp 266 mn per m² are excluded. Middle half = first to third quartile. Advertised yield is the developer's figure, not our estimate. Project names are replaced with numbers in the data table. Statistics for fewer than 10 unit types are not shown. Market statistics, not a valuation of any property. Data in one table: [CSV](https://riserealbali.com/assets/reports/nusa-dua-apartments-for-sale.csv)
+Source: Rise Real Bali project database (Airtable) built from developer price lists, availability charts and decks; snapshot 24 October 2026. Sample: apartments in Nusa Dua, 63 unit types in 10 projects. The sample includes 3 unit types marked sold and 7 blocked, as in the Bali-wide prices article. Prices are the minimum list price per unit type, in rupiah. Price per m² uses 63 unit types with price and floor area; outliers below Rp 8.9 mn and above Rp 266 mn per m² are excluded. Middle half = first to third quartile. Advertised yield is the developer's figure, not our estimate. Project names are replaced with numbers in the data table. Statistics for fewer than 10 unit types are not shown. Market statistics, not a valuation of any property.
 
 ## Sources
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

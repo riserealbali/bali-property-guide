@@ -1,21 +1,10 @@
----
-title: "Número de turistas en Bali: llegadas, mercados y la meseta de 2026"
-description: "Bali tuvo 6.948.754 llegadas extranjeras en 2025 y 3,9 millones en enero–julio de 2026 (−1,98 %). Llegadas por mes y país, ocupación hotelera."
-canonical_url: "https://riserealbali.com/es/guides/bali-tourism-statistics/"
-language: es
-topics: ["estadísticas de turismo", "llegadas de turistas", "ocupación hotelera", "mercados de origen", "Australia"]
-areas: ["sanur", "canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Número de turistas en Bali: llegadas, mercados de origen y la meseta de 2026
 
 > **En resumen**
 >
 > Bali registró 6.948.754 llegadas extranjeras en 2025, un récord y un 9,72 % más que en 2024 (BPS Bali). De enero a julio de 2026 llegaron 3.900.965, un 1,98 % menos que los mismos meses de 2025. Julio pasó a positivo, con un +0,10 %. Australia aporta alrededor de una cuarta parte de todos los visitantes, muy por delante de China y la India.
 
-[Leer más](https://riserealbali.com/es/guides/bali-tourism-statistics/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/turistas-bali-estadisticas/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Los hoteles con estrellas llenaron el 67,29 % de sus habitaciones en julio de 20
 ### ¿Cuál es el mes con más turistas en Bali?
 
 Julio y agosto. En 2026 julio trajo 697.809 llegadas extranjeras, un 48 % más que marzo, el mes más flojo. Las vacaciones escolares de Australia marcan el pico, y la Navidad añade un segundo pico más corto.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

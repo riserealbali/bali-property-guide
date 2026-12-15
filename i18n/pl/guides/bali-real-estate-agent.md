@@ -1,21 +1,10 @@
----
-title: "Pośrednik nieruchomości na Bali: licencja i prowizja"
-description: "Czego prawo wymaga od pośrednika na Bali, jak sprawdzić go w AHU i OSS, ile wynosi prowizja 2–5% i na czyje konto mają iść pieniądze."
-canonical_url: "https://riserealbali.com/pl/guides/bali-real-estate-agent/"
-language: pl
-topics: ["pośrednik nieruchomości", "prowizja pośrednika", "licencja pośrednika", "AREBI", "due diligence"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Pośrednik nieruchomości na Bali: czego wymaga prawo i ile bierze prowizji
 
 > **W skrócie**
 >
 > Legalne biuro nieruchomości na Bali to spółka z numerem działalności (NIB) na kod pośrednictwa, zatrudniająca pośredników z certyfikatem BNSP. Rozporządzenie Ministra Handlu 33/2025 ustala prowizję na 2–5% przy sprzedaży i 5–8% przy najmie oraz wymaga pisemnej umowy. Pieniądze za nieruchomość trafiają na rachunek notariusza albo dewelopera, nigdy na prywatne konto pośrednika.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-real-estate-agent/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/posrednik-nieruchomosci-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ AREBI to Indonezyjskie Stowarzyszenie Pośredników Nieruchomości z kodeksem et
 ### Czy można wpłacić depozyt pośrednikowi na Bali?
 
 Nie. Depozyt idzie na rachunek notariusza albo dewelopera zapisany w podpisanej umowie. Pośrednik zarabia prowizję i nie powinien trzymać pieniędzy za zakup. Rozporządzenie 33/2025 wymaga też, by pośrednicy rozliczali płatności przez krajowy system płatności. Prywatne konto to powód, żeby przerwać transakcję.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

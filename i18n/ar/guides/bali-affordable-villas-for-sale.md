@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في بالي بأسعار معقولة: الأسعار حسب المنطقة"
-description: "فلل بأسعار معقولة في بالي بأقل من 5.31 مليار روبية: الوسيط 3.80 مليار روبية عبر 244 فيلا. الأسعار حسب غرف النوم والمنطقة ومراحل البناء وما تتحقق منه."
-canonical_url: "https://riserealbali.com/ar/guides/bali-affordable-villas-for-sale/"
-language: ar
-topics: ["فلل بأسعار معقولة في بالي", "فيلا رخيصة في بالي", "فلل", "أبحاث", "أسعار"]
-areas: ["ubud", "uluwatu", "nusa-dua", "ungasan"]
-last_updated: "2026-11-26"
-author: "Dmitrii Rogov"
----
-
 # فلل بأسعار معقولة في بالي: 244 فيلا بأقل من 5.31 مليار روبية
 
 > **باختصار**
 >
 > الفيلا بسعر معقول في بالي سعرها أقل من 5.31 مليار روبية. وسيط السعر المطلوب 3.80 مليار روبية عبر 244 فيلا. الأرقام من لقطة Rise Real Bali بتاريخ 24 أكتوبر 2026. تتصدر الفلل بغرفتي نوم بوسيط 4.25 مليار روبية. وأكثر الخيارات في Ubud وUluwatu.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-affordable-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-affordable-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل في الفلل بأسعار معقولة مسابح خاصة؟
 
 المسبح الخاص مذكور لـ 117 من 244 فيلا.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

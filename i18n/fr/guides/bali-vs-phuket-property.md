@@ -1,21 +1,10 @@
----
-title: "Bali ou Phuket : où l'immobilier rapporte le plus"
-description: "Bali ou Phuket pour investir : prix au m², condo en pleine propriété ou leasehold, arrêt sur le bail thaïlandais de 30 ans, fiscalité locative, rendement net."
-canonical_url: "https://riserealbali.com/fr/guides/bali-vs-phuket-property/"
-language: fr
-topics: ["Phuket", "Thaïlande", "comparatif", "rendement net", "leasehold"]
-areas: ["canggu", "pererenan", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali ou Phuket : où l'investissement immobilier rapporte le plus en net
 
 > **En bref**
 >
 > Bali rapporte en général plus en net ; Phuket donne en général le titre le plus solide. Une villa gérée à Bali rend de 6 à 10 % net dans notre modèle, contre 4 à 6 % net annoncés par les agences pour les condos de Phuket. En revanche, en Thaïlande, un étranger peut détenir un condo en pleine propriété (freehold) dans la limite du quota étranger de 49 % de l'immeuble, alors qu'à Bali la voie habituelle est un leasehold (bail de longue durée) de 25 à 30 ans.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-vs-phuket-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/bali-ou-phuket-investir/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Soit environ Rp 78 M aux taux de change de septembre 2026. L'appartement médi
 ### Acheter un bien en Thaïlande donne-t-il droit à un visa ?
 
 Non. En Indonésie, il faut d'abord un titre de séjour pour obtenir un droit d'usage ; un leasehold n'en demande aucun.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

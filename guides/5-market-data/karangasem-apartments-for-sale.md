@@ -1,21 +1,10 @@
----
-title: "Apartments for sale in Karangasem: an East Bali price snapshot"
-description: "Compare current asking prices in Karangasem. Find the layouts and stages worth checking before a viewing. Rp 5.04 bn – Rp 11.15 bn."
-canonical_url: "https://riserealbali.com/guides/karangasem-apartments-for-sale/"
-language: en
-topics: ["Karangasem"]
-areas: []
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Apartments for sale in Karangasem: an East Bali price snapshot
 
 > **Short answer**
 >
 > The Rise Real Bali catalog snapshot for Karangasem contains 7 priced listings across 1 listed developments. Where sizes are recorded, floor areas run from 47.49 to 105.4 m². The tables show the asking prices by layout and construction stage so you can select comparable units before arranging a viewing. Every listing in this sample is from the same development. Read the range as a project-level comparison.
 
-[Read the full guide](https://riserealbali.com/guides/karangasem-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/karangasem-apartments-for-sale/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ Rise Real Bali Airtable Units snapshot, December 9, 2026. Includes listings mark
 - [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Completed Apartments for Sale in Bali: Prices by Area](bali-completed-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

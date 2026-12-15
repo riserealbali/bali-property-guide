@@ -1,21 +1,10 @@
----
-title: "Vivre à Bali : avantages et inconvénients que les brochures ne disent pas"
-description: "Bali est-elle sûre pour y vivre ? Circulation, rage, dengue, saison des déchets, séismes, inflation et visas, pesés face aux avantages, avec dates et sources."
-canonical_url: "https://riserealbali.com/fr/guides/living-in-bali-pros-and-cons/"
-language: fr
-topics: ["vivre à Bali", "sécurité", "santé", "circulation", "visas"]
-areas: ["sanur", "canggu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Vivre à Bali : avantages et inconvénients, mesurés plutôt que ressentis
 
 > **En bref**
 >
 > Bali est sûre au regard de la criminalité et risquée au regard de la route. Les inconvénients mesurables sont la circulation, avec 4,7 millions de véhicules pour environ 4,4 millions d'habitants, la rage, avec 45 365 morsures d'animaux de janvier à début août 2026, et les formalités annuelles de visa. Côté avantages : un coût de la vie plus bas, des médecins privés le jour même et une grande communauté d'expatriés.
 
-[En savoir plus](https://riserealbali.com/fr/guides/living-in-bali-pros-and-cons/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/vivre-a-bali-avantages-inconvenients/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ La région a enregistré 547 séismes en 2025, dont dix ressentis. Le plus fort,
 ### Que se passe-t-il si l'on dépasse la durée de son visa à Bali ?
 
 Vous payez Rp 1 000 000 par jour, jusqu'à 60 jours. Au-delà, l'immigration vous expulse et vous interdit le retour, ce qui est arrivé à 342 étrangers à Bali au premier semestre 2026.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

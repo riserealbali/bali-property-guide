@@ -1,21 +1,10 @@
----
-title: "Bali Ocean View Apartments for Sale: Prices and Areas"
-description: "Bali ocean view apartments for sale: median Rp 2.79 bn across 262 units with a view or within 1 km of the beach. Premium per m², areas, buying steps."
-canonical_url: "https://riserealbali.com/guides/bali-ocean-view-apartments-for-sale/"
-language: en
-topics: ["Bali ocean view apartments for sale", "research", "apartments", "ocean view", "prices"]
-areas: ["uluwatu", "ungasan", "canggu", "nusa-dua"]
-last_updated: "2026-10-23"
-author: "Dmitrii Rogov"
----
-
 # Bali Ocean View Apartments for Sale: Prices of 262 Units With a View or Near the Beach
 
 > **Short answer**
 >
 > An ocean view or beach-close apartment in Bali costs a median Rp 2.79 bn, based on 262 units in the Rise Real Bali database as of 23 October 2026. Price per m² is 10% above other apartments: Rp 64.5 mn against Rp 58.5 mn. Uluwatu and Ungasan have the most supply. Foreigners buy on leasehold.
 
-[Read the full guide](https://riserealbali.com/guides/bali-ocean-view-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-ocean-view-apartments-for-sale/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Ocean-View Villas for Sale in Bali: Prices by Area](bali-ocean-view-villas-for-sale.md)
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

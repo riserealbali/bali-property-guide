@@ -1,21 +1,10 @@
----
-title: "عقارات للبيع في سيمينياك: فلل ولوفتات"
-description: "عقارات للبيع في سيمينياك، بالي: 7 فلل ولوفتات واستوديوهات تبدأ من 2.69 مليار روبية. الأسعار حسب النوع ومرحلة البناء ومدة الإيجار."
-canonical_url: "https://riserealbali.com/ar/guides/seminyak-property-for-sale/"
-language: ar
-topics: ["عقارات للبيع في سيمينياك", "سيمينياك", "فلل", "أبحاث"]
-areas: ["seminyak", "umalas"]
-last_updated: "2026-11-21"
-author: "Dmitrii Rogov"
----
-
 # عقارات للبيع في سيمينياك: 7 وحدات بين فلل ولوفتات واستوديوهات
 
 > **باختصار**
 >
 > تتراوح أسعار العقارات للبيع في سيمينياك في بالي بين 2.69 مليار و8.55 مليار روبية، عبر 7 وحدات في 5 مشاريع. الفلل بين 3.10 و7.81 مليار روبية، واللوفتات والاستوديوهات بين 2.69 و8.55 مليار روبية. كل العروض بالإيجار الطويل، بمدد معلنة من 23 إلى 80 سنة. الأرقام من لقطة Rise Real Bali بتاريخ 19 نوفمبر 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/seminyak-property-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/seminyak-property-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن للأجنبي شراء عقار في سيمينياك؟
 
 نعم، بالإيجار الطويل أو عبر شركة PT PMA تحمل حق المساطحة HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

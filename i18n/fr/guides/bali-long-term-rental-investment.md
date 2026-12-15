@@ -1,21 +1,10 @@
----
-title: "Location longue durée à Bali : gains du propriétaire"
-description: "Location longue durée à Bali : ce que rapportent les baux annuels et mensuels, rendement net d'une villa à Rp 4 Md, impôt de 10 % ou 20 %, clauses du bail."
-canonical_url: "https://riserealbali.com/fr/guides/bali-long-term-rental-investment/"
-language: fr
-topics: ["location longue durée", "bail annuel", "location mensuelle", "rendement locatif", "impôt du bailleur"]
-areas: ["canggu", "pererenan", "seminyak", "ubud", "sanur"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Investir à Bali en location longue durée : baux annuels et mensuels
 
 > **En bref**
 >
 > Une villa de Bali louée à l'année rapporte environ 8 % brut et 5 à 6,5 % net dans notre modèle. Le propriétaire paie 10 % d'impôt libératoire sur le loyer brut, ou 20 % s'il est non-résident, et le locataire règle les charges. La location à la nuit peut faire mieux, mais avec plus de vacance et de travail.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-long-term-rental-investment/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/location-longue-duree-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En général oui. L'électricité est facturée au compteur et se place hors loy
 ### Puis-je vendre une villa occupée par un locataire ?
 
 Oui. Le Code civil (article 1576) maintient le bail après une vente, sauf clause contraire. L'acheteur reprend le locataire et la durée restante. Si vous pouvez vendre tôt, inscrivez au contrat une clause de sortie et un préavis avant de signer.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

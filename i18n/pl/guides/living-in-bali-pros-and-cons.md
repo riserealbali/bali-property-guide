@@ -1,21 +1,10 @@
----
-title: "Życie na Bali: plusy i minusy, o których nie piszą w folderach"
-description: "Czy na Bali jest bezpiecznie: korki, wścieklizna, denga, sezon śmieci, trzęsienia ziemi, inflacja i wizy – zważone wobec plusów, z datami i źródłami."
-canonical_url: "https://riserealbali.com/pl/guides/living-in-bali-pros-and-cons/"
-language: pl
-topics: ["życie na Bali", "bezpieczeństwo", "zdrowie", "korki", "wizy"]
-areas: ["sanur", "canggu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Życie na Bali: plusy i minusy, zmierzone, a nie odczute
 
 > **W skrócie**
 >
 > Bali jest bezpieczne pod względem przestępczości i ryzykowne pod względem dróg. Mierzalne minusy to korki – 4,7 mln pojazdów na ok. 4,4 mln mieszkańców, wścieklizna – 45 365 pogryzień od stycznia do początku sierpnia 2026, i coroczne formalności wizowe. Plusy to niższe koszty życia, prywatni lekarze tego samego dnia i duża społeczność obcokrajowców.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/living-in-bali-pros-and-cons/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/zycie-na-bali-plusy-minusy/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Region zanotował 547 trzęsień ziemi w 2025 r., z czego ludzie odczuli dziesi�
 ### Co grozi za przekroczenie wizy na Bali?
 
 Płacisz Rp 1 000 000 za każdy dzień, do 60 dni. Po tym imigracja deportuje i zakazuje ponownego wjazdu, co spotkało 342 cudzoziemców na Bali w pierwszej połowie 2026 r.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

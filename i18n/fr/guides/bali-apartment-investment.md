@@ -1,21 +1,10 @@
----
-title: "Investir dans un appartement à Bali : propriété, rendement, sortie"
-description: "Appartements à vendre à Bali : strata title ou leasehold, plancher de Rp 2 Md pour étrangers, rendement d’un studio ou 1 chambre, charges communes et revente."
-canonical_url: "https://riserealbali.com/fr/guides/bali-apartment-investment/"
-language: fr
-topics: ["investissement en appartement", "strata title", "leasehold", "studio ou une chambre", "charges communes"]
-areas: ["canggu", "seseh", "ungasan", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Appartements à vendre à Bali : ce que vous possédez, ce qu'ils rapportent et comment en sortir
 
 > **En bref**
 >
 > Investir dans un appartement à Bali coûte environ moitié moins qu'une villa : Rp 2,51 Md en médiane contre Rp 5,46 Md dans notre catalogue d'octobre 2026. Presque tous les lots sont en leasehold, et le strata title (titre de copropriété) d'un étranger commence à Rp 2 Md. Notre modèle donne à un studio géré un rendement net de 5 à 9 % par an, selon l'occupation.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-apartment-investment/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/investir-appartement-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Dans notre modèle, les rendements nets se chevauchent, autour de 5 à 10 %. Un
 ### Les appartements à Bali avec garantie locative valent-ils le coup ?
 
 Une garantie verse chaque année au propriétaire une part fixe du prix d'achat, pendant deux à cinq ans dans les contrats que nous voyons. L'occupation réelle n'apparaît qu'à son terme. Demandez qui la finance et combien coûterait le lot sans elle.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

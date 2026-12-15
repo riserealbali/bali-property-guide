@@ -1,21 +1,10 @@
----
-title: "Bukit Villas for Sale Outside Uluwatu: Prices"
-description: "Bukit villas cost a median Rp 5.13 bn across 18 villas in 10 projects. Completed villas, lease terms, and Uluwatu and Ungasan prices."
-canonical_url: "https://riserealbali.com/guides/bukit-villas-for-sale/"
-language: en
-topics: ["Bukit villas for sale", "Bukit", "villas", "research", "prices"]
-areas: ["uluwatu", "ungasan"]
-last_updated: "2026-11-07"
-author: "Dmitrii Rogov"
----
-
 # Bukit Villas for Sale: 18 Villas, Almost All With a Pool
 
 > **Short answer**
 >
 > A villa on the Bukit outside Uluwatu has a median asking price of Rp 5.13 bn across 18 villas in 10 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. Seventeen of the 18 villas list a private pool. Prices are nearly the same as in Uluwatu and Ungasan.
 
-[Read the full guide](https://riserealbali.com/guides/bukit-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bukit-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Villas for Sale in Bingin, Bali: Prices and Build Stages](bingin-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

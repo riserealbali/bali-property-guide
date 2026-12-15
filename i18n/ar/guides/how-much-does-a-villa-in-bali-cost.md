@@ -1,21 +1,10 @@
----
-title: "أسعار الفلل في بالي: كم تكلف حسب المنطقة والميزانية"
-description: "أسعار الفلل في بالي حسب غرف النوم والمنطقة: متوسط 5.58 مليار روبية، سعر المتر المربع، وما تشتريه كل ميزانية والـ10% فوق السعر."
-canonical_url: "https://riserealbali.com/ar/guides/how-much-does-a-villa-in-bali-cost/"
-language: ar
-topics: ["اسعار الفلل", "اسعار العقارات", "سعر المتر المربع", "فيلا بمسبح", "الميزانية"]
-areas: ["canggu", "uluwatu", "bingin", "ubud", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # أسعار الفلل في بالي: السعر حسب المنطقة والمساحة والميزانية
 
 > **باختصار**
 >
 > متوسط سعر الفيلا في كتالوجنا في بالي 5.58 مليار روبية، ومتوسط سعر الشقة 2.42 مليار روبية (كتالوج Rise Real Bali، سبتمبر 2026). أغلب الفلل بغرفة نوم واحدة تُعرض بين 2.6 و4.0 مليار روبية. احسب نحو 10% إضافية فوق السعر لكاتب العدل والأثاث واحتياطي السنة الأولى.
 
-[المزيد](https://riserealbali.com/ar/guides/how-much-does-a-villa-in-bali-cost/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/how-much-does-a-villa-in-bali-cost/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### لماذا يختلف سعر فيلتين متشابهتين هذا الاختلاف؟
 
 غالباً بسبب السنوات المتبقية من الإيجار والموقع الدقيق. اقسم كل سعر على المدة المتبقية: فيلا بـ5 مليار روبية تكلّف 167 مليون روبية لكل سنة حيازة بـ30 سنة متبقية، و250 مليون روبية بـ20 سنة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

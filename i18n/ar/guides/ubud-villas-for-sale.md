@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في أوبود: الأسعار وغرف النوم والمنازل الجاهزة"
-description: "فلل للبيع في أوبود: الوسيط 4.96 مليار روبية عبر 91 نوع وحدة. الأسعار حسب عدد غرف النوم ومرحلة البناء، والعقارات الجاهزة، والإيجار الطويل والتملك الحر."
-canonical_url: "https://riserealbali.com/ar/guides/ubud-villas-for-sale/"
-language: ar
-topics: ["فلل للبيع في أوبود", "أوبود", "أبحاث", "فلل", "أسعار"]
-areas: ["ubud"]
-last_updated: "2026-11-20"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في أوبود: أسعار 91 نوع وحدة، وغرف النوم ومدة الإيجار
 
 > **باختصار**
 >
 > وسيط سعر الفيلا في أوبود 4.96 مليار روبية، بحسب 91 نوع وحدة في قاعدة بيانات Rise Real Bali بتاريخ 24 أكتوبر 2026. النصف الأوسط بين 3.88 مليار و6.73 مليار روبية. وسيط سعر المتر المربع 41.3 مليون روبية. 32 نوع وحدة مكتملة، والباقي قيد الإنشاء.
 
-[المزيد](https://riserealbali.com/ar/guides/ubud-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/ubud-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كم عدد المشاريع المدرجة؟
 
 50 مشروعاً، و63 نوع وحدة مُعلَّمة كمعروضة للبيع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

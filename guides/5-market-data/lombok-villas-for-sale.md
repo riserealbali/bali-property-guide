@@ -1,21 +1,10 @@
----
-title: "Lombok Villas for Sale: Island Prices and Projects"
-description: "Villas for sale in Lombok: 31 villas in 12 projects, median Rp 5.12 bn. Prices by bedrooms, build stage, and lease terms."
-canonical_url: "https://riserealbali.com/guides/lombok-villas-for-sale/"
-language: en
-topics: ["Lombok villas for sale", "Lombok", "villas", "research"]
-areas: []
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Villas for Sale in Lombok: 31 Villas in 12 Projects
 
 > **Short answer**
 >
 > Villas for sale in Lombok range from Rp 1.17 bn to Rp 21.24 bn across 31 villas in 12 projects. The median asking price is Rp 5.12 bn. One-bedroom villas are the largest group, with 13 listings. 10 villas are listed as off-plan and 5 as completed. The figures come from the Rise Real Bali snapshot of 19 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/lombok-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/lombok-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 19 November 2026. Main sample: 
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

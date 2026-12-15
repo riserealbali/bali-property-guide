@@ -1,21 +1,10 @@
----
-title: "Mercado inmobiliario de Bali 2026: demanda, alquileres y zonificación"
-description: "Bali 2026: llegadas planas, ingreso por alquiler −18/−28 %, porcentajes de zonificación por zona, nuevas normas y precio de vivienda +1,02 % anual."
-canonical_url: "https://riserealbali.com/es/guides/bali-property-market-report-2026/"
-language: es
-topics: ["mercado inmobiliario", "informe de mercado", "ingreso por alquiler", "zonificación", "2026"]
-areas: ["canggu", "pererenan", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Mercado inmobiliario de Bali 2026: demanda, alquileres y zonificación
 
 > **En resumen**
 >
 > El mercado inmobiliario de Bali en 2026 tiene la demanda plana y la oferta saturada. Las llegadas extranjeras de enero a julio quedaron un 1,98 % por debajo de 2025 (BPS Bali), mientras el número de anuncios en Pererenan subió un 45,6 % y cada anuncio ganó un 27,9 % menos (AirROI). El precio de la vivienda en Bali subió un 1,02 % interanual (Bank Indonesia, T2 2026).
 
-[Leer más](https://riserealbali.com/es/guides/bali-property-market-report-2026/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/mercado-inmobiliario-bali-2026/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La Perda 4/2026 entró en vigor el 24 de febrero, y limita construir en suelo ag
 ### ¿Cómo comprobar si una villa de Bali está en la zona correcta?
 
 Consulta la parcela en OSS y en el plan urbanístico detallado (RDTR) de la regencia. Badung, Denpasar y Gianyar están cartografiados por completo. Hacemos esta comprobación sin coste antes de que pagues una señal.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

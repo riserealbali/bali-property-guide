@@ -1,21 +1,10 @@
----
-title: "Lovina and North Bali Land Prices per Are"
-description: "Lovina land prices: Rp 75–409 mn per are across Brighton and Realoka listings, with local liquidity, zoning and buyer checks."
-canonical_url: "https://riserealbali.com/guides/lovina-north-bali-land-prices/"
-language: en
-topics: ["Lovina land prices", "North Bali", "Buleleng", "price per are", "research"]
-areas: []
-last_updated: "2026-10-28"
-author: "Dmitrii Rogov"
----
-
 # North Bali Land Prices in Lovina and Along the Buleleng Coast
 
 > **Short answer**
 >
 > Land in Lovina's beach area asks Rp 300–400 mn per are, based on Brighton listings from October 2026. In Kalibukbuk, asking prices range from Rp 165 mn to Rp 409 mn per are. Land in the hills above Lovina starts at Rp 120 mn, while coastal Singaraja is around Rp 150 mn. These are asking prices, not completed sales, and each plot still needs individual checks.
 
-[Read the full guide](https://riserealbali.com/guides/lovina-north-bali-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/lovina-north-bali-land-prices/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Land prices come from Brighton, Realoka, Own Property Abroad, Seven Stones and M
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Munduk Land Prices per Are, Climate and Building Rules](munduk-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Seminyak Property for Sale: Villas and Lofts"
-description: "Property for sale in Seminyak, Bali: 7 villas, lofts, and studios from Rp 2.69 bn. Prices by type, build stage, and lease terms."
-canonical_url: "https://riserealbali.com/guides/seminyak-property-for-sale/"
-language: en
-topics: ["Seminyak property for sale", "Seminyak", "villas", "research"]
-areas: ["seminyak", "umalas"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Property for Sale in Seminyak: 7 Villas, Lofts, and Studios
 
 > **Short answer**
 >
 > Property for sale in Seminyak, Bali, ranges from Rp 2.69 bn to Rp 8.55 bn across 7 units in 5 projects. Villas cost Rp 3.10–7.81 bn, and lofts and studios Rp 2.69–8.55 bn. Every listing is leasehold, with stated terms of 23 to 80 years. The figures come from the Rise Real Bali snapshot of 19 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/seminyak-property-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/seminyak-property-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 19 November 2026. Main sample: 
 - [Property for Sale in Kerobokan, Bali: Prices by Type](kerobokan-property-for-sale.md)
 - [Umalas Villas for Sale: Prices, Land and Nearby Schools](umalas-villas-for-sale.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

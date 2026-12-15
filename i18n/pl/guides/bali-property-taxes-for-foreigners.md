@@ -1,21 +1,10 @@
----
-title: "Podatki od nieruchomości na Bali dla cudzoziemca: zakup, posiadanie, sprzedaż"
-description: "Co płaci cudzoziemiec na Bali: 5% BPHTB, 2,5% podatku sprzedającego, 0,2–0,3% rocznego PBB-P2 w Badung, podatek od czynszu i dlaczego leasehold omija BPHTB."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-taxes-for-foreigners/"
-language: pl
-topics: ["BPHTB", "PBB-P2", "NJOP", "podatek od nieruchomości", "VAT"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Podatki od nieruchomości na Bali dla cudzoziemca: co płacisz przy zakupie, posiadaniu i sprzedaży
 
 > **W skrócie**
 >
 > Cudzoziemiec, który przejmuje tytuł do gruntu na Bali, płaci podatek od nabycia (BPHTB) w wysokości 5% od ceny powyżej kwoty wolnej Rp 80 mln. Sprzedający płaci zryczałtowany podatek dochodowy 2,5%. Coroczny podatek od nieruchomości (PBB-P2) w regencji Badung wynosi 0,2–0,3% wartości urzędowej. Typowy leasehold w ogóle nie podlega BPHTB.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-taxes-for-foreigners/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/podatki-od-nieruchomosci-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie ma osobnego podatku od zysków kapitałowych. Sprzedający tytuł płaci ko�
 ### Czy Indonezja ma podatek od spadków?
 
 Nie. Odziedziczona nieruchomość nie jest opodatkowana jako dochód. Spadkobierca płaci BPHTB od tytułu, z wyższą kwotą wolną Rp 300 mln w Badung, a Denpasar stosuje 0% dla spadkobierców pierwszej linii.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

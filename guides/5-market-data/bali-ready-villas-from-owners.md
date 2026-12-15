@@ -1,21 +1,10 @@
----
-title: "Bali Ready Villas From Owners: Prices and Areas"
-description: "Bali ready villas from owners: median Rp 5.21 bn across 303 finished homes. Cheaper per m² than new builds, areas, bedrooms, what to check."
-canonical_url: "https://riserealbali.com/guides/bali-ready-villas-from-owners/"
-language: en
-topics: ["Bali villas for sale by owner", "research", "ready villas", "villas", "prices"]
-areas: ["uluwatu", "ubud", "ungasan", "canggu"]
-last_updated: "2026-10-23"
-author: "Dmitrii Rogov"
----
-
 # Bali Ready Villas From Owners: Prices of 303 Finished Homes, Areas and Checks
 
 > **Short answer**
 >
 > A ready villa sold by its owner in Bali costs a median Rp 5.21 bn, based on 303 homes in the Rise Real Bali database as of 23 October 2026. Price per m² is Rp 35.8 mn, 18% below developer villas, partly because the remaining lease is shorter: 26 years at the median. Uluwatu has the most supply.
 
-[Read the full guide](https://riserealbali.com/guides/bali-ready-villas-from-owners/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-ready-villas-from-owners/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali database (Airtable), ready homes sold by owners and partn
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

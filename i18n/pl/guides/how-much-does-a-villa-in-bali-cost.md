@@ -1,21 +1,10 @@
----
-title: "Ile kosztuje dom na Bali? Ceny według lokalizacji i budżetu"
-description: "Ceny willi na Bali według sypialni i lokalizacji: mediana Rp 5,58 mld, stawki za m², co kupisz w danym budżecie i 10%, które dopłacisz do ceny."
-canonical_url: "https://riserealbali.com/pl/guides/how-much-does-a-villa-in-bali-cost/"
-language: pl
-topics: ["ceny willi", "ceny nieruchomości", "cena za m²", "willa z basenem", "budżet"]
-areas: ["canggu", "uluwatu", "bingin", "ubud", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Ile kosztuje willa na Bali? Ceny według lokalizacji, metrażu i budżetu
 
 > **W skrócie**
 >
 > Mediana ceny willi w naszym katalogu na Bali wynosi Rp 5,58 mld, a mediana apartamentu Rp 2,42 mld (katalog Rise Real Bali, wrzesień 2026 r.). Większość willi z jedną sypialnią kosztuje Rp 2,6–4,0 mld. Doliczaj do ceny około 10% na notariusza, meble i rezerwę gotówkową na pierwszy rok.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/how-much-does-a-villa-in-bali-cost/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ile-kosztuje-dom-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Ok. 10%. Przy willi leasehold za Rp 5 mld to notariusz (maks. 1% aktu), badanie 
 ### Za ile można kupić dom na Bali, skoro dwie podobne wille mają tak różne ceny?
 
 Głównie przez liczbę pozostałych lat leasehold i dokładną lokalizację. Podziel każdą cenę przez pozostały okres: willa za Rp 5 mld z 30 latami kosztuje Rp 167 mln za rok posiadania, a z 20 latami – Rp 250 mln.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

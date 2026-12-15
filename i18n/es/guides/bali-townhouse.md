@@ -1,21 +1,10 @@
----
-title: "Casa adosada en Bali: precios, derechos y cuotas"
-description: "Casa adosada en venta en Bali: precio por m² de nuestro catálogo, adosado o villa, el derecho de un extranjero, cuotas comunes y licencias que revisar."
-canonical_url: "https://riserealbali.com/es/guides/bali-townhouse/"
-language: es
-topics: ["casa adosada en Bali", "adosado o villa", "leasehold", "cuota del complejo", "licencia de obra"]
-areas: ["nyanyi", "umalas", "cemagi", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Casa adosada en venta en Bali: lo que cambia una pared compartida en el precio y el alquiler
 
 > **En resumen**
 >
 > Una casa adosada de Bali es una vivienda en hilera: comparte al menos una pared, tiene entrada propia y suele estar en un complejo gestionado. En nuestra muestra de octubre de 2026 cuestan entre Rp 2.640 y 9.060 millones, todas en leasehold, con una mediana de Rp 47,3 millones por m², sobre Rp 42,1 millones en las villas.
 
-[Leer más](https://riserealbali.com/es/guides/bali-townhouse/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/casa-adosada-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, sobre todo en leasehold, que usan todos los adosados de nuestra muestra. El
 ### ¿Qué gastos lleva una casa adosada en Bali?
 
 Una cuota mensual del complejo por seguridad, caminos, jardines y basuras, a menudo con un fondo de reserva para reparaciones, más las cuotas del banjar. No hemos encontrado una referencia publicada de Bali. Un ejemplo indonesio, Rp 20.000 por m², da Rp 2 millones al mes por 100 m². Pide la tabla de cuotas.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

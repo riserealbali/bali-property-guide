@@ -1,21 +1,10 @@
----
-title: "Assurance villa à Bali : ce qu'elle couvre et ce qu'elle coûte"
-description: "Ce que couvre l’assurance d’une villa à Bali : tarifs OJK incendie, inondation et séisme, prime chiffrée pour Rp 2 Md de reconstruction, garanties locatives."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-insurance/"
-language: fr
-topics: ["Assurance villa", "Garantie séisme", "Police incendie", "OJK", "Villa en location"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Assurer une villa à Bali : les garanties utiles, les tarifs et les lacunes
 
 > **En bref**
 >
 > L'assurance d'une villa à Bali commence par une police incendie : incendie, foudre, explosion, chute d'aéronef et fumée. Séisme, éruption, tsunami et inondation sont des extensions payantes. Pour un coût de reconstruction de Rp 2 Md à Badung, les tarifs réglementés situent la couverture incendie, inondation et séisme autour de Rp 4,2 à 4,5 M par an (notre estimation).
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-insurance/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/assurance-bien-immobilier-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En pratique, non. La loi 40/2014 impose de placer les biens situés en Indonési
 ### De quelles assurances une villa en location a-t-elle besoin ?
 
 En plus de l'assurance du bâtiment : la responsabilité civile pour les blessures des vacanciers, la perte de revenus tant que la villa est inhabitable et la garantie du contenu pour le pack mobilier. Vérifiez comment la police définit une villa vacante et convenez avec votre gestionnaire de qui paie la franchise. Un guide de courtier chiffre la garantie perte de revenus à 0,5 à 1,5 % des revenus assurés.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

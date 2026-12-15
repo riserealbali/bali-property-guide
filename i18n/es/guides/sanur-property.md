@@ -1,21 +1,10 @@
----
-title: "Comprar en Sanur: precios, alquileres y a quién le encaja"
-description: "Propiedades en venta en Sanur: precios de villas, alquiler de larga estancia, rentabilidad por noches, zona sanitaria y leasehold, en rupias, para compradores."
-canonical_url: "https://riserealbali.com/es/guides/sanur-property/"
-language: es
-topics: ["Sanur", "propiedades en venta", "alquiler de larga estancia", "zona económica especial sanitaria", "guía de zona"]
-areas: ["sanur", "nusa-dua", "canggu", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Comprar en Sanur: lo que pagan los inquilinos de larga estancia, lo que cuestan las casas y dónde encaja la zona sanitaria
 
 > **En resumen**
 >
 > Las propiedades en venta en Sanur encajan con quien busca inquilinos de larga estancia constantes o una base tranquila, no tarifas de temporada alta por noche. Un apartamento de un dormitorio se alquila por unos Rp 27,5 millones al mes en larga estancia (nuestra encuesta, septiembre de 2026), y la zona sanitaria abierta en junio de 2025 suma demanda.
 
-[Leer más](https://riserealbali.com/es/guides/sanur-property/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/comprar-en-sanur/
 
 ## Datos
 
@@ -45,3 +34,5 @@ A unos 20–30 minutos en coche, según el tráfico de la Ngurah Rai Bypass. Es 
 ### ¿Qué es la zona económica especial de Sanur?
 
 Es una zona sanitaria de 41,26 hectáreas en Denpasar, creada por el Reglamento del Gobierno 41 de 2022 e inaugurada el 25 de junio de 2025. Su pieza central es Bali International Hospital, con 255 camas. El Gobierno apunta a entre 123.000 y 240.000 pacientes al año en 2030, pero son metas, no resultados.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

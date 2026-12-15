@@ -1,21 +1,10 @@
----
-title: "Mudarse a Bali: plan paso a paso para quien compra"
-description: "Mudarse a Bali paso a paso: el visado correcto, un mes de exploración, alquiler corto, teléfono y banco, la prohibición de mascotas y cuándo comprar."
-canonical_url: "https://riserealbali.com/es/guides/moving-to-bali/"
-language: es
-topics: ["mudarse a Bali", "KITAS", "visado a la llegada", "mascotas", "alquiler"]
-areas: ["pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Mudarse a Bali: un plan paso a paso, del primer visado a la compra de una casa
 
 > **En resumen**
 >
 > Mudarse a Bali funciona mejor en un orden concreto: elegir visado, explorar 30 o 60 días con el visado a la llegada (Rp 500.000, prorrogable una vez), alquilar a corto plazo, montar el teléfono y el dinero, conseguir un KITAS y solo entonces comprar. Perros y gatos no pueden entrar: Bali los prohíbe desde 2008.
 
-[Leer más](https://riserealbali.com/es/guides/moving-to-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/mudarse-a-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Normalmente no una estándar. Las cuentas normales piden un permiso de estancia 
 ### ¿Hay que registrar el móvil en Bali?
 
 Un móvil comprado fuera funciona con una SIM turística local 90 días. Si te quedas más, registra su IMEI en aduanas al llegar, hasta dos dispositivos por pasajero. Registrarlo más tarde hace perder la franquicia libre de aranceles.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

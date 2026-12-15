@@ -1,21 +1,10 @@
----
-title: "Programmes neufs à Bali : villas neuves en vente par zone"
-description: "Programmes neufs à Bali : 280 villas neuves dans 132 projets avant livraison, médiane Rp 5,49 Md. Zones, stades de chantier et vérifications."
-canonical_url: "https://riserealbali.com/fr/guides/new-villa-developments-bali/"
-language: fr
-topics: ["programmes neufs Bali", "villas sur plan", "villas", "étude", "construction neuve"]
-areas: ["uluwatu", "ubud", "nusa-dua", "canggu"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # Programmes neufs à Bali : 280 villas en vente avant livraison
 
 > **En bref**
 >
 > Les programmes neufs à Bali proposent 280 villas dans 132 projets, sur plan ou en construction. Le prix demandé médian est de Rp 5,49 Md. Uluwatu et Ubud comptent le plus de nouveaux projets. Les chiffres viennent de l'instantané Rise Real Bali du 15 novembre 2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/new-villa-developments-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/programmes-neufs-villas-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Deux chambres : 105 villas, avec une médiane de Rp 5,16 Md.
 ### Un étranger peut-il acheter sur plan à Bali ?
 
 Oui, en leasehold ou via une société PT PMA titulaire d'un titre HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

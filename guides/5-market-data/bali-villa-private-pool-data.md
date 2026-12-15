@@ -1,21 +1,10 @@
----
-title: "Bali Villa With a Private Pool: Price Data by Area"
-description: "Bali private-pool villa median Rp 5.08 bn across 254 unit types. Prices by bedrooms and area, shared pools in apartments. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-villa-private-pool-data/"
-language: en
-topics: ["Bali property prices", "research", "private pool", "villas", "new builds"]
-areas: ["ubud", "ungasan", "uluwatu", "canggu"]
-last_updated: "2026-10-16"
-author: "Dmitrii Rogov"
----
-
 # How Much Does a Bali Villa With a Private Pool Cost? Data From 254 Unit Types
 
 > **Short answer**
 >
 > The median Bali villa with a private pool costs Rp 5.08 bn, across 254 unit types in the Rise Real Bali database on 16 October 2026. One bedroom costs Rp 2.97 bn, two Rp 4.90 bn, three Rp 7.06 bn. The cheapest area for a pool villa is Ubud, at Rp 4.25 bn.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-private-pool-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-private-pool-data/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
 - [Bali Villa for Rental Income: What to Buy and What Developers Claim](bali-villa-for-rental-income.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

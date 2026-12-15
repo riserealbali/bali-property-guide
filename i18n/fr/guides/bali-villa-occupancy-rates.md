@@ -1,21 +1,10 @@
----
-title: "Taux d'occupation d'une villa à Bali et saisonnalité"
-description: "Taux d’occupation d’une villa à Bali : 36 % pour l’annonce moyenne, 60 à 75 % pour une villa gérée, occupation hôtelière par mois, saison des pluies."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-occupancy-rates/"
-language: fr
-topics: ["taux d'occupation", "saisonnalité", "saison des pluies", "haute saison", "Nyepi"]
-areas: ["uluwatu", "pererenan", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Taux d'occupation d'une villa à Bali et saisonnalité
 
 > **En bref**
 >
 > Sur les 12 mois jusqu'en septembre 2026, une location courte durée moyenne à Bali a été occupée 36 % des nuits (AirROI), et les grands quartiers de villas affichaient 36 à 46 %. Les hôtels classés ont oscillé de 46,6 % en mars 2025 à 69,5 % en août de la même année (BPS Bali). Les villas bien gérées atteignent 60 à 75 % sur l'année. Février et mars sont les mois les plus faibles.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-occupancy-rates/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/taux-occupation-villas-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Février et mars. Les arrivées tombent à environ 450 000 à 470 000 par mois
 ### Faut-il éviter d'acheter juste avant la basse saison ?
 
 On peut acheter n'importe quel mois. Ce qui compte, c'est la date de lancement : une villa qui démarre la location entre avril et juin récolte des avis avant le pic, alors que celle qui ouvre en novembre commence dans le trimestre le plus faible.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

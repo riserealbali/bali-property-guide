@@ -1,21 +1,10 @@
----
-title: "Bali Property Management Fees and Rental Guarantees: What the Agreement Should Say"
-description: "Bali property management fees run 15–20% of revenue, resort operators about 23%. Which clauses decide your income and how to test a rental guarantee."
-canonical_url: "https://riserealbali.com/guides/bali-property-management-fees/"
-language: en
-topics: ["property management", "management fee", "rental guarantee", "PBJT", "rental income tax"]
-areas: ["nusa-dua", "ubud", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali property management fees and rental guarantees: what the agreement should say
 
 > **Short answer**
 >
 > Bali villa managers charge 15–20% of revenue in the mid-market, 20–25% at the budget end and 12–15% for premium villas. Resort operators take about 23%. After fees, upkeep, vacancy and tax, the owner keeps roughly 55–60%. Rental guarantees pay a fixed percentage of the price for a set term, usually a few years.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-management-fees/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-management-fees/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Fee ranges come from the management agreements we review for clients and from fe
 - [Rental Income Tax in Indonesia: PPh 26, PHR and Who Pays](indonesia-rental-income-tax.md)
 - [Bali Villa Management Company: How to Choose](../6-rental-yields/bali-villa-management-company.md)
 - [Bali Villa Running Costs: Utilities, Pool, Staff and Upkeep](bali-villa-running-costs.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Plan zagospodarowania na Bali (RDTR): jak go czytać i dlaczego decyduje o wszystkim"
-description: "Jak działa strefowanie na Bali: RDTR, limity 50% i 15 m, KDB i KDH, zielone strefy, moratorium z 2025 r. i jak sprawdzić działkę przed rezerwacją."
-canonical_url: "https://riserealbali.com/pl/guides/bali-zoning-rdtr/"
-language: pl
-topics: ["strefowanie", "RDTR", "KKPR", "zielona strefa", "moratorium"]
-areas: ["kedungu", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Plan zagospodarowania na Bali (RDTR): jak odczytać plan dla swojej działki
 
 > **W skrócie**
 >
 > To, co można zbudować na działce na Bali, decyduje szczegółowy plan zagospodarowania regencji, RDTR – nie certyfikat gruntu. Rozporządzenie prowincji 2/2023 ogranicza zabudowę w strefie turystycznej do 50% powierzchni działki i 15 metrów wysokości. Szczegółowe plany obejmowały 31,49% Bali na 12 lutego 2026 r., przy czym Badung, Gianyar i Denpasar są zmapowane w całości.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-zoning-rdtr/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/plan-zagospodarowania-bali-rdtr/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Artykuł 100 Perda Bali 2/2023 ogranicza budynki do 15 metrów od gruntu. Limit 
 ### Czym jest KKPR i czy jest mi potrzebne?
 
 KKPR potwierdza, że planowana działalność pasuje do planu zagospodarowania, i każde pozwolenie na budowę wymaga go najpierw. Tam, gdzie OSS ma wgrany RDTR, potwierdzenie przychodzi automatycznie. Gdzie indziej idzie przez PKKPR, do 20 dni roboczych.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

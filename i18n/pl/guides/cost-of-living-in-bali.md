@@ -1,21 +1,10 @@
----
-title: "Ile kosztuje życie na Bali miesięcznie: budżet dla singla, pary i rodziny"
-description: "Budżet życia na Bali w rupiach: dla singla, pary i rodziny – czynsz, jedzenie, media, transport, ubezpieczenie i czesne w szkole międzynarodowej."
-canonical_url: "https://riserealbali.com/pl/guides/cost-of-living-in-bali/"
-language: pl
-topics: ["koszty życia", "budżet", "czynsz", "zakupy spożywcze", "szkoły"]
-areas: ["seminyak", "nusa-dua"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Ile kosztuje życie na Bali: budżet miesięczny dla singla, pary i rodziny
 
 > **W skrócie**
 >
 > Bez czynszu jedna osoba żyje na Bali za ok. Rp 5,2 mln miesięcznie, para za Rp 11,8 mln, a rodzina z dzieckiem w szkole międzynarodowej za Rp 31,8 mln, według naszego liczenia z września 2026. Czynsz dokłada od Rp 6,8 mln za mieszkanie w Denpasarze do Rp 36 mln za willę w Canggu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/cost-of-living-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/koszty-zycia-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Państwowe ubezpieczenie BPJS Kesehatan kosztuje Rp 150 000 miesięcznie w pierw
 ### Ile kosztują szkoły międzynarodowe na Bali?
 
 Roczne czesne wynosi od ok. Rp 117 mln za wczesne lata w Canggu Community School do Rp 319 mln za ostatnie dwie klasy w Green School w 2025–26, przed opłatami wpisowymi i rocznymi.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

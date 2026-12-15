@@ -1,21 +1,10 @@
----
-title: "Bali Leasehold Cost per Year: Area Ranking"
-description: "One year of Bali leasehold costs a median Rp 125 mn. Area and format ranking by cost per lease year across 750 unit types."
-canonical_url: "https://riserealbali.com/guides/bali-leasehold-cost-per-year-data/"
-language: en
-topics: ["Bali leasehold", "research", "cost per year", "areas", "comparison"]
-areas: ["kerobokan", "uluwatu", "nusa-dua", "ungasan"]
-last_updated: "2026-10-22"
-author: "Dmitrii Rogov"
----
-
 # What Does One Year of Leasehold Cost in Bali? Area Ranking from 750 Unit Types
 
 > **Short answer**
 >
 > One year of leasehold in Bali costs a median Rp 125 mn: price divided by lease length across 750 unit types in the Rise Real Bali database as of 22 October 2026. The cheapest year is in Kerobokan (Rp 69 mn), the most expensive in Pererenan (Rp 221 mn). A shorter lease is not always cheaper per year.
 
-[Read the full guide](https://riserealbali.com/guides/bali-leasehold-cost-per-year-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-leasehold-cost-per-year-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Total Cost of Buying: Villa and Apartment Entry Budgets](bali-total-cost-of-buying.md)
 - [Bali Land Size per Villa: 1–4 Bedrooms and a Pool](bali-land-size-per-villa.md)
 - [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](cost-to-build-a-villa-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

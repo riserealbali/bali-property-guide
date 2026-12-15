@@ -1,21 +1,10 @@
----
-title: "Mid-Range Villas for Sale in Bali: Prices by Area"
-description: "Mid-range villas for sale in Bali: 231 villas from Rp 5.31 bn to Rp 17.70 bn, median Rp 7.79 bn. Prices by area, bedrooms, and build stage."
-canonical_url: "https://riserealbali.com/guides/bali-mid-range-villas-for-sale/"
-language: en
-topics: ["mid-range villas for sale", "Bali villas for sale", "villas", "research", "prices"]
-areas: ["ubud", "uluwatu", "canggu", "nusa-dua"]
-last_updated: "2026-11-16"
-author: "Dmitrii Rogov"
----
-
 # Mid-Range Villas for Sale in Bali: 231 Villas From Rp 5.31 bn to Rp 17.70 bn
 
 > **Short answer**
 >
 > Mid-range villas for sale in Bali, priced from Rp 5.31 bn to just under Rp 17.70 bn, number 231 in 142 projects. The median is Rp 7.79 bn. Three-bedroom villas lead with 101 listings at a median of Rp 8.30 bn. Ubud, Uluwatu, and Canggu offer the most choice. The figures come from the Rise Real Bali snapshot of 16 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-mid-range-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-mid-range-villas-for-sale/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 16 November 2026. Main sample: 
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

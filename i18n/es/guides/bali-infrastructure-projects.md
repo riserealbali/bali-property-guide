@@ -1,21 +1,10 @@
----
-title: "Infraestructuras en Bali: autopistas, tren y el aeropuerto del norte"
-description: "Infraestructuras de Bali en 2026: la autopista Gilimanuk–Mengwi, el tranvía que sustituyó al LRT, el aeropuerto del norte y el agua, proyecto a proyecto."
-canonical_url: "https://riserealbali.com/es/guides/bali-infrastructure-projects/"
-language: es
-topics: ["infraestructuras", "autopista de peaje", "LRT de Bali", "aeropuerto del norte de Bali", "Canggu"]
-areas: ["canggu", "umalas", "kedungu", "nyanyi", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Infraestructuras en Bali: autopistas, tren y el aeropuerto del norte
 
 > **En resumen**
 >
 > En septiembre de 2026, dos grandes proyectos de Bali están en obra: la carretera Subak Sari–Umalas en Canggu, de Rp 74.000 millones, y una tubería submarina de agua de 7,6 km. La autopista de peaje, el tranvía aeropuerto–Canggu, un túnel en Canggu y el aeropuerto del norte de Bali siguen siendo planes. El concurso de la autopista está previsto para finales de 2026.
 
-[Leer más](https://riserealbali.com/es/guides/bali-infrastructure-projects/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/infraestructuras-bali-aeropuerto-norte/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La conexión Subak Sari–Umalas, de Rp 74.000 millones, está en obra desde el 
 ### ¿Tiene Bali escasez de agua?
 
 La regencia de Badung tiene un déficit de unos 1.200 litros por segundo. Una tubería submarina de 7,6 km, conectada en agosto de 2026, suma unos 300 litros por segundo, así que conviene que las villas tengan pozo o depósito de respaldo.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

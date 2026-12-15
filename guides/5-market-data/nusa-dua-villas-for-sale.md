@@ -1,21 +1,10 @@
----
-title: "Buy a Villa in Nusa Dua: Family Homes by Bedrooms"
-description: "Nusa Dua villas cost a median Rp 5.04 bn across 42 unit types in 14 projects. Compare bedrooms, build stages, lease terms, and apartment prices."
-canonical_url: "https://riserealbali.com/guides/nusa-dua-villas-for-sale/"
-language: en
-topics: ["buy a villa in Nusa Dua", "family villa", "Nusa Dua", "research", "prices"]
-areas: ["nusa-dua"]
-last_updated: "2026-10-31"
-author: "Dmitrii Rogov"
----
-
 # Buy a Villa in Nusa Dua: 42 Family Homes by Bedrooms and Build Stage
 
 > **Short answer**
 >
 > A villa in Nusa Dua has a median asking price of Rp 5.04 bn. This covers 42 unit types in 14 projects from the Rise Real Bali snapshot of 24 October 2026. The middle half of prices runs from Rp 3.49–8.26 bn. A villa here costs roughly twice as much as an apartment in the same area.
 
-[Read the full guide](https://riserealbali.com/guides/nusa-dua-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nusa-dua-villas-for-sale/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Nusa Penida Villas for Sale: Prices and Sizes](nusa-penida-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

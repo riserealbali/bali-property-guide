@@ -1,21 +1,10 @@
----
-title: "New Villa Developments in Bali Selling Now, by Area"
-description: "New villa developments in Bali: 280 villas in 132 projects before handover, median Rp 5.49 bn. Areas, build stages, and checks."
-canonical_url: "https://riserealbali.com/guides/new-villa-developments-bali/"
-language: en
-topics: ["new villa developments Bali", "off-plan villas", "villas", "research", "new build"]
-areas: ["uluwatu", "ubud", "nusa-dua", "canggu"]
-last_updated: "2026-11-15"
-author: "Dmitrii Rogov"
----
-
 # New Villa Developments in Bali: 280 Villas Selling Before Handover
 
 > **Short answer**
 >
 > New villa developments in Bali offer 280 villas in 132 projects that are off-plan or under construction. The median asking price is Rp 5.49 bn. Uluwatu and Ubud have the most new projects. The figures come from the Rise Real Bali snapshot of 15 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/new-villa-developments-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/new-villa-developments-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 15 November 2026. Main sample: 
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

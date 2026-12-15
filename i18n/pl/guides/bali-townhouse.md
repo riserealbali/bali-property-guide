@@ -1,21 +1,10 @@
----
-title: "Townhouse na Bali: dom szeregowy, ceny, prawo i opłaty"
-description: "Townhouse (dom szeregowy) na Bali: cena za m² z naszego katalogu, townhouse czy willa, jakie prawo ma cudzoziemiec, opłaty kompleksu i pozwolenia."
-canonical_url: "https://riserealbali.com/pl/guides/bali-townhouse/"
-language: pl
-topics: ["townhouse bali", "dom szeregowy na Bali", "townhouse czy willa", "leasehold townhouse", "opłata eksploatacyjna"]
-areas: ["nyanyi", "umalas", "cemagi", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Townhouse na Bali na sprzedaż: co wspólna ściana robi z ceną i najmem
 
 > **W skrócie**
 >
 > Townhouse na Bali to dom szeregowy: dzieli co najmniej jedną ścianę z sąsiadem, ma własne wejście i zwykle stoi w zarządzanym kompleksie. W próbie z naszego katalogu z października 2026 r. ceny wynosiły Rp 2,64–9,06 mld, a wszystkie domy były na leasehold. Mediana wyniosła Rp 47,3 mln za m², czyli więcej niż mediana willi, Rp 42,1 mln.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-townhouse/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/townhouse-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tak, głównie na leasehold, który stosują wszystkie domy szeregowe w naszej p
 ### Jakie opłaty wiążą się z townhouse na Bali?
 
 Miesięczna opłata kompleksu za ochronę, drogi, ogrody i odpady, często z funduszem rezerwowym na naprawy, a do tego składki banjar. Nie znaleźliśmy opublikowanego wzorca dla Bali. Jeden indonezyjski przykład, Rp 20 000 za m², to Rp 2 mln miesięcznie za 100 m². Poproś o cennik.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

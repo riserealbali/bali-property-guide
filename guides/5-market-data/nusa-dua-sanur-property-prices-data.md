@@ -1,21 +1,10 @@
----
-title: "Nusa Dua and Sanur Property Prices: 30 Projects"
-description: "Nusa Dua and Sanur price per m² in 2026: median Rp 56.2 mn across 30 new-build projects. Entry prices, stage, lease. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/nusa-dua-sanur-property-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "Nusa Dua", "Sanur", "new builds"]
-areas: ["nusa-dua", "sanur"]
-last_updated: "2026-10-13"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Nusa Dua and Sanur Cost? Prices From 30 New-Build Projects
 
 > **Short answer**
 >
 > The median asking price per square meter in Nusa Dua and Sanur new builds is Rp 56.2 mn, from 137 unit types in 30 projects in the Rise Real Bali database as of 13 October 2026. The median unit type costs Rp 3.19 bn, and 47 of 137 are under Rp 2.5 bn, the largest share of the five districts.
 
-[Read the full guide](https://riserealbali.com/guides/nusa-dua-sanur-property-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nusa-dua-sanur-property-prices-data/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
 - [Buy a Villa in Nusa Dua: Family Homes by Bedrooms](nusa-dua-villas-for-sale.md)
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

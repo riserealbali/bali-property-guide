@@ -1,21 +1,10 @@
----
-title: "Bukit and Uluwatu Land Prices per Are, Ocean Views and Water"
-description: "Uluwatu and Ungasan land prices: Rp 0.5–1.5 bn per are. Source differences, ocean views, water, access, green zones and completed-villa catalog medians."
-canonical_url: "https://riserealbali.com/guides/bukit-uluwatu-land-prices/"
-language: en
-topics: ["Uluwatu land prices", "Ungasan land", "Bukit", "price per are", "research"]
-areas: ["uluwatu", "ungasan", "pecatu"]
-last_updated: "2026-10-27"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu and Ungasan Land Prices per Are, Ocean Views and Water
 
 > **Short answer**
 >
 > Land in Uluwatu and Bukit is listed at Rp 0.5–1.5 bn per are, according to Magnum Estate in May 2026. COCO's median range for Uluwatu and Pecatu has a lower ceiling: Rp 0.5–0.8 bn in March 2026. A single Pandawa listing asks Rp 350 mn per are. Each source uses a different sample of asking prices, so the figures do not represent completed transactions.
 
-[Read the full guide](https://riserealbali.com/guides/bukit-uluwatu-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bukit-uluwatu-land-prices/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Land figures are asking prices from Magnum Estate, COCO, and one Bali Exception 
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

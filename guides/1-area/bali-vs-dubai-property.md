@@ -1,21 +1,10 @@
----
-title: "Bali vs Dubai Property: Net Yield, Costs and Exit"
-description: "Rp 4 billion in Bali and in Dubai compared: price per m², gross vs net yield, service charges, transfer fees, lease run-off and where each market is heading."
-canonical_url: "https://riserealbali.com/guides/bali-vs-dubai-property/"
-language: en
-topics: ["Dubai", "comparison", "net yield", "leasehold", "freehold"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali vs Dubai property: net yield, costs and exit
 
 > **Short answer**
 >
 > Bali pays more cash each year, and Dubai keeps more of your capital. In our comparison, Rp 4 billion earns about 8% net in a Canggu villa against about 5% in a one-bedroom in Jumeirah Village Circle. Subtract the Bali lease running down, about 3.3% a year on a 30-year term, and the two end up close.
 
-[Read the full guide](https://riserealbali.com/guides/bali-vs-dubai-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-vs-dubai-property/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ The Bali villa uses our yield model: a Rp 2.5 million nightly rate, 60% of night
 - [Bali vs Turkey Property: Ownership, Yield, Citizenship](../5-market-data/bali-vs-turkey-property.md)
 - [Bali Land Prices by Area: Per-Are Rates and Trends](bali-land-prices.md)
 - [Rent or Buy in Bali: The Numbers Over Five Years](rent-or-buy-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "PBG and SLF: Building Approval and Certificate of Occupancy in Bali"
-description: "PBG vs IMB, what an SLF certificate proves, how long it lasts (20 or 5 years), why some finished Bali villas lack one and what to ask before a deposit."
-canonical_url: "https://riserealbali.com/guides/pbg-slf-building-permits-bali/"
-language: en
-topics: ["PBG", "SLF", "IMB", "building permits", "certificate of occupancy"]
-areas: ["seseh", "cemagi"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PBG and SLF in Bali: the building approval and the certificate of occupancy
 
 > **Short answer**
 >
 > PBG is Indonesia's building approval, which replaced the IMB under PP 16/2021 and must be in place before construction. SLF, the certificate of occupancy, follows an inspection of the finished building. Under PP 16/2021 an SLF lasts 20 years for a single house and 5 years for other buildings, then needs renewal.
 
-[Read the full guide](https://riserealbali.com/guides/pbg-slf-building-permits-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pbg-slf-building-permits-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ The framework comes from PP 16/2021, which implements Law 28/2002 on buildings, 
 - [How to Check a Bali Developer Before You Pay](how-to-check-a-bali-developer.md)
 - [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](../5-market-data/cost-to-build-a-villa-in-bali.md)
 - [Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms](../5-market-data/nuanu-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Envoyer de l'argent en Indonésie pour un achat immobilier et rapatrier ses loyers"
-description: "Payer un bien à Bali : règle de la roupie, virements par étapes, seuil de Rp 100 M en espèces, plafonds Wise, comptes pour étrangers, rapatriement des loyers."
-canonical_url: "https://riserealbali.com/fr/guides/transferring-money-to-indonesia/"
-language: fr
-topics: ["transfert d'argent", "roupie", "déclaration d'espèces", "rapatriement", "compte bancaire"]
-areas: ["berawa", "jimbaran"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Envoyer de l'argent en Indonésie pour un achat immobilier, et rapatrier les loyers
 
 > **En bref**
 >
 > Payez un bien à Bali par virement bancaire international, en roupies, vers le compte indonésien indiqué dans le contrat, un virement par étape. Comptez un à cinq jours ouvrés par virement. Selon les règles de Bank Indonesia, tout contrat et tout paiement à l'intérieur de l'Indonésie doivent être libellés en roupies. Transporter Rp 100 M ou plus en espèces doit être déclaré à la douane.
 
-[En savoir plus](https://riserealbali.com/fr/guides/transferring-money-to-indonesia/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/envoyer-argent-en-indonesie/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Seulement avec un KITAS, un KITAP ou un Golden Visa. Le compte en ligne de Bank 
 ### Puis-je rapatrier de Bali les revenus locatifs ?
 
 Oui. L'Indonésie ne plafonne pas les sorties. Depuis juillet 2026, les banques demandent des justificatifs, comme votre bail ou contrat de gestion et vos attestations fiscales, dès qu'un virement ou un achat mensuel de devises dépasse certains seuils.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "أسعار العقارات الجديدة في بالي: بيانات 395 مشروعًا"
-description: "سعر المتر في بالي 2026: الوسيط 53.3 مليون روبية في 395 مشروعًا جديدًا. الأسعار حسب المنطقة والمسافة إلى الشاطئ ونوع العقار. بيانات Rise Real Bali."
-canonical_url: "https://riserealbali.com/ar/guides/bali-new-build-prices-2026/"
-language: ar
-topics: ["أسعار العقارات في بالي", "أبحاث", "سعر المتر المربع", "المناطق", "العقارات الجديدة"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # كم يكلّف العقار في بالي؟ أسعار 395 مشروعًا جديدًا حسب المنطقة
 
 > **باختصار**
 >
 > الوسيط لسعر المتر المربع المطلوب في مشاريع بالي الجديدة 53.3 مليون روبية. الرقم مبني على 1,048 نوعًا من الوحدات في 364 مشروعًا ضمن قاعدة بيانات Rise Real Bali حتى 9 أكتوبر 2026. أغلى منطقة نوانو (Nuanu) بسعر 70.7 مليون روبية للمتر. والأقل سعرًا أومالاس (Umalas) وتشيماغي (Cemagi) وأوبود (Ubud). يبدأ الاستوديو من وسيط 2.27 مليار روبية، والفيلا بغرفتي نوم من 5.04 مليار روبية.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-new-build-prices-2026/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-new-build-prices-2026/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### من أين تأتي هذه الأرقام؟
 
 من قاعدة بيانات مشاريع Rise Real Bali: قوائم أسعار المطورين وجداول التوفر والعروض في جدول واحد، لقطة بتاريخ 9 أكتوبر 2026. القيم الوسيطة متاحة في ملف CSV.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

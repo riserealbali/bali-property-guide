@@ -1,21 +1,10 @@
----
-title: "Is Bali Property a Good Investment? A 10-Year Model"
-description: "A 10-year model of a Bali leasehold villa: rental income, lease run-off, exit price and IRR in three occupancy cases, plus when Bali works and when it doesn't."
-canonical_url: "https://riserealbali.com/guides/is-bali-property-a-good-investment/"
-language: en
-topics: ["investment", "IRR", "leasehold", "Canggu", "rental yield"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Is Bali property a good investment? A 10-year model
 
 > **Short answer**
 >
 > It can be, if you buy for rental income and pay a fair price for the years left on the lease. In our 10-year model, a Rp 4 billion Canggu leasehold villa returns about 1.5 times the money put in, an IRR near 5%. At 50% occupancy and flat rates, it barely returns your money.
 
-[Read the full guide](https://riserealbali.com/guides/is-bali-property-a-good-investment/)
+Source: Rise Real Bali, https://riserealbali.com/guides/is-bali-property-a-good-investment/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ The model follows one villa for ten years: a two-bedroom pool villa in Canggu pr
 - [Long Term Rental in Bali: What Owners Earn and Keep](../6-rental-yields/bali-long-term-rental-investment.md)
 - [Canggu and Pererenan Villa Yields: 2026 Calculation](canggu-pererenan-villa-yield-report.md)
 - [Bali Apartment Investment: Ownership, Yield, Exit](../6-rental-yields/bali-apartment-investment.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

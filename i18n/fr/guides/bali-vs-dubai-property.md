@@ -1,21 +1,10 @@
----
-title: "Immobilier à Bali ou à Dubaï : rendement net, frais et sortie"
-description: "Bali ou Dubaï avec Rp 4 Md : prix au m², rendement brut et net, charges, frais de mutation, amortissement du bail et tendance de chaque marché."
-canonical_url: "https://riserealbali.com/fr/guides/bali-vs-dubai-property/"
-language: fr
-topics: ["Dubaï", "comparatif", "rendement net", "leasehold", "pleine propriété"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Immobilier à Bali ou à Dubaï : rendement net, frais et sortie
 
 > **En bref**
 >
 > Bali verse plus de trésorerie chaque année, et Dubaï préserve mieux votre capital. Dans notre comparaison, Rp 4 Md rapportent environ 8 % net dans une villa à Canggu, contre environ 5 % dans un 1 chambre à Jumeirah Village Circle. Retranchez l'érosion du bail à Bali, environ 3,3 % par an sur 30 ans, et les deux se retrouvent proches.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-vs-dubai-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/investir-a-dubai-ou-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Cavendish Maxwell a relevé une baisse de 1,7 % sur un an en août 2026, la pre
 ### Un étranger peut-il posséder un bien à Bali à perpétuité ?
 
 Pas en pleine propriété (freehold). Un étranger achète un leasehold (bail de longue durée), en général de 25 à 30 ans avec une prolongation prévue au contrat. Un résident peut détenir un Hak Pakai (droit d'usage), renouvelable selon la loi. Dans les zones désignées de Dubaï, les étrangers acquièrent en pleine propriété.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

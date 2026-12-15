@@ -1,21 +1,10 @@
----
-title: "Studios à vendre à Ungasan : prix et plans"
-description: "Studios à vendre à Ungasan · fourchette de prix Rp 1,57 Md – Rp 2,83 Md. Annonces · 9."
-canonical_url: "https://riserealbali.com/fr/guides/ungasan-studios-for-sale/"
-language: fr
-topics: ["Studios à vendre à Ungasan"]
-areas: ["ungasan"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Studios à vendre à Ungasan : prix et plans
 
 > **En bref**
 >
 > Le catalogue compte 9 annonces en vente dans 5 projets, de Rp 1,57 Md à Rp 2,83 Md. Les chiffres viennent du relevé Airtable du 3 décembre 2026. Utilisez cette fourchette pour choisir des biens à visiter avant de comparer les contrats.
 
-[En savoir plus](https://riserealbali.com/fr/guides/ungasan-studios-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/studios-a-vendre-ungasan/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Le tableau indique les lots déclarés achevés. Confirmez que le lot choisi est
 ### Ces prix peuvent-ils servir à estimer une revente ?
 
 Pour estimer une revente, comparez des transactions récentes et ajustez selon l’état, la durée du contrat et l’emplacement.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

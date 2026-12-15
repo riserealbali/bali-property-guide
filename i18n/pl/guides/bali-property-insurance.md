@@ -1,21 +1,10 @@
----
-title: "Ubezpieczenie willi na Bali: zakres i koszt"
-description: "Co obejmuje ubezpieczenie willi na Bali, stawki OJK za ogień, powódź i trzęsienie ziemi, składka przy odbudowie za Rp 2 mld i dodatki dla właścicieli najmu."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-insurance/"
-language: pl
-topics: ["Ubezpieczenie willi", "Trzęsienie ziemi", "Polisa od ognia", "OJK", "Willa na wynajem"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ubezpieczenie willi na Bali: ochrona, która się liczy, stawki i luki
 
 > **W skrócie**
 >
 > Ubezpieczenie willi na Bali zaczyna się od polisy od ognia, która obejmuje ogień, piorun, wybuch, uderzenie statku powietrznego i dym. Trzęsienie ziemi, erupcja, tsunami i powódź to płatne rozszerzenia. Przy koszcie odbudowy Rp 2 mld w Badung stawki regulowane dają za ogień, powódź i trzęsienie ziemi około Rp 4,2–4,5 mln rocznie (nasz szacunek).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-insurance/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ubezpieczenie-willi-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ W praktyce nie. Ustawa 40/2014 wymaga, by ochrona majątku w Indonezji szła prz
 ### Jakie ubezpieczenie potrzebuje willa na wynajem?
 
 Poza ochroną budynku: odpowiedzialność cywilną za wypadki gości, ochronę utraconego dochodu, gdy willa nie nadaje się do zamieszkania, i ochronę wyposażenia, czyli pakietu mebli. Sprawdź, jak polisa definiuje pustą willę, i ustal z zarządcą, kto płaci udział własny. Jeden przewodnik brokera wycenia ochronę dochodu na 0,5–1,5% ubezpieczonego przychodu.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

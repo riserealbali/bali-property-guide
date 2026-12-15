@@ -1,21 +1,10 @@
----
-title: "Vender una villa en Bali: impuestos, comisión y plazo de venta"
-description: "Vender una villa en Bali: 2,5 % de impuesto sobre el precio, cesión de leasehold al 10 o 20 %, 5 % de comisión, topes del notario y qué declarar en España."
-canonical_url: "https://riserealbali.com/es/guides/selling-a-villa-in-bali/"
-language: es
-topics: ["venta", "ganancia patrimonial", "PPh final", "comisión", "leasehold"]
-areas: ["canggu", "ungasan", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Vender una villa en Bali: impuestos, comisión y plazo de venta
 
 > **En resumen**
 >
 > Vender un derecho inscrito en Bali le cuesta al vendedor un 2,5 % del precio en impuesto final sobre la renta (PP 34/2016) y cerca de un 5 % de comisión de agencia. Si sumas hasta un 1 % de notario, de una venta de Rp 5.000 millones te queda limpio un 91,5 %. La cesión de un leasehold suele tributar como alquiler, al 10 o al 20 %.
 
-[Leer más](https://riserealbali.com/es/guides/selling-a-villa-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/vender-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No hay una norma escrita para la cesión de un leasehold. Muchos profesionales l
 ### ¿Tengo que declarar en España la venta de mi villa en Bali?
 
 Si eres residente fiscal en España, sí: la ganancia va al IRPF como ganancia patrimonial en la base del ahorro. Lo pagado en Indonesia se resta con la deducción por doble imposición internacional, según el convenio entre los dos países. El dinero se repatría por banco autorizado con la escritura y el justificante del impuesto.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

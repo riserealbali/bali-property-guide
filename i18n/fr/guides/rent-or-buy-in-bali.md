@@ -1,21 +1,10 @@
----
-title: "Louer ou acheter à Bali : les chiffres sur cinq ans"
-description: "Louer ou acheter une villa à Bali sur cinq ans : loyers longue durée par quartier, coût réel d’un leasehold et nombre de mois de location qui comblent l’écart."
-canonical_url: "https://riserealbali.com/fr/guides/rent-or-buy-in-bali/"
-language: fr
-topics: ["louer ou acheter", "location longue durée", "leasehold", "Canggu", "coût de la vie"]
-areas: ["canggu", "pererenan", "ubud", "umalas"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Louer ou acheter à Bali : le calcul sur cinq ans
 
 > **En bref**
 >
 > Si vous y vivez, louer coûte le plus souvent moins cher. Un bail annuel pour une villa de deux chambres à Canggu revient à environ Rp 337 M par an. Posséder un leasehold comparable à Rp 5 Md coûte environ Rp 420 M par an : amortissement du bail, entretien et frais initiaux (notre modèle). Louer la villa environ trois mois par an comble l'écart.
 
-[En savoir plus](https://riserealbali.com/fr/guides/rent-or-buy-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/louer-ou-acheter-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Selon l'article 1576 du Code civil indonésien, la vente ne met pas fin à un ba
 ### Un étranger peut-il acheter un logement à Bali sans titre de séjour ?
 
 Oui, par un leasehold. Un droit d'usage (Hak Pakai) exige un titre de séjour. Un non-résident subit aussi une retenue de 20 % sur les revenus locatifs, contre un impôt libératoire de 10 % pour les résidents.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

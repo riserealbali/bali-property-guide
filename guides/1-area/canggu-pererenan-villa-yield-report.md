@@ -1,21 +1,10 @@
----
-title: "Canggu and Pererenan Villa Yields: 2026 Calculation"
-description: "Canggu and Pererenan villa rental yield: area revenue, three real properties at 60–80% occupancy, 7.5–8.7% net in the base case and what the lease takes back."
-canonical_url: "https://riserealbali.com/guides/canggu-pererenan-villa-yield-report/"
-language: en
-topics: ["rental yield", "Canggu", "Pererenan", "net yield", "lease run-off"]
-areas: ["canggu", "pererenan"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Canggu and Pererenan villa yields: the 2026 calculation
 
 > **Short answer**
 >
 > In our base case, three Canggu and Pererenan properties return 7.5–8.7% net a year at 70% occupancy, after management, upkeep, vacancy and 10% tax. The same villas show 12.4–14.5% gross. On a 25- to 27-year lease, roughly 4 points of that net return is your own capital coming back, by our calculation.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-pererenan-villa-yield-report/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-pererenan-villa-yield-report/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Area rates, occupancy, revenue per listing and listing counts come from AirROI f
 - [Canggu vs Pererenan: Prices, Rents and Who Each Suits](canggu-vs-pererenan.md)
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](../5-market-data/canggu-pererenan-land-prices.md)
 - [Pererenan Apartments for Sale: Studios and Prices](../5-market-data/pererenan-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

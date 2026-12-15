@@ -1,21 +1,10 @@
----
-title: "Acheter sur plan à Bali : acompte, échéancier et livraison"
-description: "Acheter sur plan à Bali : frais de réservation ou acompte, échéancier 30/30/40, annulation selon le PP 12/2021, clauses de retard, contrôle à la livraison."
-canonical_url: "https://riserealbali.com/fr/guides/buying-off-plan-villa-bali/"
-language: fr
-topics: ["sur plan", "échéancier de paiement", "acompte", "livraison", "promoteur"]
-areas: ["nyanyi", "kedungu", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Acheter une villa sur plan à Bali : acomptes, échéancier de paiement et livraison
 
 > **En bref**
 >
 > Un achat sur plan à Bali se déroule en quatre étapes : réservation, vérification des documents, contrat avec un échéancier lié à l'avancement du chantier, puis livraison contre un rapport d'inspection. L'échéancier le plus courant est 30/30/40, en général sans intérêts. Liez chaque paiement à une étape visible sur le chantier et gardez le dernier jusqu'à l'arrivée du certificat de conformité (SLF).
 
-[En savoir plus](https://riserealbali.com/fr/guides/buying-off-plan-villa-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/acheter-villa-sur-plan-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Ce que prévoit le contrat : une indemnité par jour de retard, le droit de sus
 ### Un étranger peut-il obtenir un crédit immobilier pour une villa à Bali ?
 
 Rarement. Les banques indonésiennes ne prêtent aux étrangers que dans des cas étroits, en général des titulaires d'un titre de séjour disposant de revenus locaux. Pour les acheteurs à l'étranger, l'échéancier du promoteur joue le rôle d'un crédit.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

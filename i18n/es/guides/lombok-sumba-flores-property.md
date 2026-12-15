@@ -1,21 +1,10 @@
----
-title: "Más allá de Bali: invertir en Lombok, Sumba, Flores y Nusa Penida"
-description: "Propiedad en Lombok, las Gili, Nusa Penida, Labuan Bajo y Sumba: precio del suelo, aeropuertos, demanda de alquiler, la ley y el riesgo de salida."
-canonical_url: "https://riserealbali.com/es/guides/lombok-sumba-flores-property/"
-language: es
-topics: ["Lombok", "Sumba", "Labuan Bajo", "Nusa Penida", "islas"]
-areas: ["sanur", "canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Más allá de Bali: invertir en Lombok, Sumba, Flores y Nusa Penida
 
 > **En resumen**
 >
 > Las islas alrededor de Bali cambian una entrada más barata por una salida más lenta. El suelo de playa en el sur de Lombok pide Rp 2,7–6,2 millones por m², frente a más de Rp 10 millones en Canggu. El aeropuerto de Lombok creció un 16,6 % en el primer semestre de 2026 (Antara), pero los compradores escasean cuando llega el momento de vender. Cuenta con un plazo de cinco a diez años.
 
-[Leer más](https://riserealbali.com/es/guides/lombok-sumba-flores-property/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/invertir-lombok-sumba-flores/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La vista sale más barata que en la Bali continental, Rp 2.700–4.500 millones 
 ### ¿Tiene Sumba vuelos internacionales?
 
 No, a septiembre de 2026. Los aeropuertos de Tambolaka y Waingapu solo tienen vuelos domésticos, y una prórroga de pista prevista en Tambolaka no tiene plazo fijado.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

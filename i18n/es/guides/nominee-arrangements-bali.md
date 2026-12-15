@@ -1,21 +1,10 @@
----
-title: "Testaferro (nominee) en Bali: qué dice la ley"
-description: "Un nominee agreement en Bali es nulo: qué significa para el suelo, qué añade la norma 4/2026, las señales de alerta y las vías legales para comprar."
-canonical_url: "https://riserealbali.com/es/guides/nominee-arrangements-bali/"
-language: es
-topics: ["testaferro", "nominee", "Hak Milik", "ley del suelo en Bali", "comprador extranjero"]
-areas: ["berawa", "ungasan", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Testaferro (nominee) en Bali: qué dice la ley y qué tendrías en realidad
 
 > **En resumen**
 >
 > Un acuerdo con testaferro (nominee) es nulo en Indonesia. El artículo 26.2 de la Ley Agraria Básica (5/1960) anula cualquier operación que pase la plena propiedad a un extranjero, directa o indirectamente, y lo pagado no se puede reclamar. La Ley 25/2007 anula las participaciones fiduciarias en sociedades. La norma provincial de Bali 4/2026 añade una prohibición con sanciones administrativas.
 
-[Leer más](https://riserealbali.com/es/guides/nominee-arrangements-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/testaferro-nominee-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Una norma provincial aprobada en 2026 sobre el control de la conversión de suel
 ### ¿Qué alternativa legal hay al testaferro?
 
 Un leasehold ante notario, un Hak Pakai si vives aquí con KITAS o KITAP, o un HGB a nombre de una sociedad tuya. Los tres tienen amparo ante un tribunal y los tres se pueden vender.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

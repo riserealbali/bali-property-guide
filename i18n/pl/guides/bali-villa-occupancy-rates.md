@@ -1,21 +1,10 @@
----
-title: "Obłożenie willi na Bali i sezony"
-description: "Obłożenie willi na Bali: 36% dla przeciętnej oferty, 60–75% dla willi pod zarządzaniem, obłożenie hoteli według miesiąca i co robi z dochodem pora deszczowa."
-canonical_url: "https://riserealbali.com/pl/guides/bali-villa-occupancy-rates/"
-language: pl
-topics: ["obłożenie", "sezonowość", "pora deszczowa", "wysoki sezon", "Nyepi"]
-areas: ["uluwatu", "pererenan", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Obłożenie willi na Bali i sezony
 
 > **W skrócie**
 >
 > Przeciętny najem krótkoterminowy na Bali wypełnił 36% nocy w 12 miesięcy do września 2026 r. (AirROI), a główne lokalizacje willowe osiągnęły 36–46%. Hotele z gwiazdkami wahały się od 46,6% w marcu 2025 r. do 69,5% w sierpniu tego roku (BPS Bali). Dobrze zarządzane wille sięgają 60–75% w skali roku. Luty i marzec to najsłabsze miesiące.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-villa-occupancy-rates/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/oblozenie-willi-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Luty i marzec. Przyjazdy spadają do około 450–470 tys. miesięcznie, deszcz 
 ### Czy powinienem unikać kupna przed sezonem niskim?
 
 Możesz kupić w dowolnym miesiącu. Termin ma znaczenie dla startu wynajmu: willa, która zaczyna wynajem w kwietniu–czerwcu, zbiera opinie przed szczytem, a ta, która otwiera się w listopadzie, zaczyna w najsłabszym kwartale.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

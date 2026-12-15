@@ -1,21 +1,10 @@
----
-title: "Rentowność willi w Canggu i Pererenan: wyliczenie 2026"
-description: "Rentowność willi w Canggu i Pererenan: przychód dla lokalizacji, trzy realne nieruchomości przy 60–80% obłożenia, 7,5–8,7% netto i co zabiera leasehold."
-canonical_url: "https://riserealbali.com/pl/guides/canggu-pererenan-villa-yield-report/"
-language: pl
-topics: ["rentowność najmu", "Canggu", "Pererenan", "zwrot netto", "leasehold"]
-areas: ["canggu", "pererenan"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Rentowność willi w Canggu i Pererenan: wyliczenie na 2026 r.
 
 > **W skrócie**
 >
 > W naszym scenariuszu bazowym trzy nieruchomości z Canggu i Pererenan dają 7,5–8,7% netto rocznie przy 70% obłożenia, po zarządzaniu, utrzymaniu, pustych nocach i 10% podatku. Te same wille pokazują 12,4–14,5% brutto. Przy leasehold na 25–27 lat ok. 4 punkty tego zwrotu netto to Twój własny kapitał wracający do Ciebie.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/canggu-pererenan-villa-yield-report/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/rentownosc-willi-canggu-pererenan/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Użyj średniej dla lokalizacji, ok. 36%, jako dolnej granicy i 60–70% dla nie
 ### Czy okres leasehold wpływa na rentowność?
 
 Tak. Przy 25-letnim leasehold ok. 4% ceny odchodzi liniowo każdego roku. Odejmij to od zwrotu netto, żeby zobaczyć, co zarabiasz ponad zwrot własnego kapitału. Zapisane w umowie przedłużenie obniża tę utratę o połowę lub więcej.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

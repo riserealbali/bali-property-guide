@@ -1,21 +1,10 @@
----
-title: "Bali Population in 2026: Size, Density and Religion"
-description: "How many people live in Bali? Census, registry and BPS projection compared, with density by regency, religion shares and visitors against residents."
-canonical_url: "https://riserealbali.com/guides/bali-population/"
-language: en
-topics: ["Bali population", "population density", "religion", "BPS", "regencies"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Bali population: how many people live on the island, where, and what it means for buyers
 
 > **Short answer**
 >
 > Bali has about 4.3 to 4.5 million residents, depending on the source. The 2020 census counted 4,317,404, the civil registry showed 4.34 million in mid-2024, and BPS projects about 4.46 million for 2025. Density averaged 747 people per km² in 2020. Roughly 86.5% of residents are Hindu.
 
-[Read the full guide](https://riserealbali.com/guides/bali-population/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-population/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Census figures come from BPS Bali's 2020 release. The 2025 projection and the re
 - [Two-Bedroom Units in Bali: Price per m² and Areas](bali-2-bedroom-apartments-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

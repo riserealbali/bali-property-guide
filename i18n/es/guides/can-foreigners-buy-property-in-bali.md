@@ -1,21 +1,10 @@
----
-title: "¿Puede un extranjero comprar casa en Bali? Lo que permite la ley"
-description: "¿Puede un extranjero comprar casa en Bali? Sí, pero no en plena propiedad. Leasehold, Hak Pakai y PT PMA: requisitos, precios mínimos, plazos y visado."
-canonical_url: "https://riserealbali.com/es/guides/can-foreigners-buy-property-in-bali/"
-language: es
-topics: ["comprador extranjero", "Hak Pakai", "leasehold", "PT PMA", "ley del suelo en Bali"]
-areas: ["kedungu", "canggu", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # ¿Puede un extranjero comprar casa en Bali? Sí, por tres vías legales
 
 > **En resumen**
 >
 > Sí, pero no en plena propiedad. La Ley Agraria Básica (5/1960) reserva el Hak Milik a los indonesios. Un extranjero compra con un leasehold, con un derecho de uso a su nombre (Hak Pakai) de hasta 80 años si reside en Indonesia, o a través de su propia PT PMA con un derecho de superficie (HGB). En nuestro catálogo, nueve de cada diez anuncios se venden en leasehold (septiembre de 2026).
 
-[Leer más](https://riserealbali.com/es/guides/can-foreigners-buy-property-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/comprar-casa-bali-extranjero/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Normalmente el leasehold. No hay control de permisos ni precio mínimo, solo con
 ### ¿Puedo vender un leasehold antes de que termine?
 
 Sí, si el contrato permite la cesión. El comprador paga por los años que te quedan, así que el precio baja a medida que se acorta el plazo.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

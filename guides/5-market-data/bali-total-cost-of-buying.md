@@ -1,21 +1,10 @@
----
-title: "Bali Total Cost of Buying: Villa and Apartment Entry Budgets"
-description: "Bali leasehold budgets: a Rp 5.31 bn median villa needs Rp 5.83 bn without furniture, BPHTB or BPN fees; an apartment needs Rp 2.98 bn."
-canonical_url: "https://riserealbali.com/guides/bali-total-cost-of-buying/"
-language: en
-topics: ["Bali total cost of buying", "property purchase budget", "BPHTB", "furniture", "research"]
-areas: ["uluwatu", "ubud", "canggu", "nusa-dua", "ungasan"]
-last_updated: "2026-10-25"
-author: "Dmitrii Rogov"
----
-
 # Bali Total Cost of Buying: What You Pay Beyond the Villa or Apartment Price
 
 > **Short answer**
 >
 > The median villa leasehold scenario totals Rp 5.83 bn without included furniture, BPHTB or BPN fees. The list price is Rp 5.31 bn. The calculation uses 545 villas in the Rise Real Bali database on 25 October 2026 and our entry-cost method. The additional Rp 522.2 mn covers notary work, independent legal advice, furniture and setup.
 
-[Read the full guide](https://riserealbali.com/guides/bali-total-cost-of-buying/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-total-cost-of-buying/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Price source: Rise Real Bali project database (Airtable), built from developer p
 - [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](cost-to-build-a-villa-in-bali.md)
 - [How Much Does a Villa in Bali Cost? Prices by Area and Budget](../1-area/how-much-does-a-villa-in-bali-cost.md)
 - [Cost of Living in Bali: A Monthly Budget by Household](../7-areas-and-living/cost-of-living-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

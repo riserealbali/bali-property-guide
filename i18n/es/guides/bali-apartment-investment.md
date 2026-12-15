@@ -1,21 +1,10 @@
----
-title: "Invertir en un apartamento en Bali: rentabilidad y salida"
-description: "Apartamentos en venta en Bali: propiedad horizontal o leasehold, el mínimo de Rp 2.000 millones para extranjeros, rentabilidad del estudio y cuotas."
-canonical_url: "https://riserealbali.com/es/guides/bali-apartment-investment/"
-language: es
-topics: ["invertir en apartamentos", "propiedad horizontal", "leasehold", "estudio o un dormitorio", "cuota de mantenimiento"]
-areas: ["canggu", "seseh", "ungasan", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Apartamentos en venta en Bali: qué compras, qué rentabilidad dan y cómo vender
 
 > **En resumen**
 >
 > Un apartamento en Bali cuesta cerca de la mitad que una villa: mediana de Rp 2.510 millones frente a Rp 5.460 millones (nuestro catálogo, octubre de 2026). Casi todas las unidades son leasehold, y la propiedad horizontal para un extranjero parte de Rp 2.000 millones. Nuestro modelo da a un estudio gestionado entre un 5 y un 9 % neto.
 
-[Leer más](https://riserealbali.com/es/guides/bali-apartment-investment/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/invertir-apartamento-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ En nuestro modelo las rentabilidades netas se solapan, en torno al 5–10 %. Un 
 ### ¿Compensa un apartamento de Bali con garantía de alquiler?
 
 Con una garantía, el dueño cobra cada año una parte fija de lo que pagó, entre dos y cinco años en los contratos que vemos. La ocupación real solo se conoce cuando termina. Pregunta quién la paga y cuánto costaría la unidad sin ella.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "فلل بغرفتي نوم للبيع في بالي: ماذا تشتري بكل ميزانية"
-description: "فلل بغرفتي نوم للبيع في بالي: الوسيط 5.00 مليار روبية عبر 210 عروض. ماذا تشتري بكل ميزانية، وأبرز المناطق، والفلل المكتملة ومراحل البناء."
-canonical_url: "https://riserealbali.com/ar/guides/bali-2-bedroom-villas-for-sale/"
-language: ar
-topics: ["فيلا بغرفتي نوم في بالي", "فلل للبيع", "فلل", "أبحاث", "أسعار"]
-areas: ["ubud", "uluwatu", "canggu", "ungasan"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # فلل بغرفتي نوم للبيع في بالي: 210 عروض حسب الميزانية والمنطقة
 
 > **باختصار**
 >
 > وسيط السعر المطلوب للفيلا بغرفتي نوم للبيع في بالي 5.00 مليار روبية عبر 210 عروض من 165 مشروعاً. ويكلّف النصف الأوسط 4.01–6.16 مليار روبية. وأكثر الخيارات في Ubud وUluwatu وCanggu. الأرقام من لقطة Rise Real Bali بتاريخ 15 نوفمبر 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-2-bedroom-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-2-bedroom-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن للأجنبي شراء فيلا بغرفتي نوم؟
 
 نعم، بالإيجار الطويل أو عبر شركة PT PMA تحمل حق مساطحة HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

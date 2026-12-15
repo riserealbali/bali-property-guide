@@ -1,21 +1,10 @@
----
-title: "East Bali Land Prices in Sidemen and Amed"
-description: "Amed land asks Rp 25–450 mn per are. Compare Sidemen ranges, east coast leasehold examples, 13 catalog units and the checks to make before buying."
-canonical_url: "https://riserealbali.com/guides/east-bali-sidemen-amed-land-prices/"
-language: en
-topics: ["East Bali land", "Amed", "Sidemen", "Karangasem", "price per are"]
-areas: []
-last_updated: "2026-10-28"
-author: "Dmitrii Rogov"
----
-
 # East Bali Land Prices: Sidemen, Amed and Karangasem
 
 > **Short answer**
 >
 > Brighton's October 2026 asking prices for Amed run from Rp 25 mn per are inland to Rp 450 mn at the beach. Rumah123's May 2025 Sidemen listings span Rp 85–355 mn, while Brighton quotes up to Rp 2 bn for premium views. The sources use different samples and dates, so keep their ranges separate.
 
-[Read the full guide](https://riserealbali.com/guides/east-bali-sidemen-amed-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/east-bali-sidemen-amed-land-prices/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ All figures are asking prices from Brighton, Rumah123, Bali Home Immo, Exotiq, B
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
 - [Munduk Land Prices per Are, Climate and Building Rules](munduk-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

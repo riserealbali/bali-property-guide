@@ -1,21 +1,10 @@
----
-title: "رخصة تأجير فيلا في بالي: ما تحتاجه للتأجير قصير المدى"
-description: "ما تحتاجه فيلا في بالي للتأجير قصير المدى: NIB عبر OSS، وKBLI 55193 مقابل pondok wisata، وPBG وSLF، وحذف أغسطس 2026 من منصات الحجز."
-canonical_url: "https://riserealbali.com/ar/guides/bali-villa-rental-license/"
-language: ar
-topics: ["رخصة التأجير", "NIB", "KBLI 55193", "pondok wisata", "Airbnb"]
-areas: ["seminyak", "berawa"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # رخصة تأجير فيلا في بالي: ما تحتاجه للتأجير قصير المدى
 
 > **باختصار**
 >
 > لتأجير فيلا في بالي قصير المدى بشكل قانوني، يحتاج المشغّل NIB من نظام OSS بكود النشاط الصحيح، KBLI 55193 للفيلا، على مبنى يحمل PBG وSLF في تصنيف يسمح بالإقامة. حددت وزارة السياحة الإندونيسية 1 أغسطس 2026 موعداً لبدء حذف المشغّلين غير المرخّصين من منصات الحجز.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-villa-rental-license/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-villa-rental-license/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ NIB نفسه مجاني عبر OSS. لا توجد قائمة أسعار حكوم
 ### فيلتي على أرض أرز سابقة. هل هذا يشكّل مشكلة للترخيص؟
 
 قد يكون كذلك. الرخصة لا تجعل الاستخدام قانونياً في تصنيف يحظره، وتقيّد Perda Bali 4/2026 تحويل الأرض المنتجة إلى فلل. تحقق من تصنيف القطعة بشكل منفصل عن الرخصة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

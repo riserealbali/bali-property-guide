@@ -1,21 +1,10 @@
----
-title: "شقق بثلاث غرف نوم للبيع في بالي: الأسعار والمساحات"
-description: "قارن أسعار العروض في Bali وأنواع الوحدات ومراحل البناء قبل تحديد موعد المعاينة. 4.95 مليار روبية – 12.78 مليار روبية."
-canonical_url: "https://riserealbali.com/ar/guides/bali-3-bedroom-apartments-for-sale/"
-language: ar
-topics: ["Bali"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # شقق بثلاث غرف نوم للبيع في بالي: الأسعار والمساحات
 
 > **باختصار**
 >
 > عينة 10 ديسمبر. نطاق الأسعار المطلوبة 4.95 مليار روبية – 12.78 مليار روبية. تتضمن عينة دليل Rise Real Bali في Bali نحو 8 عروض بأسعار محددة ضمن 8 مشاريع في السجل. تتراوح المساحات المذكورة بين 108 و310 م². تساعدك الجداول على مقارنة الأسعار المطلوبة وأنواع الوحدات ومراحل البناء قبل ترتيب معاينة.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-3-bedroom-apartments-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-3-bedroom-apartments-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كيف أحدد ميزانية المعاينة؟
 
 ضع الشقق العادية والبنتهاوس في قائمتين منفصلتين. اسأل عمّا يشمله السعر من أثاث وحقوق استخدام مواقف السيارات، وعن الرسوم الدورية للمبنى.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

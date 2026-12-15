@@ -1,21 +1,10 @@
----
-title: "Fiscalité immobilière à Bali pour un étranger : achat, détention, vente"
-description: "Ce que paie un étranger à Bali : BPHTB 5 % sur un titre, impôt de 2,5 % du vendeur, PBB-P2 annuelle 0,2 à 0,3 % à Badung, impôt locatif, leasehold sans BPHTB."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-taxes-for-foreigners/"
-language: fr
-topics: ["BPHTB", "PBB-P2", "NJOP", "taxe foncière", "TVA"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Fiscalité immobilière à Bali pour les étrangers : ce que vous payez à l'achat, en détention et à la vente
 
 > **En bref**
 >
 > Un étranger qui acquiert un titre foncier à Bali paie le BPHTB, droit de mutation de 5 %, sur la part du prix qui dépasse un abattement de Rp 80 M. Le vendeur paie 2,5 % d'impôt libératoire sur le revenu. La taxe foncière annuelle (PBB-P2) à Badung représente 0,2 à 0,3 % de la valeur officielle. Un leasehold classique n'est soumis à aucun BPHTB.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-taxes-for-foreigners/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/impots-immobilier-bali-etrangers/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Il n'existe pas d'impôt distinct sur la plus-value. Le vendeur d'un titre paie 
 ### L'Indonésie a-t-elle des droits de succession ?
 
 Non. Un bien reçu en héritage n'est pas imposé comme un revenu. L'héritier paie le BPHTB sur un titre, avec un abattement plus large de Rp 300 M à Badung, et Denpasar applique 0 % aux héritiers du premier degré.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

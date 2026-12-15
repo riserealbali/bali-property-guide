@@ -1,21 +1,10 @@
----
-title: "Bali czy Dubaj: stopa zwrotu netto, koszty i wyjście z inwestycji"
-description: "Rp 4 mld na Bali i w Dubaju: cena za m², stopa brutto i netto, opłaty eksploatacyjne, koszty transferu, wygasający leasehold i kierunek obu rynków."
-canonical_url: "https://riserealbali.com/pl/guides/bali-vs-dubai-property/"
-language: pl
-topics: ["Dubaj", "porównanie", "stopa zwrotu netto", "leasehold", "freehold"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali czy Dubaj: stopa zwrotu netto, koszty i wyjście z inwestycji
 
 > **W skrócie**
 >
 > Bali płaci więcej gotówki co roku, Dubaj zachowuje więcej kapitału. W naszym porównaniu Rp 4 mld zarabia około 8% netto w willi w Canggu wobec około 5% w jednosypialniowym apartamencie w Jumeirah Village Circle. Odejmij wygasający balijski leasehold, około 3,3% rocznie przy okresie 30 lat, a obie liczby się zbliżają.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-vs-dubai-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/bali-czy-dubaj/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Cavendish Maxwell odnotował spadek o 1,7% rok do roku w sierpniu 2026 r. – pi
 ### Czy cudzoziemiec może mieć nieruchomość na Bali na zawsze?
 
 Nie na własność (freehold). Cudzoziemcy kupują leasehold, zwykle na 25–30 lat z przedłużeniem w umowie, a rezydenci mogą mieć Hak Pakai, prawo użytkowania odnawiane na mocy ustawy. W wyznaczonych strefach Dubaju cudzoziemcy mają freehold na pełną własność.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

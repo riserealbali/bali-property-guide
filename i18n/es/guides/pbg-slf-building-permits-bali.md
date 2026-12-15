@@ -1,21 +1,10 @@
----
-title: "PBG y SLF: licencia de obra y certificado de habitabilidad en Bali"
-description: "PBG y SLF en Bali: en qué se diferencian del IMB, qué acredita el SLF, cuánto dura (20 o 5 años), por qué hay villas sin él y qué pedir antes de la reserva."
-canonical_url: "https://riserealbali.com/es/guides/pbg-slf-building-permits-bali/"
-language: es
-topics: ["PBG", "SLF", "IMB", "licencia de obra", "certificado de habitabilidad"]
-areas: ["seseh", "cemagi"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PBG y SLF en Bali: la licencia de obra y el certificado de habitabilidad
 
 > **En resumen**
 >
 > El PBG es la licencia de obra de Indonesia: sustituyó al IMB con el PP 16/2021 y tiene que estar concedido antes de empezar a construir. El SLF, el certificado de habitabilidad, llega tras inspeccionar el edificio terminado. Según el PP 16/2021, el SLF dura 20 años en una vivienda unifamiliar y 5 en el resto de edificios, y después se renueva.
 
-[Leer más](https://riserealbali.com/es/guides/pbg-slf-building-permits-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/licencia-de-obra-pbg-slf-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Veinte años en una vivienda unifamiliar o adosada y cinco en el resto de edific
 ### ¿Quién emite el PBG y el SLF en Bali?
 
 El gobierno de la regencia, a través del sistema en línea SIMBG. Cada regencia fija su propia tasa del PBG, y los plazos de tramitación cambian de una a otra.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

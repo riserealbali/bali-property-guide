@@ -1,21 +1,10 @@
----
-title: "Stopa zwrotu z willi na Bali według lokalizacji: brutto i netto"
-description: "Stopa zwrotu z willi na Bali: ceny za noc i obłożenie w Seminyaku, Uluwatu, Canggu, Pererenan i Ubud – i dlaczego realne 6–10% netto to nie 20% z folderu."
-canonical_url: "https://riserealbali.com/pl/guides/bali-villa-rental-yield/"
-language: pl
-topics: ["stopa zwrotu z najmu", "rentowność netto", "obłożenie", "Canggu", "Uluwatu"]
-areas: ["uluwatu", "canggu", "pererenan", "seminyak", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Stopa zwrotu z willi na Bali według lokalizacji: brutto i netto
 
 > **W skrócie**
 >
 > Dobrze prowadzona willa na Bali daje 6–10% netto rocznie, a w najlepszych lokalizacjach 8–12%. W folderze zobaczysz 15–20%, tyle że to kwota brutto. W 12 miesięcy do września 2026 r. przeciętna oferta w Seminyaku zarobiła około Rp 514 mln (AirROI). Do właściciela trafia mniej więcej 60% przychodu, po odliczeniu zarządzania, utrzymania, pustostanów i podatku.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-villa-rental-yield/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/stopa-zwrotu-willa-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Podaż rosła szybciej niż popyt. Pererenan dodało w ciągu roku 45,6% więcej
 ### Czy gwarantowana stopa zwrotu 15% jest realna?
 
 Jako liczba netto – rzadko. Sprawdź, czy stawka jest brutto czy netto, jakie obłożenie zakłada i kto płaci gwarancję. Nasz poradnik o zarządzaniu i gwarancjach opisuje zapisy umowne.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

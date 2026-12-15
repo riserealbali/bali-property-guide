@@ -1,21 +1,10 @@
----
-title: "Uluwatu o Canggu: alquiler, precios y vida diaria"
-description: "¿Uluwatu o Canggu? Compara lo que factura una villa por noche, el coste de comprar y de alquilar, la zonificación y la vida diaria, en rupias."
-canonical_url: "https://riserealbali.com/es/guides/uluwatu-vs-canggu/"
-language: es
-topics: ["Uluwatu", "Canggu", "comparativa de zonas", "ingresos por alquiler", "dónde vivir"]
-areas: ["uluwatu", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu o Canggu: ¿dónde comprar, alquilar o vivir en Bali?
 
 > **En resumen**
 >
 > Uluwatu, para el alquiler y el océano; Canggu, para vender y tenerlo todo cerca. En los 12 meses hasta julio de 2026, Uluwatu promedió Rp 4,3 millones por noche al 46 % de ocupación, y Canggu Rp 3,9 millones al 37,5 % (AirROI). Una villa de dos dormitorios cuesta parecido: Rp 5.850 millones en Uluwatu y Rp 5.460 en Canggu.
 
-[Leer más](https://riserealbali.com/es/guides/uluwatu-vs-canggu/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/uluwatu-o-canggu/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Puede serlo, pero el trayecto al colegio es más largo. Según los anuncios del 
 ### ¿Puede un extranjero comprar una villa en Uluwatu o en Canggu?
 
 Sí, y las reglas son idénticas en las dos zonas. El extranjero compra un leasehold sobre el suelo, obtiene un derecho de uso (Hak Pakai) con permiso de residencia o compra a través de una sociedad PT PMA. La plena propiedad a nombre de un extranjero no es posible. Sea cual sea la vía, comprueba la zona de la parcela y la licencia de alquiler turístico antes de pagar un depósito.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

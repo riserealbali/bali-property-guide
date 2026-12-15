@@ -1,21 +1,10 @@
----
-title: "Bali Property Valuation: How to Value a Villa"
-description: "Bali property valuation with comparables, rental income and build cost, a worked IDR example, NJOP explained and when to hire a licensed appraiser."
-canonical_url: "https://riserealbali.com/guides/bali-property-valuation/"
-language: en
-topics: ["valuation", "price per m²", "NJOP", "leasehold", "appraisal"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Property valuation in Bali: how to test what a villa is worth
 
 > **Short answer**
 >
 > Bali property valuation rests on three lenses: comparable listings, rental income and replacement cost. Our worked two-bedroom leasehold asks Rp 5.4 billion. Comparables point to Rp 4.7 billion, rebuilding it to Rp 3.75 billion and rent alone to Rp 3.1 billion. Weight comparables most, adjusted for the years of lease left.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-valuation/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-valuation/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ The worked villa is our illustration, not a listing, and we invented its four co
 - [Bali Apartment Investment: Ownership, Yield, Exit](bali-apartment-investment.md)
 - [Is Bali Property a Good Investment? A 10-Year Model](../1-area/is-bali-property-a-good-investment.md)
 - [Bali vs Phuket: Where Property Nets More](../1-area/bali-vs-phuket-property.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

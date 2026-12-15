@@ -1,21 +1,10 @@
----
-title: "Uluwatu Apartments for Sale: Prices, Stages, Lease Terms"
-description: "Uluwatu apartments cost a median Rp 2.76 bn across 83 units in 13 projects. Prices by build stage, lease terms, and ocean views."
-canonical_url: "https://riserealbali.com/guides/uluwatu-apartments-for-sale/"
-language: en
-topics: ["Uluwatu apartments for sale", "Uluwatu", "apartments", "research", "prices"]
-areas: ["uluwatu"]
-last_updated: "2026-11-08"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu Apartments for Sale: 83 Units on the Bukit
 
 > **Short answer**
 >
 > Apartments in Uluwatu have a median asking price of Rp 2.76 bn across 83 units in 13 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. 75 units have one bedroom. Only two units are completed; the rest are under construction.
 
-[Read the full guide](https://riserealbali.com/guides/uluwatu-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/uluwatu-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

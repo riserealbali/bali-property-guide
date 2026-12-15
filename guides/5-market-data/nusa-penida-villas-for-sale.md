@@ -1,21 +1,10 @@
----
-title: "Nusa Penida Villas for Sale: Prices and Sizes"
-description: "Villas for sale on Nusa Penida: 13 homes in 3 projects, median Rp 8.45 bn. Prices by bedrooms, built area, and lease term."
-canonical_url: "https://riserealbali.com/guides/nusa-penida-villas-for-sale/"
-language: en
-topics: ["Nusa Penida villas for sale", "Nusa Penida", "villas", "research"]
-areas: ["sanur"]
-last_updated: "2026-11-26"
-author: "Dmitrii Rogov"
----
-
 # Villas for Sale on Nusa Penida: 13 Homes in 3 Projects
 
 > **Short answer**
 >
 > Villas for sale on Nusa Penida range from Rp 779 mn to Rp 25.91 bn across 13 homes in 3 projects. The median asking price is Rp 8.45 bn, and the median built area is 159 m². 11 of the 13 listings come from one resort project. The figures come from the Rise Real Bali snapshot.
 
-[Read the full guide](https://riserealbali.com/guides/nusa-penida-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nusa-penida-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 26 November 2026. Main sample: 
 - [Buy a Villa in Nusa Dua: Family Homes by Bedrooms](nusa-dua-villas-for-sale.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

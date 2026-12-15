@@ -1,21 +1,10 @@
----
-title: "Podatek od najmu willi w Indonezji: PPh 26, PBJT i NPWP"
-description: "Nierezydent płaci 20% PPh 26 od czynszu brutto z willi na Bali, rezydent 10% przy długim najmie, gość 10% PBJT. Kto pobiera podatek, terminy i jak zdobyć NPWP."
-canonical_url: "https://riserealbali.com/pl/guides/indonesia-rental-income-tax/"
-language: pl
-topics: ["PPh 26", "podatek od najmu", "PBJT", "NPWP", "rezydencja podatkowa"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Podatek od najmu willi w Indonezji: PPh 26, PBJT, NPWP i rezydencja podatkowa
 
 > **W skrócie**
 >
 > Właściciel-nierezydent płaci 20% podatku u źródła (PPh 26) od czynszu brutto z nieruchomości na Bali, bez odliczeń i bez ulgi z umowy podatkowej. Indonezyjski rezydent podatkowy, który wynajmuje długoterminowo, płaci końcowe 10% na podstawie PP 34/2017. Najem na doby ma dodatkowo 10% podatek regionalny (PBJT, dawniej PHR), który płaci gość.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/indonesia-rental-income-tax/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/podatek-od-najmu-indonezja/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ PHR to dawny regionalny podatek hotelowo-gastronomiczny. Ustawa 1/2022 zastąpi�
 ### Czy Airbnb płaci podatek za gospodarzy w Indonezji?
 
 Nie. Gospodarz sam rejestruje się po regionalny numer podatkowy i co miesiąc płaci PBJT, a także rozlicza podatek dochodowy. Airbnb nalicza VAT wyłącznie od własnej opłaty za usługę.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "ماذا يحدث عند انتهاء عقد الإيجار الطويل في بالي وكيف يُمدَّد"
-description: "تمديد الإيجار الطويل في بالي: ماذا يحدث عند انتهاء العقد، ستة بنود تتحقق منها، وماذا تفعل إن لم يتضمن عقدك بند تمديد."
-canonical_url: "https://riserealbali.com/ar/guides/bali-leasehold-extension/"
-language: ar
-topics: ["تمديد الإيجار الطويل", "Hak Sewa", "عقد الإيجار", "عقارات بالي"]
-areas: ["kedungu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # ماذا يحدث عند انتهاء عقد الإيجار الطويل في بالي، وكيف يُمدَّد
 
 > **باختصار**
 >
 > عند انتهاء الإيجار الطويل (Hak Sewa) في بالي، تعود الأرض والمبنى إلى مالك الأرض. لا يوجد تمديد تلقائي في القانون الإندونيسي. حقك في التمديد قائم فقط إن منحه العقد صراحة، مع صيغة سعر وموعد نهائي للإخطار. نحو ستة من كل عشرة إعلانات إيجار طويل في كتالوجنا تذكر بند تمديد (سبتمبر 2026).
 
-[المزيد](https://riserealbali.com/ar/guides/bali-leasehold-extension/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-leasehold-extension/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### ماذا لو باع مالك الأرض الأرض؟
 
 الإيجار القائم يستمر بعد البيع بموجب المادة 1576 من القانون المدني، ما لم يسمح العقد بغير ذلك. تأكد أن بند التمديد يُلزم خلفاء المالك أيضاً.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Sanur Property for Sale: Prices, Rents and Who Should Buy"
-description: "Sanur property for sale: villa prices, long-stay rents, nightly rental returns, the health zone and leasehold rules, in rupiah, for buyers."
-canonical_url: "https://riserealbali.com/guides/sanur-property/"
-language: en
-topics: ["Sanur", "property for sale", "long-stay rental", "health special economic zone", "area guide"]
-areas: ["sanur", "nusa-dua", "canggu", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Buying in Sanur: what long-stay tenants pay, what homes cost and where the health zone fits
 
 > **Short answer**
 >
 > Sanur property for sale suits buyers who want steady long-stay tenants or a calm base to live in, not peak-season nightly rates. A one-bedroom apartment rents for about Rp 27.5 million a month on a long stay (our rental ad survey, September 2026), and the health special economic zone opened in June 2025 adds demand.
 
-[Read the full guide](https://riserealbali.com/guides/sanur-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/sanur-property/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Monthly rents come from asking prices in 480 Bali rental ads we gathered in earl
 - [Sanur Apartments for Sale: Studios, Lofts, Townhouses](../5-market-data/sanur-apartments-for-sale.md)
 - [Sanur Villas for Sale: Prices and Completed Homes](../5-market-data/sanur-villas-for-sale.md)
 - [Living in Bali: The Pros and Cons Owners Don't Hear From Brochures](living-in-bali-pros-and-cons.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

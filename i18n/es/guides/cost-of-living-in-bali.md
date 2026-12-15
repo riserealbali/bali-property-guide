@@ -1,21 +1,10 @@
----
-title: "Cuánto cuesta vivir en Bali al mes: presupuesto por tipo de hogar"
-description: "Presupuesto mensual para vivir en Bali en rupias: persona sola, pareja y familia, con alquiler, comida, suministros, transporte, seguro y colegio."
-canonical_url: "https://riserealbali.com/es/guides/cost-of-living-in-bali/"
-language: es
-topics: ["coste de vida", "presupuesto", "alquiler", "compra", "colegios"]
-areas: ["seminyak", "nusa-dua"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Cuánto cuesta vivir en Bali: presupuesto mensual para una persona, una pareja y una familia
 
 > **En resumen**
 >
 > Sin contar el alquiler, una persona vive en Bali con unos Rp 5,2 millones al mes, una pareja con Rp 11,8 millones y una familia con un hijo en colegio internacional con Rp 31,8 millones, según nuestro recuento de septiembre de 2026. El alquiler suma desde Rp 6,8 millones por un apartamento en Denpasar hasta Rp 36 millones por una villa en Canggu.
 
-[Leer más](https://riserealbali.com/es/guides/cost-of-living-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/cuanto-cuesta-vivir-en-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ El seguro estatal, BPJS Kesehatan, cuesta Rp 150.000 al mes en primera clase, y 
 ### ¿Cuánto cuestan los colegios internacionales en Bali?
 
 La matrícula anual va desde unos Rp 117 millones en infantil en Canggu Community School hasta Rp 319 millones en los dos últimos cursos de Green School en 2025–26, antes de cuotas de admisión y tasas anuales.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

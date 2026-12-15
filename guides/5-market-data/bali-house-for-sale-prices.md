@@ -1,21 +1,10 @@
----
-title: "Bali House for Sale: Prices of 2–4 Bedroom Villas by Area"
-description: "Bali house for sale: median Rp 6.02 bn across 409 two- to four-bedroom villas. Prices by bedrooms and area, plot size, pool, buying steps."
-canonical_url: "https://riserealbali.com/guides/bali-house-for-sale-prices/"
-language: en
-topics: ["Bali house for sale", "research", "villas", "family home", "prices"]
-areas: ["uluwatu", "ubud", "canggu", "ungasan"]
-last_updated: "2026-10-23"
-author: "Dmitrii Rogov"
----
-
 # Bali House for Sale: Prices of 409 Two- to Four-Bedroom Villas, Plots and Areas
 
 > **Short answer**
 >
 > A two- to four-bedroom house in Bali costs a median Rp 6.02 bn, based on 409 villas in the Rise Real Bali database as of 23 October 2026. The median house is 150 m² on a 177 m² plot. Two bedrooms cost Rp 5.04 bn, three bedrooms Rp 7.30 bn. Uluwatu and Ubud have the most supply. Foreigners buy on leasehold.
 
-[Read the full guide](https://riserealbali.com/guides/bali-house-for-sale-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-house-for-sale-prices/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Property for Sale: Prices by Type and Area](bali-property-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

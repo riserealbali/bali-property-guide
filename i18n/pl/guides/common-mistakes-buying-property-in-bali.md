@@ -1,21 +1,10 @@
----
-title: "Najczęstsze błędy przy zakupie nieruchomości na Bali (i ile kosztuje każdy)"
-description: "Dziewięć kosztownych błędów kupujących na Bali: podstawiona osoba, strefowanie, zadatek PPJB, podatki i licencja na najem – z prawem, ceną i sprawdzeniem."
-canonical_url: "https://riserealbali.com/pl/guides/common-mistakes-buying-property-in-bali/"
-language: pl
-topics: ["Due diligence", "Błędy kupującego", "Nominee", "Strefowanie", "PPJB"]
-areas: ["uluwatu", "canggu", "seminyak"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Najczęstsze błędy przy zakupie nieruchomości na Bali i ich cena
 
 > **W skrócie**
 >
 > Najdroższe błędy kupujących na Bali: zakup gruntu na podstawioną osobę, pominięte sprawdzenie strefowania, zadatek bez warunków wyjścia. Struktura na podstawioną osobę jest nieważna z mocy indonezyjskiego prawa – kupujący traci grunt i pieniądze. Rezygnacja z podpisanej umowy PPJB kosztuje minimum 20% wpłaty. Prawne due diligence to Rp 8–30 mln, czyli ułamek każdej z tych strat.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/common-mistakes-buying-property-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/bledy-przy-zakupie-nieruchomosci-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie liczby hotelowej. Hotele z gwiazdkami na Bali miały w czerwcu 2026 r. 64,87
 ### Ile kosztuje prawne due diligence przed zakupem na Bali?
 
 Kancelarie zwykle wyceniają pełny pakiet na Rp 8–30 mln, zwykle jeden do trzech tygodni. Ekspresowe sprawdzenie gruntu to bliżej Rp 15 mln w około tydzień. To ułamek każdego z błędów, które ma wyłapać.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

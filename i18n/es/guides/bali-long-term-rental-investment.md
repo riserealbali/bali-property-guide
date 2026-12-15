@@ -1,21 +1,10 @@
----
-title: "Alquiler a largo plazo en Bali: qué gana el propietario"
-description: "Alquiler a largo plazo en Bali: qué dan los contratos anuales y mensuales, neto de una villa de Rp 4.000 millones, impuesto del 10 o 20 % y cláusulas."
-canonical_url: "https://riserealbali.com/es/guides/bali-long-term-rental-investment/"
-language: es
-topics: ["alquiler a largo plazo", "alquiler anual", "alquiler mensual", "rentabilidad del alquiler", "impuestos del propietario"]
-areas: ["canggu", "pererenan", "seminyak", "ubud", "sanur"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Alquiler a largo plazo en Bali como inversión: contratos anuales y mensuales
 
 > **En resumen**
 >
 > Una villa de Bali con contratos anuales rinde en nuestro modelo cerca de un 8 % bruto y un 5–6,5 % neto. El propietario paga un impuesto final del 10 % sobre el alquiler bruto, o del 20 % si no es residente, y el inquilino paga los suministros. Por noches puede rendir más, con más vacío y más trabajo.
 
-[Leer más](https://riserealbali.com/es/guides/bali-long-term-rental-investment/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/alquiler-largo-plazo-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Normalmente sí. La electricidad se factura por contador y va fuera del alquiler
 ### ¿Puedo vender una villa que tiene inquilino?
 
 Sí. El Código Civil (artículo 1576) mantiene vivo el arrendamiento tras la venta, salvo que el contrato diga otra cosa. El comprador se queda con el inquilino y con el plazo que reste. Si puedes vender antes de tiempo, incluye una cláusula de salida y un plazo de preaviso en el contrato antes de firmar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

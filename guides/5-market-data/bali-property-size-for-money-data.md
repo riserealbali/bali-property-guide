@@ -1,21 +1,10 @@
----
-title: "How Much Space Does Your Money Buy in Bali? Size by Budget"
-description: "How much space Rp 1 bn buys in Bali: 18.8 m² at the median. Floor area by budget, area and format across 1,050 unit types. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-property-size-for-money-data/"
-language: en
-topics: ["Bali property prices", "research", "floor area", "price per m²", "budget"]
-areas: ["umalas", "ubud", "ungasan", "kerobokan"]
-last_updated: "2026-10-20"
-author: "Dmitrii Rogov"
----
-
 # Size for Money in Bali: Floor Area by Budget, Area and Format for 1,050 Unit Types
 
 > **Short answer**
 >
 > Rp 1 bn buys a median 18.8 m² of new-build property in Bali, based on 1,050 unit types in the Rise Real Bali database as of 20 October 2026. A budget up to Rp 2.65 bn buys about 36 m²; Rp 4.43–7.08 bn buys about 120 m². Umalas gives the most space for the money, Nuanu the least.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-size-for-money-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-size-for-money-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Property Under Rp 2.65 bn: 321 New-Build Units](bali-property-under-150k-data.md)
 - [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

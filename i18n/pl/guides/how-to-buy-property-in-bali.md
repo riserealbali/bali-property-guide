@@ -1,21 +1,10 @@
----
-title: "Jak kupić dom na Bali krok po kroku (także zdalnie z Polski)"
-description: "Jak cudzoziemiec kupuje nieruchomość na Bali: wybór leasehold, Hak Pakai albo PT PMA, wpłata 10% do notariusza i zamknięcie zdalnie przez apostille."
-canonical_url: "https://riserealbali.com/pl/guides/how-to-buy-property-in-bali/"
-language: pl
-topics: ["proces zakupu", "leasehold", "Hak Pakai", "apostille", "notariusz"]
-areas: ["uluwatu", "kedungu", "virgin-beach"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Jak kupić dom na Bali krok po kroku, także zdalnie z Polski
 
 > **W skrócie**
 >
 > Cudzoziemiec kupuje nieruchomość na Bali przez jedną z trzech struktur prawnych: leasehold, Hak Pakai albo spółkę PT PMA. Kolejność: wybierz strukturę, zarezerwuj wpłatą, którą trzyma notariusz, przeprowadź due diligence, podpisz akt przed notariuszem albo PPAT, potem odbierz klucze. Czysta transakcja zamyka się w cztery do ośmiu tygodni, według poradnika Excel Bali z 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/how-to-buy-property-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/jak-kupic-dom-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zależy od struktury. Gdy zmienia się tytuł prawny, Ty płacisz BPHTB do 5%, a
 ### Dokąd powinna trafić wpłata rezerwacyjna?
 
 Na konto notariusza prowadzącego transakcję, według danych wydrukowanych w podpisanym MOU. Wpłata trzymana przez notariusza wciąż tam jest, jeśli sprawdzenia wykażą problem.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

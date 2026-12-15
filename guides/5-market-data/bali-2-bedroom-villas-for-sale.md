@@ -1,21 +1,10 @@
----
-title: "Two-Bedroom Villas for Sale in Bali: What Each Budget Buys"
-description: "Two-bedroom villas for sale in Bali: median Rp 5.00 bn across 210 listings. What each budget buys, top areas, and build stages."
-canonical_url: "https://riserealbali.com/guides/bali-2-bedroom-villas-for-sale/"
-language: en
-topics: ["two-bedroom villa Bali", "villas for sale", "villas", "research", "prices"]
-areas: ["ubud", "uluwatu", "canggu", "ungasan"]
-last_updated: "2026-11-15"
-author: "Dmitrii Rogov"
----
-
 # Two-Bedroom Villas for Sale in Bali: 210 Listings by Budget and Area
 
 > **Short answer**
 >
 > A two-bedroom villa for sale in Bali has a median asking price of Rp 5.00 bn across 210 listings from 165 projects. The middle half costs Rp 4.01–6.16 bn. Ubud, Uluwatu, and Canggu have the most choice. The figures come from the Rise Real Bali snapshot of 15 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-2-bedroom-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-2-bedroom-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 15 November 2026. Main sample: 
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

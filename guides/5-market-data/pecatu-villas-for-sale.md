@@ -1,21 +1,10 @@
----
-title: "Pecatu Villas for Sale: Prices and House Size"
-description: "Pecatu villas cost a median Rp 7.67 bn across 12 villas in 7 projects. House sizes, bedrooms, and Uluwatu and Ungasan prices."
-canonical_url: "https://riserealbali.com/guides/pecatu-villas-for-sale/"
-language: en
-topics: ["Pecatu villas for sale", "Pecatu", "villas", "research", "prices"]
-areas: ["pecatu"]
-last_updated: "2026-11-07"
-author: "Dmitrii Rogov"
----
-
 # Pecatu Villas for Sale: 12 Large Villas on the Southern Bukit
 
 > **Short answer**
 >
 > A villa in Pecatu has a median asking price of Rp 7.67 bn across 12 villas in 7 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. It is the highest median among southern Bukit villages. Houses are larger here, with a 164 m² median living area.
 
-[Read the full guide](https://riserealbali.com/guides/pecatu-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pecatu-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

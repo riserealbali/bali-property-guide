@@ -1,21 +1,10 @@
----
-title: "Canggu and Pererenan Land Prices per Are and Annual Leasehold"
-description: "Canggu and Pererenan land prices: Rp 0.9–2.5 bn per are and Rp 25–45 mn annual leasehold. A 25-year example, green zones and villa medians."
-canonical_url: "https://riserealbali.com/guides/canggu-pererenan-land-prices/"
-language: en
-topics: ["Canggu land prices", "Pererenan land", "leasehold", "price per are", "research"]
-areas: ["canggu", "pererenan"]
-last_updated: "2026-10-27"
-author: "Dmitrii Rogov"
----
-
 # Canggu and Pererenan Land Prices: Freehold per Are and Annual Leasehold
 
 > **Short answer**
 >
 > Freehold land on main roads in Canggu and Pererenan asks Rp 1.5–2.5 bn per are, according to Brighton in February 2026. Leasehold costs Rp 25–45 mn per are annually. COCO's median range for Canggu is lower at Rp 0.9–1.4 bn in March 2026. The sources used different samples and methods. All figures are asking prices, not completed transactions.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-pererenan-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-pererenan-land-prices/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ Land figures are asking prices from Magnum Estate, Brighton, COCO, and one Bali 
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Uluwatu Villas for Sale: Prices, Views and Build Stages"
-description: "Uluwatu villas for sale: median Rp 5.13 bn across 125 unit types. Prices by bedrooms and build stage, ready properties, leasehold and freehold."
-canonical_url: "https://riserealbali.com/guides/uluwatu-villas-for-sale/"
-language: en
-topics: ["Uluwatu villas for sale", "Uluwatu", "research", "villas", "prices"]
-areas: ["uluwatu", "pecatu", "bingin"]
-last_updated: "2026-10-24"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu Villas for Sale: Prices of 125 Unit Types, Bedrooms and Lease Terms
 
 > **Short answer**
 >
 > Uluwatu villas cost a median Rp 5.13 bn, based on 125 unit types in the Rise Real Bali database as of 24 October 2026. The middle half runs from Rp 3.89 bn to Rp 6.99 bn. The median is Rp 43.9 mn per m². 26 unit types are completed; the rest are still being built.
 
-[Read the full guide](https://riserealbali.com/guides/uluwatu-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/uluwatu-villas-for-sale/
 
 ## Key figures
 
@@ -61,7 +50,7 @@ Yes, on leasehold, or freehold through a PT PMA company.
 
 ## How we got these numbers
 
-Source: Rise Real Bali project database (Airtable) built from developer price lists, availability charts and decks; snapshot 24 October 2026. Sample: villas in Uluwatu, 125 unit types in 58 projects. The sample includes 11 unit types marked sold and 9 blocked, as in the Bali-wide prices article. Prices are the minimum list price per unit type, in rupiah. Price per m² uses 115 unit types with price and floor area; outliers below Rp 8.9 mn and above Rp 266 mn per m² are excluded. Middle half = first to third quartile. Uluwatu includes Bukit, Pecatu and Bingin. Advertised yield is the developer's figure, not our estimate. Project names are replaced with numbers in the data table. Statistics for fewer than 10 unit types are not shown. Market statistics, not a valuation of any property. Data in one table: [CSV](https://riserealbali.com/assets/reports/uluwatu-villas-for-sale.csv)
+Source: Rise Real Bali project database (Airtable) built from developer price lists, availability charts and decks; snapshot 24 October 2026. Sample: villas in Uluwatu, 125 unit types in 58 projects. The sample includes 11 unit types marked sold and 9 blocked, as in the Bali-wide prices article. Prices are the minimum list price per unit type, in rupiah. Price per m² uses 115 unit types with price and floor area; outliers below Rp 8.9 mn and above Rp 266 mn per m² are excluded. Middle half = first to third quartile. Uluwatu includes Bukit, Pecatu and Bingin. Advertised yield is the developer's figure, not our estimate. Project names are replaced with numbers in the data table. Statistics for fewer than 10 unit types are not shown. Market statistics, not a valuation of any property.
 
 ## Sources
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bukit Villas for Sale Outside Uluwatu: Prices](bukit-villas-for-sale.md)
 - [Pecatu Villas for Sale: Prices and House Size](pecatu-villas-for-sale.md)
 - [Uluwatu Apartments for Sale: Prices, Stages, Lease Terms](uluwatu-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

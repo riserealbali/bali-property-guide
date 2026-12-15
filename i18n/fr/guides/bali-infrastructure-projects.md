@@ -1,21 +1,10 @@
----
-title: "Infrastructures de Bali : routes à péage, rail et aéroport du nord de l'île"
-description: "Infrastructures de Bali en septembre 2026 : route à péage Gilimanuk–Mengwi, tramway aéroport–Canggu qui a remplacé le LRT, aéroport du nord de Bali et eau."
-canonical_url: "https://riserealbali.com/fr/guides/bali-infrastructure-projects/"
-language: fr
-topics: ["infrastructures", "route à péage", "LRT de Bali", "Aéroport du nord de Bali", "Canggu"]
-areas: ["canggu", "umalas", "kedungu", "nyanyi", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Infrastructures à Bali : routes à péage, rail et aéroport du nord de l'île
 
 > **En bref**
 >
 > Deux grands projets de Bali sont en chantier en septembre 2026 : la route Subak Sari–Umalas à Canggu, à Rp 74 Md, et une conduite d'eau sous-marine de 7,6 km. La route à péage, le tramway aéroport–Canggu, un tunnel à Canggu et l'aéroport du nord restent des projets. L'appel d'offres pour le péage est attendu d'ici fin 2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-infrastructure-projects/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/infrastructures-bali-aeroport-nord/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ La liaison Subak Sari–Umalas, à Rp 74 Md, est en chantier depuis le 12 mai 
 ### Bali manque-t-elle d'eau ?
 
 La régence de Badung accuse un déficit d'environ 1 200 litres par seconde. Une conduite sous-marine de 7,6 km, raccordée en août 2026, apporte environ 300 litres par seconde : les villas doivent donc garder un puits ou une citerne en secours.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

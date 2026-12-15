@@ -1,21 +1,10 @@
----
-title: "Prix d'une villa à Bali : tarifs par quartier et par budget"
-description: "Prix des villas à Bali selon les chambres et le quartier : médiane de Rp 5,58 Md, prix au m², ce que permet chaque budget et les 10 % à prévoir en plus du prix."
-canonical_url: "https://riserealbali.com/fr/guides/how-much-does-a-villa-in-bali-cost/"
-language: fr
-topics: ["prix des villas", "prix de l'immobilier", "prix au m²", "villa avec piscine", "budget"]
-areas: ["canggu", "uluwatu", "bingin", "ubud", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Combien coûte une villa à Bali ? Prix par quartier, par taille et par budget
 
 > **En bref**
 >
 > La villa médiane de notre catalogue de Bali est affichée à Rp 5,58 Md et l'appartement médian à Rp 2,42 Md (catalogue Rise Real Bali, septembre 2026). La plupart des villas d'une chambre sont affichées entre Rp 2,6 et 4,0 Md. Prévoyez environ 10 % en plus du prix pour le notaire, le mobilier et une réserve de trésorerie pour la première année.
 
-[En savoir plus](https://riserealbali.com/fr/guides/how-much-does-a-villa-in-bali-cost/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/combien-coute-une-villa-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Environ 10 %. Sur un leasehold à Rp 5 Md, cela couvre le notaire, plafonné 
 ### Pourquoi deux villas semblables ont-elles des prix si différents ?
 
 Surtout à cause des années restantes du bail et de l'emplacement exact. Divisez chaque prix par la durée restante : une villa à Rp 5 Md coûte Rp 167 M par année de bail avec 30 ans restants et Rp 250 M avec 20.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

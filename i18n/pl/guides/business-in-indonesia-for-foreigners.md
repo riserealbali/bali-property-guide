@@ -1,21 +1,10 @@
----
-title: "Biznes na Bali dla cudzoziemca: w co się inwestuje poza willami"
-description: "Jak cudzoziemcy prowadzą biznes w Indonezji: PT PMA z kapitałem Rp 2,5 mld, jakie branże są otwarte, dane inwestycyjne 2025 i gdzie na Bali jest popyt poza willami."
-canonical_url: "https://riserealbali.com/pl/guides/business-in-indonesia-for-foreigners/"
-language: pl
-topics: ["Biznes", "PT PMA", "Inwestycje", "Padel", "Indonezja"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Biznes na Bali dla cudzoziemca: jak działa droga przez spółkę i gdzie inwestuje się poza willami
 
 > **W skrócie**
 >
 > Cudzoziemiec prowadzi biznes w Indonezji przez PT PMA, spółkę z kapitałem zagranicznym rejestrowaną w systemie OSS, z co najmniej Rp 2,5 mld wpłaconego kapitału według zasad obowiązujących od października 2025 r. Większość branż dopuszcza 100% udziału zagranicznego. Na Bali prywatne pieniądze poza willami idą w hotelarstwo, usługi i sport. W skali kraju liczba kortów do padla niemal poczwórniła się w 2025 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/business-in-indonesia-for-foreigners/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/biznes-na-bali-cudzoziemiec/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Biznesy obsługujące odwiedzających i ekspatów: hotelarstwo, usługi i sport.
 ### Czy mogę inwestować w biznes na Bali bez zakładania spółki?
 
 Tak, kupując udział w biznesie, który już działa. W sieci Jungle Padel pakiet 0,5% kosztował Rp 1,37 mld i obejmował każdy klub. Przed podpisaniem sprawdź strukturę spółki, sprawozdania zbadane audytem i sposób wypłaty zysku.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

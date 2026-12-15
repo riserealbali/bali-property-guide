@@ -1,21 +1,10 @@
----
-title: "Nieruchomości w Sanur na Bali: ceny, czynsze, dla kogo"
-description: "Sanur na Bali: ceny willi, czynsze na dłuższy pobyt, wyniki najmu na doby, strefa zdrowia i zasady leasehold, w rupiach, dla kupujących."
-canonical_url: "https://riserealbali.com/pl/guides/sanur-property/"
-language: pl
-topics: ["Sanur", "nieruchomości na sprzedaż", "najem długoterminowy", "strefa zdrowia", "przewodnik po lokalizacji"]
-areas: ["sanur", "nusa-dua", "canggu", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Zakup w Sanur: ile płacą najemcy na długo, ile kosztują domy i jaką rolę ma strefa zdrowia
 
 > **W skrócie**
 >
 > Nieruchomość w Sanur pasuje temu, kto chce stałych najemców na długie pobyty albo spokojnej bazy do życia, a nie szczytowych cen za noc. Apartament z jedną sypialnią wynajmuje się na dłuższy pobyt za około Rp 27,5 mln miesięcznie (nasz przegląd ogłoszeń, wrzesień 2026 r.), a otwarta w czerwcu 2025 r. specjalna strefa zdrowia dokłada popytu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/sanur-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/sanur-bali-nieruchomosci/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Samochodem około 20–30 minut, zależnie od ruchu na Ngurah Rai Bypass. To kr�
 ### Czym jest specjalna strefa ekonomiczna w Sanur?
 
 To strefa zdrowia o powierzchni 41,26 ha w Denpasar, utworzona rozporządzeniem rządowym 41 z 2022 r. i otwarta 25 czerwca 2025 r. Jej filarem jest Bali International Hospital z 255 łóżkami. Rząd zakłada 123 000–240 000 pacjentów rocznie do 2030 r., ale to cele, nie wyniki.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

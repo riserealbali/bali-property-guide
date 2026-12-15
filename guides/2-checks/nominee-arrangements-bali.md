@@ -1,21 +1,10 @@
----
-title: "Nominee Arrangements in Bali: What the Law Says"
-description: "A nominee agreement in Indonesia is void. What that means for Bali land, what Regulation 4/2026 adds, the red flags, and the legal routes to use."
-canonical_url: "https://riserealbali.com/guides/nominee-arrangements-bali/"
-language: en
-topics: ["nominee", "Hak Milik", "Bali property law", "foreign buyers"]
-areas: ["berawa", "ungasan", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Nominee arrangements in Bali: what the law says and what you'd actually own
 
 > **Short answer**
 >
 > A nominee agreement in Indonesia is void. Article 26(2) of the Basic Agrarian Law (5/1960) cancels any deal that passes freehold to a foreigner, directly or indirectly, and the money paid can't be reclaimed. Law 25/2007 voids nominee shareholdings in companies. Bali's Regulation 4/2026 adds a provincial ban with administrative sanctions.
 
-[Read the full guide](https://riserealbali.com/guides/nominee-arrangements-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nominee-arrangements-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ We built this guide from the primary statutes (the Basic Agrarian Law, the Inves
 - [Hak Pakai for Foreigners: Right-to-Use Title, HGB and Hak Milik Compared](hak-pakai-for-foreigners.md)
 - [Bali Leasehold Extensions: What Happens When the Lease Runs Out](bali-leasehold-extension.md)
 - [Common Mistakes Buying Property in Bali (and Their Cost)](../8-ownership-law-tax/common-mistakes-buying-property-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

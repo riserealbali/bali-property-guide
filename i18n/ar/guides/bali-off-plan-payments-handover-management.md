@@ -1,21 +1,10 @@
----
-title: "الشراء على الخارطة في بالي: الدفعة الأولى والتسليم والإدارة"
-description: "مشاريع بالي الجديدة: الوسيط للدفعة الأولى 30%، وذروة التسليم في 2027، والإدارة تأخذ 20% من الإيرادات. بيانات 136 مشروعًا. بحث Rise Real Bali."
-canonical_url: "https://riserealbali.com/ar/guides/bali-off-plan-payments-handover-management/"
-language: ar
-topics: ["خطة السداد", "التسليم", "إدارة العقارات", "أبحاث", "الشراء على الخارطة"]
-areas: ["uluwatu", "canggu", "ubud", "nusa-dua", "ungasan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # شراء عقار جديد في بالي بالأرقام: الدفعة الأولى ومواعيد التسليم ورسوم الإدارة
 
 > **باختصار**
 >
 > وفق قاعدة بيانات Rise Real Bali حتى 9 أكتوبر 2026، الوسيط للدفعة الأولى لعقار جديد في بالي 30% من السعر (136 مشروعًا). ربع المشاريع يطلب 50% أو أكثر. من المشاريع غير المكتملة ذات موعد تسليم، 59 تعد بعام 2026، و74 بعام 2027، و27 بعام 2028. الوسيط لرسوم الإدارة 20% من الإيرادات (68 مشروعًا). وفي 22 من 63 مشروعًا لا يمكن تغيير شركة الإدارة.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-off-plan-payments-handover-management/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-off-plan-payments-handover-management/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كم يكلّف شراء فيلا في بالي فوق السعر؟
 
 نحو 10% في نموذجنا: كاتب العدل نحو 1.5%، والمحامي نحو 35.4 مليون روبية، والأثاث نحو 6% من السعر، وتجهيز التأجير نحو 88.5 مليون روبية.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

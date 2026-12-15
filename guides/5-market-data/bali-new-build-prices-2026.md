@@ -1,21 +1,10 @@
----
-title: "Bali New-Build Prices: Data From 395 Projects"
-description: "Bali price per m² in 2026: median Rp 53.3 mn across 395 new-build projects. Prices by area, distance to the beach and property type. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-new-build-prices-2026/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "areas", "new builds"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Bali Cost? Prices From 395 New-Build Projects by Area
 
 > **Short answer**
 >
 > The median asking price of a square meter in Bali new builds is Rp 53.3 mn, based on 1,048 unit types in 364 projects in the Rise Real Bali database as of 9 October 2026. Nuanu is the most expensive area at Rp 70.7 mn per m²; Umalas, Cemagi and Ubud are the most affordable. A studio starts at a median Rp 2.27 bn, a two-bedroom villa at Rp 5.04 bn.
 
-[Read the full guide](https://riserealbali.com/guides/bali-new-build-prices-2026/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-new-build-prices-2026/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Pererenan and Seseh Property Prices: 29 Projects](pererenan-seseh-property-prices-data.md)
 - [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

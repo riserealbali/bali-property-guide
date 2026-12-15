@@ -1,21 +1,10 @@
----
-title: "Bali Property Due Diligence: The Checklist Before You Pay a Deposit"
-description: "How to check a Bali land certificate, what the Rp 50,000 land office check covers, why girik no longer counts, and the checklist to run before a deposit."
-canonical_url: "https://riserealbali.com/guides/bali-property-due-diligence-checklist/"
-language: en
-topics: ["due diligence", "land certificate", "girik", "PPAT", "scams"]
-areas: ["uluwatu", "pecatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali property due diligence: what to check before you pay a deposit
 
 > **Short answer**
 >
 > Due diligence on Bali property starts with the land certificate. A free lookup in the land agency's Sentuh Tanahku app shows the title type, area and term, and an official check at the land office costs Rp 50,000 under PP 128/2015. Encumbrances, zoning and permits need separate checks, all before the deposit.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-due-diligence-checklist/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-due-diligence-checklist/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Legal points come from the texts of UUPA 5/1960 (Articles 21 and 26), PP 18/2021
 - [Common Mistakes Buying Property in Bali (and Their Cost)](../8-ownership-law-tax/common-mistakes-buying-property-in-bali.md)
 - [Bali Leasehold Extensions: What Happens When the Lease Runs Out](bali-leasehold-extension.md)
 - [Buying Off-Plan in Bali: Deposits, Payment Schedules and Handover](buying-off-plan-villa-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

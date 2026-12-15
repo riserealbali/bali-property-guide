@@ -1,21 +1,10 @@
----
-title: "Maison de ville à vendre à Bali : prix, droits fonciers et frais"
-description: "Maison de ville à vendre à Bali : prix au m² dans notre catalogue, maison de ville ou villa, droit ouvert aux étrangers, charges communes, permis à vérifier."
-canonical_url: "https://riserealbali.com/fr/guides/bali-townhouse/"
-language: fr
-topics: ["townhouse Bali", "maison de ville à vendre Bali", "maison de ville ou villa", "maison de ville en leasehold", "charges communes"]
-areas: ["nyanyi", "umalas", "cemagi", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Maison de ville à vendre à Bali : ce que change un mur mitoyen pour le prix et le loyer
 
 > **En bref**
 >
 > Une maison de ville (townhouse) à Bali est une maison en rangée : elle partage au moins un mur, a sa propre entrée et se trouve le plus souvent dans un ensemble géré. Dans l'échantillon de notre catalogue d'octobre 2026, les prix vont de Rp 2,64 à 9,06 Md, tous en leasehold (bail de longue durée). Le prix médian atteint Rp 47,3 M le m², au-dessus de la médiane des villas, à Rp 42,1 M.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-townhouse/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/maison-de-ville-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, le plus souvent en leasehold, régime de toutes les maisons de ville de not
 ### Quels frais prévoir avec une maison de ville à Bali ?
 
 Des frais mensuels d'ensemble pour la sécurité, les voies, les jardins et les déchets, souvent avec un fonds de travaux pour les réparations, plus les cotisations du banjar. Nous n'avons trouvé aucune référence publiée pour Bali. Un exemple indonésien, à Rp 20 000 le m², donne Rp 2 M par mois pour 100 m². Demandez le barème.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

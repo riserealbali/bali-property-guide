@@ -1,21 +1,10 @@
----
-title: "Opening a Padel Club in Indonesia: Court Costs, Franchise or Stake"
-description: "A padel court kit costs Rp 450–800 m in Indonesia, a three-court club Rp 6–12 bn+. What Bali courts earn, when a club pays back, franchise or stake."
-canonical_url: "https://riserealbali.com/guides/padel-club-business-cost/"
-language: en
-topics: ["Padel", "Business", "Padel court", "Franchise", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Opening a padel club in Indonesia: what courts cost, when a club pays back, and when a stake makes more sense
 
 > **Short answer**
 >
 > Budget Rp 450–800 million per court kit and Rp 6–12 bn or more for a three-court commercial club in Jakarta, per a supplier-based analysis published by Neverlater in August 2026. Payback ranges from about 15 months to never, depending on occupancy. Bali has Indonesia's highest court rate, averaging Rp 430,875 an hour in 2025.
 
-[Read the full guide](https://riserealbali.com/guides/padel-club-business-cost/)
+Source: Rise Real Bali, https://riserealbali.com/guides/padel-club-business-cost/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Court and club budgets come from Neverlater's August 2026 analysis citing suppli
 - [Bali Apartment Investment: Ownership, Yield, Exit](bali-apartment-investment.md)
 - [Long Term Rental in Bali: What Owners Earn and Keep](bali-long-term-rental-investment.md)
 - [Bali Property Valuation: How to Value a Villa](bali-property-valuation.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

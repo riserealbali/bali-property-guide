@@ -1,21 +1,10 @@
----
-title: "Golden visa w Indonezji: progi inwestycyjne i komu się opłaca"
-description: "Golden visa na Bali w rupiach: progi według indeksu, opłata Rp 13 mln, dlaczego zakup willi nie wystarczy, i tańsze pozwolenia dla właścicieli."
-canonical_url: "https://riserealbali.com/pl/guides/indonesia-golden-visa/"
-language: pl
-topics: ["golden visa", "E28C", "rezydencja", "wiza Second Home", "KITAS"]
-areas: ["uluwatu", "sanur"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Golden visa w Indonezji: progi inwestycyjne, koszty i komu naprawdę się opłaca
 
 > **W skrócie**
 >
 > Indonezyjska golden visa daje pięć albo dziesięć lat pobytu. Najtańsza ścieżka, indeks E28C, wymaga około Rp 6,26 mld w indonezyjskich obligacjach skarbowych, akcjach spółek giełdowych lub funduszach na pięć lat, albo Rp 12,52 mld na dziesięć. Opłaty urzędowe to Rp 13 mln albo Rp 19,5 mln. Wiza nie daje żadnych praw do gruntu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/indonesia-golden-visa/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/golden-visa-indonezja/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie. Wnioski o golden visa składa się wprost na evisa.imigrasi.go.id. Sponsor 
 ### Czy golden visa uczyni mnie rezydentem podatkowym w Indonezji?
 
 Może. Rezydencja wynika z pobytu ponad 183 dni w 12 miesiącach albo z zamiaru zamieszkania tu, a wieloletnie pozwolenie liczy się jako taki sygnał. Indonezyjscy rezydenci są opodatkowani od dochodu z każdego kraju.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

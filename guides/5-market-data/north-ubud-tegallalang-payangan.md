@@ -1,21 +1,10 @@
----
-title: "Northern Ubud: Tegallalang and Payangan Land Prices"
-description: "Northern Ubud land asks Rp 50–600 mn per are across samples, with drives from Tegallalang and Payangan plus RDTR and purchase checks."
-canonical_url: "https://riserealbali.com/guides/north-ubud-tegallalang-payangan/"
-language: en
-topics: ["northern Ubud", "Tegallalang", "Payangan", "Ubud land", "research"]
-areas: ["ubud"]
-last_updated: "2026-10-29"
-author: "Dmitrii Rogov"
----
-
 # Northern Ubud: Living, Roads and Land in Tegallalang and Payangan
 
 > **Short answer**
 >
 > Bektu starts Payangan land at Rp 50 mn per are, while Brighton starts at Rp 250 mn. Bektu's sample likely includes more agricultural and remote plots, which may explain the gap. Tegallalang is about 20 minutes from central Ubud, and Payangan is about 30 minutes away. Every figure is an asking price.
 
-[Read the full guide](https://riserealbali.com/guides/north-ubud-tegallalang-payangan/)
+Source: Rise Real Bali, https://riserealbali.com/guides/north-ubud-tegallalang-payangan/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ Land figures are asking prices from Brighton, Indo-Terra, and Bektu, not complet
 - [Ubud Apartments for Sale: Completed Units and Entry Price](ubud-apartments-for-sale.md)
 - [Completed Villas in Ubud: Asking Prices and Layouts](ubud-completed-villas-for-sale.md)
 - [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

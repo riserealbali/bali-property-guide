@@ -1,21 +1,10 @@
----
-title: "Airbnb أو Booking.com أم مباشر: ماذا تفعل عمولات المنصات بدخل الفيلا"
-description: "كم يحتفظ مالك فيلا في بالي من دخل Airbnb بعد رسم المضيف 15.5%، و15–20% لبقية المنصات، وضريبة الفنادق وضريبة الدخل، وكم توفّر الحجوزات المباشرة."
-canonical_url: "https://riserealbali.com/ar/guides/airbnb-vs-direct-bookings-bali/"
-language: ar
-topics: ["Airbnb", "Booking.com", "الحجوزات المباشرة", "عمولة المنصات", "دخل الفيلا"]
-areas: ["canggu", "seminyak", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Airbnb أو Booking.com أم مباشر: ماذا تفعل عمولات المنصات بدخل الفيلا
 
 > **باختصار**
 >
 > اعتباراً من 15 سبتمبر 2026، تفرض Airbnb على المضيفين خارج أوروبا رسماً واحداً 15.5%، بحسب مركز مساعدتها. تأخذ Booking.com وExpedia نحو 15–20%. بعد المنصة والإدارة وتكاليف التشغيل ورسوم البطاقة وضريبة الدخل، يحتفظ مالك فيلا في بالي بنحو 45–55% مما دفعه النزيل. تتجاوز الحجوزات المباشرة العمولة وتمتد مدة أطول.
 
-[المزيد](https://riserealbali.com/ar/guides/airbnb-vs-direct-bookings-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/airbnb-vs-direct-bookings-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل يستحق دخل Airbnb في بالي بالنسبة لفيلا؟
 
 يمكن أن يستحق، طالما حسبته على بيانات الفلل. كسب إعلان كانجو المتوسط نحو 376 مليون روبية خلال آخر 12 شهراً بإشغال 36.2% (AirROI). تتفوق الفيلا المُدارة جيداً على ذلك المتوسط، لكن النموذج المبني على إشغال فندقي لن يصمد.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

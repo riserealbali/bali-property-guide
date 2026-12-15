@@ -1,21 +1,10 @@
----
-title: "Ubud Land Prices per Are by Micro-Area"
-description: "Ubud land prices by micro-area: Rp 250 mn–2.5 bn per are. Indo-Terra leasehold rates, median completed villa price, RDTR checks and foreign ownership."
-canonical_url: "https://riserealbali.com/guides/ubud-land-prices/"
-language: en
-topics: ["Ubud land prices", "price per are", "leasehold", "Payangan", "research"]
-areas: ["ubud"]
-last_updated: "2026-10-27"
-author: "Dmitrii Rogov"
----
-
 # Ubud Land Prices per Are by Micro-Area, with Leasehold Rates
 
 > **Short answer**
 >
 > Land in central Ubud asks Rp 1.5–2.5 bn per are, according to Indo-Terra in January 2026. Tampaksiring and Tegallalang ask Rp 250–500 mn. Indo-Terra puts central leasehold at Rp 15–25 mn per are for 25–30-year agreements, without saying whether that is yearly or for the full term. These are asking prices, not completed sales.
 
-[Read the full guide](https://riserealbali.com/guides/ubud-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ubud-land-prices/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Land figures are asking prices from Indo-Terra, Brighton, Magnum Estate, and one
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

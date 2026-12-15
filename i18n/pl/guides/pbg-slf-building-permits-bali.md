@@ -1,21 +1,10 @@
----
-title: "PBG i SLF: pozwolenie na budowę i pozwolenie na użytkowanie na Bali"
-description: "PBG a IMB, co potwierdza SLF, ile jest ważne (20 albo 5 lat), dlaczego niektóre gotowe wille na Bali go nie mają i o co zapytać przed rezerwacją."
-canonical_url: "https://riserealbali.com/pl/guides/pbg-slf-building-permits-bali/"
-language: pl
-topics: ["PBG", "SLF", "IMB", "pozwolenia budowlane", "pozwolenie na użytkowanie"]
-areas: ["seseh", "cemagi"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PBG i SLF na Bali: pozwolenie na budowę i pozwolenie na użytkowanie
 
 > **W skrócie**
 >
 > PBG to indonezyjskie pozwolenie na budowę, które zastąpiło IMB na mocy PP 16/2021 i musi istnieć przed rozpoczęciem budowy. SLF, pozwolenie na użytkowanie, następuje po odbiorze gotowego budynku. Na mocy PP 16/2021 SLF jest ważne 20 lat dla domu jednorodzinnego i 5 lat dla pozostałych budynków, potem wymaga odnowienia.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/pbg-slf-building-permits-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/pozwolenie-na-budowe-pbg-slf-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Dwadzieścia lat dla domu jednorodzinnego lub szeregowego i pięć lat dla pozos
 ### Kto wydaje PBG i SLF na Bali?
 
 Rząd regencji, przez system internetowy SIMBG. Każda regencja ustala własną opłatę za PBG, a czas realizacji różni się między regencjami.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

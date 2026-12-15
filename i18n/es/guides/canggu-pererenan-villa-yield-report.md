@@ -1,21 +1,10 @@
----
-title: "Rentabilidad de villas en Canggu y Pererenan: cálculo 2026"
-description: "Rentabilidad de villas en Canggu y Pererenan: facturación por zona, tres villas reales al 60–80 % de ocupación, 7,5–8,7 % neto y lo que se lleva el leasehold."
-canonical_url: "https://riserealbali.com/es/guides/canggu-pererenan-villa-yield-report/"
-language: es
-topics: ["rentabilidad del alquiler", "Canggu", "Pererenan", "rentabilidad neta", "desgaste del leasehold"]
-areas: ["canggu", "pererenan"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Rentabilidad de villas en Canggu y Pererenan: el cálculo de 2026
 
 > **En resumen**
 >
 > En nuestro caso base, tres inmuebles de Canggu y Pererenan dan una rentabilidad neta del 7,5–8,7 % anual con un 70 % de ocupación, después de gestión, mantenimiento, noches vacías y un 10 % de impuestos. En bruto, esas mismas villas dan un 12,4–14,5 %. Con un leasehold de 25 a 27 años, cerca de 4 puntos de esa rentabilidad neta son tu propio capital que vuelve, según nuestro cálculo.
 
-[Leer más](https://riserealbali.com/es/guides/canggu-pererenan-villa-yield-report/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/rentabilidad-villas-canggu-pererenan/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La media de la zona, cerca del 36 %, como suelo, y un 60–70 % para un inmueble
 ### ¿El plazo del leasehold afecta a la rentabilidad?
 
 Sí. Con un leasehold de 25 años, cerca de un 4 % del precio se consume cada año en línea recta. Réstalo de la rentabilidad neta para ver lo que ganas por encima de tu propio capital. Una prórroga pactada en el contrato reduce ese desgaste a la mitad o más.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

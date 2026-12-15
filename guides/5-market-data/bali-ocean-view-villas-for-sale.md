@@ -1,21 +1,10 @@
----
-title: "Ocean-View Villas for Sale in Bali: Prices by Area"
-description: "Ocean-View Villas for Sale in Bali · asking range Rp 3.23 bn – Rp 16.28 bn. Listings · 27."
-canonical_url: "https://riserealbali.com/guides/bali-ocean-view-villas-for-sale/"
-language: en
-topics: ["Ocean-View Villas for Sale in Bali"]
-areas: ["uluwatu", "ungasan", "nusa-dua", "sanur"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Ocean-View Villas for Sale in Bali: Prices by Area
 
 > **Short answer**
 >
 > Our catalog has 27 listings in 17 projects marked for sale, with asking prices of Rp 3.23 bn to Rp 16.28 bn. The figures come from the December 3, 2026 Airtable snapshot. Use the range to shortlist units before comparing the terms of a specific contract.
 
-[Read the full guide](https://riserealbali.com/guides/bali-ocean-view-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-ocean-view-villas-for-sale/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Source: Rise Real Bali, Airtable Units, snapshot December 3, 2026. Filter: villa
 - [Bali Ocean View Property: What the View Adds to Price](bali-ocean-view-property-price-data.md)
 - [Bali Rice-Field View Villas: Prices and Land Checks](bali-rice-field-view-villas-price.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

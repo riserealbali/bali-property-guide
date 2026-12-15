@@ -1,21 +1,10 @@
----
-title: "تصنيف أراضي المشاريع الجديدة في بالي: بيانات 486 مشروعًا"
-description: "63% من مشاريع بالي الجديدة في مناطق سياحية و33% سكنية، وفي أونغاسان 54% سكنية. وضع PBG وSLF حسب المرحلة. بحث Rise Real Bali."
-canonical_url: "https://riserealbali.com/ar/guides/bali-zoning-permits-data/"
-language: ar
-topics: ["تصنيف الأراضي", "RDTR", "PBG", "SLF", "أبحاث"]
-areas: ["uluwatu", "canggu", "ubud", "ungasan", "pererenan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # تصنيف الأراضي وتصاريح المشاريع الجديدة في بالي: أين ينجح الإيجار قصير الأجل، وما وضع PBG وSLF
 
 > **باختصار**
 >
 > وفق قاعدة بيانات Rise Real Bali حتى 9 أكتوبر 2026، تقع 63% من المشاريع الجديدة ذات التصنيف المعروف (308 من 486 مشروعًا) في منطقة سياحية أو مختلطة، و33% في منطقة سكنية. تتراوح الحصة السكنية بين 14% في سيسيه (Seseh) و19% في أولواتو (Uluwatu)، وتصل إلى 54% في أونغاسان (Ungasan). 61% من المشاريع على الخارطة تملك تصريح البناء PBG، و31% أخرى قدّمت طلبه.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-zoning-permits-data/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-zoning-permits-data/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ PBG هو موافقة البناء (بديل IMB منذ 2021)، وSLF هو شه�
 ### هل تملك المشاريع على الخارطة في بالي تصريح PBG؟
 
 في قاعدة بياناتنا 39 من 64 مشروعًا على الخارطة تملك PBG، و20 قدّمت الطلب.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Notaire et PPAT à Bali : rôle et honoraires"
-description: "Ce que signent le notaire et le PPAT à Bali, plafonds d’honoraires (1 % à 0,25 %), taxes de transfert 2,5 % et 5 %, délais du BPN, vérifier une nomination."
-canonical_url: "https://riserealbali.com/fr/guides/notary-ppat-bali/"
-language: fr
-topics: ["notaire", "PPAT", "honoraires", "BPHTB", "enregistrement foncier"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Notaire et PPAT à Bali : qui signe quoi, et les plafonds d'honoraires fixés par la loi
 
 > **En bref**
 >
 > Un notaire (Notaris) rédige les contrats, procurations, actes de société et baux, selon la loi 30/2004. Un PPAT (officier chargé des actes fonciers) ne signe que les actes qui modifient le registre foncier, comme une vente ou l'octroi d'un Hak Pakai, selon le règlement gouvernemental (PP) 24/2016. Un PPAT ne peut pas facturer plus de 1 % du prix figurant dans l'acte, et moins sur les transactions plus importantes.
 
-[En savoir plus](https://riserealbali.com/fr/guides/notary-ppat-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/notaire-ppat-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Non. Un bail est un contrat notarié et n'est pas inscrit au registre foncier, c
 ### Comment vérifier qu'un notaire de Bali est bien habilité ?
 
 Cherchez son nom sur le registre des notaires AHU Online du ministère du Droit, ou sur le registre des PPAT du ministère du Foncier, et demandez une copie de l'arrêté de nomination.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

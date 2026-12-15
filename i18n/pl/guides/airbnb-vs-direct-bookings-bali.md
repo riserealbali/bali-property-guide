@@ -1,21 +1,10 @@
----
-title: "Airbnb, Booking czy rezerwacje bezpośrednie: ile zabierają prowizje"
-description: "Ile zostaje właścicielowi willi na Bali z Airbnb po opłacie 15,5%, ile biorą inne platformy i ile dają zamiast tego rezerwacje bezpośrednie."
-canonical_url: "https://riserealbali.com/pl/guides/airbnb-vs-direct-bookings-bali/"
-language: pl
-topics: ["Airbnb", "Booking.com", "rezerwacje bezpośrednie", "prowizja OTA", "dochód z willi"]
-areas: ["canggu", "seminyak", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Airbnb, Booking czy rezerwacje bezpośrednie: ile zabierają prowizje
 
 > **W skrócie**
 >
 > Od 15 września 2026 r. Airbnb nalicza gospodarzom spoza Europy jedną opłatę 15,5%, zgodnie z Centrum Pomocy platformy. Booking.com i Expedia biorą mniej więcej 15–20%. Po platformie, zarządzaniu, kosztach bieżących, opłatach za kartę i podatku dochodowym właścicielowi willi na Bali zostaje około 45–55% tego, co zapłacił gość. Rezerwacje bezpośrednie omijają prowizję i trwają dłużej.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/airbnb-vs-direct-bookings-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/airbnb-booking-rezerwacje-bezposrednie/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Rezydenci płacą 10% przychodu brutto z najmu jako podatek końcowy na podstawi
 ### Czy dochód z Airbnb na Bali opłaca się przy willi?
 
 Może się opłacać, o ile modelujesz go na danych willowych. Przeciętna oferta w Canggu zarobiła około Rp 376 mln w ostatnich 12 miesiącach przy obłożeniu 36,2% (AirROI). Dobrze zarządzana willa bije tę średnią, ale model oparty na obłożeniu hoteli się nie utrzyma.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

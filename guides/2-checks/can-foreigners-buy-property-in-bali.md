@@ -1,21 +1,10 @@
----
-title: "Can Foreigners Buy Property in Bali? What the Law Allows"
-description: "Can foreigners buy property in Bali? Yes, just not freehold. Leasehold, Hak Pakai and a PT PMA compared on price floors, terms and visa rules."
-canonical_url: "https://riserealbali.com/guides/can-foreigners-buy-property-in-bali/"
-language: en
-topics: ["foreign buyers", "Hak Pakai", "leasehold", "PT PMA", "Bali property law"]
-areas: ["kedungu", "canggu", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Can foreigners buy property in Bali? Yes, through three legal routes
 
 > **Short answer**
 >
 > Yes, but not as freehold. Indonesia's Basic Agrarian Law (5/1960) reserves freehold, Hak Milik, for citizens. Foreigners buy through a leasehold contract, a right-to-use title (Hak Pakai) for residents capped at 80 years, or their own PT PMA company holding a right to build (HGB). About nine in ten listings in our catalog are leasehold.
 
-[Read the full guide](https://riserealbali.com/guides/can-foreigners-buy-property-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/can-foreigners-buy-property-in-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ We started from the statutes behind each route and read the rules on titles, min
 - [Leasehold vs Freehold in Bali: What You Own and What It Costs](leasehold-vs-freehold-bali.md)
 - [Nominee Arrangements in Bali: What the Law Says](nominee-arrangements-bali.md)
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](../3-closing/bali-mortgage-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

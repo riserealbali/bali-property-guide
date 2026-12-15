@@ -1,21 +1,10 @@
----
-title: "¿Cuánto cuesta montar un club de pádel en Indonesia?"
-description: "Un kit de pista de pádel cuesta Rp 450–800 M en Indonesia, un club de tres pistas Rp 6.000–12.000 M+. Ingresos en Bali y plazo de recuperación."
-canonical_url: "https://riserealbali.com/es/guides/padel-club-business-cost/"
-language: es
-topics: ["Pádel", "Negocio", "Pista de pádel", "Franquicia", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Cuánto cuesta montar un club de pádel en Indonesia: pistas, cuándo se recupera y cuándo conviene más una participación
 
 > **En resumen**
 >
 > Cuenta con Rp 450–800 millones por kit de pista y con Rp 6.000–12.000 millones o más para un club comercial de tres pistas en Yakarta, según un análisis basado en proveedores publicado por Neverlater en agosto de 2026. El plazo de recuperación va de unos 15 meses a nunca, según la ocupación. Bali tiene la tarifa por pista más alta de Indonesia, una media de Rp 430.875 la hora en 2025.
 
-[Leer más](https://riserealbali.com/es/guides/padel-club-business-cost/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/cuanto-cuesta-club-padel/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, a través de una PT PMA con al menos Rp 2.500 millones de capital desembols
 ### ¿Es mejor una franquicia de pádel o una participación en un club?
 
 Una franquicia encaja si tienes terreno, un equipo y tiempo para llevar el club. Una participación encaja si quieres ingreso de pistas que ya están abiertas, sin llevarlas tú. En la red Jungle Padel, un 0,5 % costó Rp 1.370 millones.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Airbnb, Booking.com or Direct: What OTA Commissions Do to Villa Income"
-description: "What a Bali villa owner keeps of Airbnb income after the 15.5% host fee, other platforms' 15–20%, hotel tax and income tax, and what direct bookings save."
-canonical_url: "https://riserealbali.com/guides/airbnb-vs-direct-bookings-bali/"
-language: en
-topics: ["Airbnb", "Booking.com", "direct bookings", "OTA commission", "villa income"]
-areas: ["canggu", "seminyak", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Airbnb, Booking.com or direct: what OTA commissions do to villa income
 
 > **Short answer**
 >
 > From September 15, 2026, Airbnb charges hosts outside Europe a single 15.5% fee, per its Help Center. Booking.com and Expedia take roughly 15–20%. After the platform, management, running costs, card fees and income tax, a Bali villa owner keeps about 45–55% of what the guest paid. Direct bookings skip the commission and run longer.
 
-[Read the full guide](https://riserealbali.com/guides/airbnb-vs-direct-bookings-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/airbnb-vs-direct-bookings-bali/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ Airbnb's fee and switch date come from its Help Center as of September 15, 2026,
 - [Selling a Villa in Bali: Tax, Commission and Time on Market](selling-a-villa-in-bali.md)
 - [Bali Villa Rental Yield by Area: Gross vs Net](bali-villa-rental-yield.md)
 - [Bali Property Management Fees and Rental Guarantees: What the Agreement Should Say](bali-property-management-fees.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

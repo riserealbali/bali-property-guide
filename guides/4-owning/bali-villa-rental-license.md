@@ -1,21 +1,10 @@
----
-title: "Bali Villa Rental License: What You Need to Rent Out Short-Term"
-description: "What a Bali villa needs to rent short-term: NIB through OSS, KBLI 55193 vs pondok wisata, PBG and SLF, and the August 2026 delisting on booking platforms."
-canonical_url: "https://riserealbali.com/guides/bali-villa-rental-license/"
-language: en
-topics: ["rental license", "NIB", "KBLI 55193", "pondok wisata", "Airbnb"]
-areas: ["seminyak", "berawa"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali villa rental license: what you need to rent out short-term
 
 > **Short answer**
 >
 > To rent a Bali villa short-term legally, the operator needs an NIB from the OSS system under the right activity code, KBLI 55193 for a villa, on a building with PBG and SLF in a zone that allows accommodation. Indonesia's Tourism Ministry set August 1, 2026 as the start of delisting unlicensed operators from booking platforms.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-rental-license/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-rental-license/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Deadlines and the delisting group come from Tourism Ministry statements reported
 - [Bali Villa Management Company: How to Choose](../6-rental-yields/bali-villa-management-company.md)
 - [Bali Villa Occupancy Rates and Seasonality](bali-villa-occupancy-rates.md)
 - [Bali Villa Running Costs: Utilities, Pool, Staff and Upkeep](bali-villa-running-costs.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

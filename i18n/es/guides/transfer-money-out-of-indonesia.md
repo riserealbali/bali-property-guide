@@ -1,21 +1,10 @@
----
-title: "Sacar dinero de Indonesia: límites, impuestos y papeles"
-description: "Sacar dinero de Indonesia no tiene tope, pero los bancos piden pruebas desde unos Rp 448 millones. Límites, impuestos, documentos y costes."
-canonical_url: "https://riserealbali.com/es/guides/transfer-money-out-of-indonesia/"
-language: es
-topics: ["Transferencias", "Repatriación", "Bank Indonesia", "Retención", "Vender una villa"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Cómo sacar tu dinero de Indonesia: alquileres, ingresos de una venta y los papeles que pide el banco
 
 > **En resumen**
 >
 > Indonesia no pone tope al dinero que sale. Desde el 1 de julio de 2026, el banco exige prueba de la operación en toda transferencia en divisa superior a unos Rp 448 millones y en compras de divisa superiores a unos Rp 179 millones al mes (Bank Indonesia, PADG 13 y 15/2026). Ten a mano contrato, retenciones o escritura.
 
-[Leer más](https://riserealbali.com/es/guides/transfer-money-out-of-indonesia/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/sacar-dinero-de-indonesia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La transferencia en sí tarda entre el mismo día y tres días hábiles. Las gra
 ### ¿Puede un convenio fiscal bajar el 20 % del impuesto sobre el alquiler?
 
 Rara vez. Las rebajas de los convenios se aplican sobre todo a dividendos, intereses y cánones, y las rentas inmobiliarias caen bajo el artículo 6, que deja a Indonesia gravarlas a su tipo interno. Una decisión del Tribunal Fiscal de mayo de 2026 aplicó el 10 % en un caso, así que consulta a un asesor.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Ubud czy Canggu: czynsze, rentowność i dla kogo które"
-description: "Ubud czy Canggu? Porównanie cen za noc, obłożenia, cen willi, czynszów, gruntu, klimatu i ryzyk planistycznych. Wszystko w rupiach."
-canonical_url: "https://riserealbali.com/pl/guides/ubud-vs-canggu/"
-language: pl
-topics: ["Ubud", "Canggu", "porównanie lokalizacji", "dochód z najmu", "najem długoterminowy"]
-areas: ["ubud", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ubud czy Canggu: dżungla i chłodne noce wobec plażowego miasteczka, i ile to kosztuje
 
 > **W skrócie**
 >
 > Canggu wybierz dla plaży, najszerszego grona kupujących i łatwego wyjścia z inwestycji, Ubud dla widoku na dżunglę, chłodnych nocy i tańszego gruntu. W 12 miesięcy do lipca 2026 r. przeciętna oferta w Canggu brała Rp 3,79 mln za noc, a w Ubud Rp 2,00 mln, przy prawie takim samym obłożeniu około 36% (AirROI).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/ubud-vs-canggu/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ubud-czy-canggu/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tak, jeśli da się żyć bez morza. Noce trzymają 21–24 °C, a miasto ma jog
 ### Czy można budować albo wynajmować willę na polach ryżowych w Ubud?
 
 Często nie. Tarasy subak są chronione, a lokalny plan zagospodarowania obejmuje ochroną znacznie więcej gruntów rolnych, niż mieści granica dziedzictwa. Przed wpłatą rezerwacji sprawdź działkę w BHUMI i w RDTR dla Gianyar. Najem na doby wymaga też licencji (NIB), pozwolenia na budowę (PBG) i pozwolenia na użytkowanie (SLF).
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

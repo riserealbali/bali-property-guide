@@ -1,21 +1,10 @@
----
-title: "شقق للبيع في بالي: الأسعار والمناطق وطريقة الشراء"
-description: "شقق للبيع في بالي: الوسيط 2.65 مليار روبية لمساحة 44 م² عبر 315 شقة جديدة. الأسعار حسب المنطقة وغرف النوم، والشقق الجاهزة، وخطوات الشراء."
-canonical_url: "https://riserealbali.com/ar/guides/bali-apartments-for-sale-prices/"
-language: ar
-topics: ["شقق للبيع في بالي", "أبحاث", "شقق", "مبانٍ جديدة", "أسعار"]
-areas: ["uluwatu", "nusa-dua", "ungasan", "ubud"]
-last_updated: "2026-11-26"
-author: "Dmitrii Rogov"
----
-
 # شقق للبيع في بالي: أسعار 315 شقة جديدة والمناطق وخطوات الشراء
 
 > **باختصار**
 >
 > وسيط سعر الشقة الجديدة في بالي 2.65 مليار روبية. يعتمد ذلك على 315 شقة في قاعدة Rise Real Bali بتاريخ 22 أكتوبر 2026. وسيط المساحة 44 م²، وغالباً بغرفة نوم واحدة. و158 من 315 تكلّف 2.65 مليار روبية أو أقل. أكبر عرض في Uluwatu وNusa Dua. يشتري الأجانب بالإيجار الطويل، ووسيط مدته 30 سنة.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-apartments-for-sale-prices/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-apartments-for-sale-prices/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل توجد شقق جاهزة للبيع؟
 
 نعم، 47 شقة في مشاريع مكتملة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "الاستثمار في فندق بوتيك في بالي: التراخيص والتكاليف والعائد"
-description: "تكلفة بناء فندق بوتيك صغير في بالي، الرخصة التي يحتاجها المستثمر الأجنبي فعلاً، بيانات إشغال حقيقية، ونموذج استرداد رأس المال على 8 غرف."
-canonical_url: "https://riserealbali.com/ar/guides/boutique-hotel-investment-bali/"
-language: ar
-topics: ["استثمار فندقي", "PT PMA", "KBLI", "الترخيص", "نسبة الإشغال"]
-areas: ["canggu", "uluwatu", "pererenan"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # الاستثمار في فندق بوتيك في بالي: الترخيص والتكلفة والعائد
 
 > **باختصار**
 >
 > نعم، بالرخصة الصحيحة. يملك المستثمر الأجنبي فندق بوتيك في بالي ملكية كاملة عبر شركة PT PMA تحمل رمز فندق نجوم أو رمز فلل مخدومة، لا رخصة بيت الضيافة (homestay) التي تذكرها أغلب الأدلة. عقار من 8 غرف على 500 م² يكلّف بناؤه بين 4.0 و6.0 مليار روبية، ويسترد رأس ماله خلال 3.4 إلى 5.5 سنوات بحسب نسبة الإشغال.
 
-[المزيد](https://riserealbali.com/ar/guides/boutique-hotel-investment-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/boutique-hotel-investment-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ PKKPR للتصنيف، PBG للبناء، SLF لإثبات أن المبنى ا�
 ### ما الضريبة التي يدفعها فندق في بالي على إيراد الغرف؟
 
 حتى 10% PBJT على إجمالي إيراد الغرف، تُحسب قبل خصم التكاليف، إضافة إلى ضريبة دخل شركات 22% على ربح PT PMA، واستقطاع 20% إن غادر الربح إندونيسيا كتوزيعات أرباح.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

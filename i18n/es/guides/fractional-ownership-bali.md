@@ -1,21 +1,10 @@
----
-title: "Propiedad fraccionada de una villa en Bali: qué dice la ley"
-description: "Propiedad fraccionada de villas en Bali para extranjeros: acciones de PT PMA, leasehold conjunto, contratos de noches y tokens, capital, costes e impuesto."
-canonical_url: "https://riserealbali.com/es/guides/fractional-ownership-bali/"
-language: es
-topics: ["Propiedad fraccionada", "PT PMA", "Copropiedad", "Tokenización", "Impuesto de venta de acciones"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Propiedad fraccionada en Bali: qué te da en realidad una parte de una villa
 
 > **En resumen**
 >
 > La propiedad fraccionada no es una categoría legal en Bali. Un extranjero tiene su parte mediante acciones de una PT PMA, un leasehold conjunto o un contrato con un operador, nunca sobre el suelo. La PT PMA exige Rp 2.500 millones en efectivo. Un no residente que vende acciones no cotizadas paga un 5 % final del precio.
 
-[Leer más](https://riserealbali.com/es/guides/fractional-ownership-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/propiedad-fraccionada-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Un no residente que vende acciones indonesias no cotizadas paga una retención f
 ### ¿Son propiedad de verdad las villas tokenizadas de Bali?
 
 No. Un estudio de 2026 en el Pagaruyuang Law Journal concluye que un token inmobiliario es un derecho contractual frente a su emisor, no un derecho sobre el suelo ni sobre la villa. El regulador OJK sigue redactando las reglas de los tokens de activos reales. Pregunta quién emite el token y qué pasa con tu derecho si el emisor quiebra.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

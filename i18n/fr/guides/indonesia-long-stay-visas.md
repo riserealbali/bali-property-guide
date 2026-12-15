@@ -1,21 +1,10 @@
----
-title: "KITAS et visas de long séjour en Indonésie pour les propriétaires"
-description: "Visa à l’arrivée, D1, télétravailleur, investisseur, Second Home et retraite : permis comparés, frais en roupies et ce qu’un KITAS ouvre aux propriétaires."
-canonical_url: "https://riserealbali.com/fr/guides/indonesia-long-stay-visas/"
-language: fr
-topics: ["KITAS", "KITAP", "e-VOA", "visa Second Home", "E33G"]
-areas: ["ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # KITAS et visas de long séjour en Indonésie : lequel choisir quand on possède un bien à Bali
 
 > **En bref**
 >
 > La plupart des propriétaires étrangers qui vivent à Bali détiennent un KITAS, un titre de séjour d'un ou deux ans choisi selon la source de revenus. Les télétravailleurs prennent l'E33G avec environ Rp 1,07 Md de revenus annuels venus de l'étranger, les investisseurs en société l'E28A avec Rp 10 Md d'actions. Les séjours courts passent par le visa à l'arrivée à Rp 500 000.
 
-[En savoir plus](https://riserealbali.com/fr/guides/indonesia-long-stay-visas/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/visa-long-sejour-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, une fois, de 30 jours supplémentaires pour Rp 500 000. La demande se d�
 ### Quelle différence entre un KITAS et un KITAP ?
 
 Le KITAS est un permis limité d'un ou deux ans. Le KITAP en est la version permanente : cinq ans à la fois, renouvelable autant de fois que vous voulez. On y a droit après deux à quatre années continues sous KITAS dans la même catégorie.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

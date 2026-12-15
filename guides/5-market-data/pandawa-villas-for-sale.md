@@ -1,21 +1,10 @@
----
-title: "Pandawa Villas for Sale: Prices on a Small Market"
-description: "Villas near Pandawa Beach cost a median Rp 4.87 bn across 14 villas in 8 projects. Compare bedrooms and nearby Ungasan and Nusa Dua prices."
-canonical_url: "https://riserealbali.com/guides/pandawa-villas-for-sale/"
-language: en
-topics: ["Pandawa villas for sale", "Pandawa", "villas", "research", "prices"]
-areas: ["pandawa"]
-last_updated: "2026-10-31"
-author: "Dmitrii Rogov"
----
-
 # Pandawa Villas for Sale: 14 Villas Between Ungasan and Nusa Dua
 
 > **Short answer**
 >
 > A villa near Pandawa Beach has a median asking price of Rp 4.87 bn across 14 villas in 8 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. The market is small, so treat the median as a guide only. Prices are close to neighboring Ungasan and Nusa Dua.
 
-[Read the full guide](https://riserealbali.com/guides/pandawa-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pandawa-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

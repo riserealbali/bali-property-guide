@@ -1,21 +1,10 @@
----
-title: "Czy warto inwestować w nieruchomości na Bali? Model na 10 lat"
-description: "10-letni model willi na Bali na leasehold: dochód z najmu, wygasający leasehold, cena wyjścia i IRR w trzech scenariuszach obłożenia."
-canonical_url: "https://riserealbali.com/pl/guides/is-bali-property-a-good-investment/"
-language: pl
-topics: ["inwestycje", "IRR", "leasehold", "Canggu", "stopa zwrotu z najmu"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Czy warto inwestować w nieruchomości na Bali? Model na 10 lat
 
 > **W skrócie**
 >
 > Może być dobrą inwestycją – pod warunkiem że liczysz na dochód z najmu i płacisz uczciwą cenę za lata, które zostały na leasehold. W naszym 10-letnim modelu willa na leasehold w Canggu za Rp 4 mld zwraca około 1,5 raza zainwestowaną kwotę, IRR blisko 5%. Przy obłożeniu 50% i cenach bez wzrostu ledwo zwraca włożony kapitał.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/is-bali-property-a-good-investment/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/czy-warto-inwestowac-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Szacunki agencji mówią o wzroście cen gruntu 15–30% w latach 2024–2026, a
 ### Czy rynek nieruchomości na Bali jest przesycony?
 
 Miejscami tak. W roku do września 2026 r. liczba ofert krótkoterminowych w Pererenan wzrosła o 45,6%, a przychód na ofertę spadł o 27,9% (AirROI). Uluwatu jako jedyna z monitorowanych przez AirROI lokalizacji utrzymała przychód na ofertę.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

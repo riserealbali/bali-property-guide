@@ -1,21 +1,10 @@
----
-title: "PT PMA pour acheter un bien à Bali : quand c'est utile, ce que ça coûte"
-description: "PT PMA pour une villa à Bali : capital de Rp 2,5 Md exigé depuis octobre 2025, droit HGB, coûts de fonctionnement, impôts, et cas où la société est superflue."
-canonical_url: "https://riserealbali.com/fr/guides/pt-pma-for-property-bali/"
-language: fr
-topics: ["PT PMA", "Pleine propriété (freehold)", "création de société", "location de villa", "immobilier Bali"]
-areas: ["melasti", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PT PMA pour l'immobilier à Bali : quand une société a du sens et ce qu'elle coûte
 
 > **En bref**
 >
 > Une PT PMA est une société indonésienne à actionnaires étrangers, enregistrée par le système OSS. Depuis octobre 2025, son capital libéré minimal est de Rp 2,5 Md, avec un plan d'investissement supérieur à Rp 10 Md par code d'activité, hors terrain et bâtiments (règlement BKPM 5/2025). Elle détient un HGB pour 80 ans au plus, jamais un Hak Milik.
 
-[En savoir plus](https://riserealbali.com/fr/guides/pt-pma-for-property-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/societe-pt-pma-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Pas pour détenir des parts. Le visa ne compte que si vous comptez vivre ou trav
 ### Une seule PT PMA peut-elle posséder plusieurs villas ?
 
 Oui. C'est l'un de ses avantages pratiques sur le Hak Pakai (droit d'usage), limité à un bien par personne ou par famille.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

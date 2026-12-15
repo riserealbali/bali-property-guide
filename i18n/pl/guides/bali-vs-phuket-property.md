@@ -1,21 +1,10 @@
----
-title: "Bali czy Tajlandia (Phuket): gdzie willa zarabia więcej"
-description: "Bali czy Phuket dla inwestora: cena za m², freehold czy leasehold, wyrok w sprawie 30-letniego leasingu, podatek od najmu i stopa zwrotu netto."
-canonical_url: "https://riserealbali.com/pl/guides/bali-vs-phuket-property/"
-language: pl
-topics: ["Phuket", "Tajlandia", "porównanie", "stopa zwrotu netto", "leasehold"]
-areas: ["canggu", "pererenan", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali czy Tajlandia (Phuket): gdzie willa zarabia więcej
 
 > **W skrócie**
 >
 > Zwykle więcej zarabia Bali. Phuket zwykle daje mocniejszy tytuł prawny. Dobrze zarządzana willa na Bali w naszym modelu daje 6–10% netto, wobec 4–6% netto, które agencje podają dla apartamentów w Phuket. W Tajlandii cudzoziemiec może mieć apartament na własność w ramach 49-procentowego limitu cudzoziemców w budynku, a na Bali standardową drogą jest leasehold na 25–30 lat.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-vs-phuket-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/bali-czy-phuket/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Czyli około Rp 78 mln według kursu z września 2026 r. Mediana apartamentu w n
 ### Czy zakup nieruchomości w Tajlandii daje wizę?
 
 Nie. W Indonezji zezwolenie na pobyt jest warunkiem wcześniejszym dla prawa użytkowania, a leasehold nie wymaga żadnego.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

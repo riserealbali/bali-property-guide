@@ -1,21 +1,10 @@
----
-title: "المدارس الدولية في بالي: الرسوم والمناهج وقوائم الانتظار"
-description: "رسوم المدارس الدولية في بالي بالروبية: Canggu Community School وBali Island School وGreen School، رسوم الدخول والتأشيرات وقوائم الانتظار."
-canonical_url: "https://riserealbali.com/ar/guides/bali-international-schools/"
-language: ar
-topics: ["المدارس", "العائلات", "رسوم المدارس", "التأشيرات", "الانتقال"]
-areas: ["canggu", "umalas", "sanur", "ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # المدارس الدولية في بالي: كم تكلّف السنة فعلاً وكيف تحجز مقعداً
 
 > **باختصار**
 >
 > سنة في مدرسة دولية في بالي تكلّف نحو 53–329 مليون روبية في 2026–27، قبل الرسوم لمرة واحدة. Canggu Community School تتقاضى 117–272 مليون روبية، وBali Island School 54.6–301.7 مليون روبية زائد رسم رأسمالي سنوي، وGreen School 185–329 مليون روبية. قدّم الطلب قبل 6–12 شهراً.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-international-schools/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-international-schools/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُعتمد شهادة مدرسة في بالي تلقائياً في الإمارات؟
 
 لا. طالب الجامعة يحتاج شهادة معادلة (Grade 12 Equivalency) من وزارة التربية والتعليم الإماراتية قبل القبول الجامعي، حتى لشهادات كامبريدج أو IB المعتمدة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

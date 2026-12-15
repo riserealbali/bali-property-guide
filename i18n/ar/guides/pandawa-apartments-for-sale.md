@@ -1,21 +1,10 @@
----
-title: "شقق للبيع قرب Pandawa: الأسعار والمساحات ومراحل البناء"
-description: "قارن أسعار العروض في Pandawa وأنواع الوحدات ومراحل البناء قبل تحديد موعد المعاينة. 1.75 مليار روبية – 3.7 مليار روبية."
-canonical_url: "https://riserealbali.com/ar/guides/pandawa-apartments-for-sale/"
-language: ar
-topics: ["Pandawa"]
-areas: ["pandawa"]
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # شقق للبيع قرب Pandawa: الأسعار والمساحات ومراحل البناء
 
 > **باختصار**
 >
 > تتضمن عينة دليل Rise Real Bali في Pandawa نحو 8 عروض بأسعار محددة ضمن 3 مشاريع في السجل. تتراوح المساحات المذكورة بين 32 و70 م². تساعدك الجداول على مقارنة الأسعار المطلوبة وأنواع الوحدات ومراحل البناء قبل ترتيب معاينة.
 
-[المزيد](https://riserealbali.com/ar/guides/pandawa-apartments-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/pandawa-apartments-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كيف أحدد ميزانية المعاينة؟
 
 اطلب رقم الطابق وموقع المبنى وصورة أو مقطعاً من الارتفاع نفسه تقريباً. قارن المساحة الداخلية ومساحة الشرفة كلّاً على حدة، واطلب بياناً مكتوباً بما يشمله السعر قبل تحديد ميزانيتك.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

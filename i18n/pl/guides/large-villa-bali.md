@@ -1,21 +1,10 @@
----
-title: "Duża willa na Bali: 6–8 sypialni, ceny i koszty"
-description: "Wille z sześcioma do ośmiu sypialni na Bali: wielkość, cena za sypialnię, potrzebna cena za noc, koszty personelu i prądu, licencja i strefa. Ceny w rupiach."
-canonical_url: "https://riserealbali.com/pl/guides/large-villa-bali/"
-language: pl
-topics: ["duża willa", "willa 8 sypialni", "willa 6 sypialni", "koszty utrzymania", "najem grupowy"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ile kosztuje duża willa na Bali? Od sześciu do ośmiu sypialni – cena za sypialnię i roczny koszt utrzymania
 
 > **W skrócie**
 >
 > Willa z sześcioma do ośmiu sypialni w naszym katalogu ma 379–865 m² i kosztuje od Rp 9,52 mld do Rp 66,45 mld, czyli Rp 1,59–8,31 mld za sypialnię. Żeby dać 6% netto rocznie, musi przynosić brutto 10% swojej ceny. Samo siedmioosobowe zatrudnienie kosztuje około Rp 28–38 mln miesięcznie (nasz szacunek).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/large-villa-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/duza-willa-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Siedmioosobowy zespół – zarządca, trzy pokojówki, ogrodnik i dwóch straż
 ### Czy cudzoziemiec może kupić dużą willę na Bali?
 
 Tak, przez leasehold, prawo użytkowania (Hak Pakai) dla rezydentów z zezwoleniem na pobyt albo PT PMA, która trzyma grunt w formie HGB. Cudzoziemiec nie może mieć gruntu freehold na własne nazwisko. Dotyczy to też willi na gruncie freehold, jak ta z ośmioma sypialniami.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

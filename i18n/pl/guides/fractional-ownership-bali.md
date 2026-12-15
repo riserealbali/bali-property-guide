@@ -1,21 +1,10 @@
----
-title: "Własność ułamkowa willi na Bali: co mówi prawo"
-description: "Jak działa własność ułamkowa willi na Bali dla cudzoziemca: udziały PT PMA, wspólny leasehold, umowy na noce i tokeny, wymogi kapitałowe, koszty i podatek."
-canonical_url: "https://riserealbali.com/pl/guides/fractional-ownership-bali/"
-language: pl
-topics: ["Własność ułamkowa", "PT PMA", "Współwłasność", "Tokenizacja", "Podatek od sprzedaży udziałów"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Własność ułamkowa na Bali: co naprawdę daje udział w willi
 
 > **W skrócie**
 >
 > Własność ułamkowa nie jest na Bali kategorią prawną. Cudzoziemiec trzyma udział przez udziały w spółce PT PMA, współpodpisany leasehold albo umowę z operatorem – nigdy przez sam grunt. Spółka PT PMA wymaga wpłaconego kapitału Rp 2,5 mld. Nierezydent sprzedający udziały spółki niepublicznej płaci końcowe 5% ceny.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/fractional-ownership-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wlasnosc-ulamkowa-willa-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nierezydent sprzedający niepubliczne udziały w indonezyjskiej spółce płaci 
 ### Czy tokenizowane wille na Bali to prawdziwa własność?
 
 Nie. Opracowanie z 2026 r. w Pagaruyuang Law Journal uznaje token nieruchomości za roszczenie umowne wobec emitenta, a nie prawo do gruntu czy willi. Regulator OJK wciąż pracuje nad przepisami o tokenach aktywów rzeczywistych. Zapytaj, kto emituje token i co stanie się z roszczeniem, jeśli emitent upadnie.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

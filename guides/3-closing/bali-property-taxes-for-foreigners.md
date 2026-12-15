@@ -1,21 +1,10 @@
----
-title: "Bali Property Taxes for Foreigners: Buying, Owning, Selling"
-description: "What a foreigner pays in Bali: 5% BPHTB on a title, 2.5% seller's tax, 0.2–0.3% yearly PBB-P2 in Badung, tax on rent, and why a leasehold avoids BPHTB."
-canonical_url: "https://riserealbali.com/guides/bali-property-taxes-for-foreigners/"
-language: en
-topics: ["BPHTB", "PBB-P2", "NJOP", "property tax", "VAT"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali property taxes for foreigners: what you pay to buy, own and sell
 
 > **Short answer**
 >
 > A foreigner who takes a title in Bali pays BPHTB transfer duty of 5% on the price above a Rp 80 million allowance. The seller pays 2.5% final income tax. The yearly land and building tax (PBB-P2) in Badung is 0.2–0.3% of the official valuation. A typical leasehold carries no BPHTB at all.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-taxes-for-foreigners/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-taxes-for-foreigners/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Rates come from the texts of Law 1/2022 (Articles 46–47), Perda Badung 7/2023 
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](bali-mortgage-for-foreigners.md)
 - [Can Foreigners Buy Property in Bali? What the Law Allows](../2-checks/can-foreigners-buy-property-in-bali.md)
 - [Bali Property Valuation: How to Value a Villa](../6-rental-yields/bali-property-valuation.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

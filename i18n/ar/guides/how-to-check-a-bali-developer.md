@@ -1,21 +1,10 @@
----
-title: "كيف تتحقق من مطوّر في بالي قبل الدفع"
-description: "تحقق من مطوّر في بالي عبر أربعة سجلات مجانية (AHU وOSS وGISTARU وBPN)، وتأكد من KKPR وPBG وSLF، واقرأ قاعدة الـ20% لعقد PPJB قبل أول دفعة."
-canonical_url: "https://riserealbali.com/ar/guides/how-to-check-a-bali-developer/"
-language: ar
-topics: ["المطوّرون", "PPJB", "PBG", "OSS", "escrow"]
-areas: ["canggu", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # كيف تتحقق من مطوّر في بالي قبل أول دفعة
 
 > **باختصار**
 >
 > تحقق من مطوّر في بالي عبر أربعة سجلات حكومية مجانية: AHU للشركة، وOSS لرخصة العمل (NIB)، وGISTARU لتصنيف قطعة الأرض، وATR/BPN لسند الأرض. ثم تأكد من سلسلة الرخص: KKPR وPBG وSLF. بموجب PP 12/2021، يشترط عقد البيع المسبق (PPJB) اكتمال 20% من المشروع إنشائياً.
 
-[المزيد](https://riserealbali.com/ar/guides/how-to-check-a-bali-developer/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/how-to-check-a-bali-developer/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ PBG هي رخصة البناء الحالية. حلت محل IMB القديمة 
 ### أين أجد مراجعات لمطوّري بالي؟
 
 منتديات المغتربين ومجموعات الدردشة فيها الكثير، لكنها متفاوتة. الأكثر موثوقية: زيارة مشروع سلّمه المطوّر بالفعل، وسؤال الملاك عن التسليم، والتحقق هل حصل ذلك المبنى على SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

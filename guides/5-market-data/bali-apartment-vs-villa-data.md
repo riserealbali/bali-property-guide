@@ -1,21 +1,10 @@
----
-title: "Bali Apartment vs Villa: Prices, Size and Yield Data"
-description: "Bali villa median Rp 5.29 bn, apartment Rp 2.65 bn; apartment m² 43% dearer. Bedrooms, areas, stage, advertised yield. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-apartment-vs-villa-data/"
-language: en
-topics: ["Bali property prices", "research", "apartments", "villas", "price per m²"]
-areas: ["uluwatu", "ubud", "canggu", "nusa-dua", "ungasan"]
-last_updated: "2026-10-16"
-author: "Dmitrii Rogov"
----
-
 # Apartment or Villa in Bali: Which Costs More, Gives More Space and Promises More Income?
 
 > **Short answer**
 >
 > The median villa in the Rise Real Bali database costs Rp 5.29 bn, the median apartment Rp 2.65 bn. An apartment square meter is 43% dearer: Rp 62.9 mn against Rp 43.9 mn. A one-bedroom villa costs only 17% more than a one-bedroom apartment but is 55% larger. Snapshot: 16 October 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-apartment-vs-villa-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-apartment-vs-villa-data/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md)
 - [Bali Studio Apartment Prices: 100 Studios in Data](bali-studio-apartment-prices-data.md)
 - [Bali Villa for Rental Income: What to Buy and What Developers Claim](bali-villa-for-rental-income.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Ocupación de villas en Bali y temporadas"
-description: "Ocupación de villas en Bali: 36 % el anuncio medio, 60–75 % una villa gestionada, los hoteles mes a mes y cuánto restan las lluvias a los ingresos."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-occupancy-rates/"
-language: es
-topics: ["ocupación", "estacionalidad", "temporada de lluvias", "temporada alta", "Nyepi"]
-areas: ["uluwatu", "pererenan", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Ocupación de villas en Bali y temporadas
 
 > **En resumen**
 >
 > El alquiler vacacional medio de Bali estuvo ocupado el 36 % de las noches en los 12 meses hasta septiembre de 2026 (AirROI); en las zonas de villas, entre el 36 y el 46 %. Los hoteles con estrellas pasaron del 46,6 % en marzo de 2025 al 69,5 % en agosto (BPS Bali). Una villa bien gestionada llega al 60–75 % anual. Los meses más flojos son febrero y marzo.
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-occupancy-rates/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/ocupacion-villas-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Febrero y marzo. Las llegadas tocan fondo, en torno a 450.000–470.000 al mes, 
 ### ¿Es mala idea comprar justo antes de la temporada baja?
 
 Puedes comprar en cualquier mes. Lo que importa es cuándo empiezas a alquilar: una villa que se lanza entre abril y junio reúne reseñas antes del pico, y una que abre en noviembre arranca en el trimestre más flojo.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

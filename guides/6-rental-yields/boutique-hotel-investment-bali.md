@@ -1,21 +1,10 @@
----
-title: "Boutique Hotel Investment in Bali: Cost and Licensing"
-description: "What it costs to build a small Bali hotel, which license a foreign owner actually needs, real occupancy data and a payback model on eight rooms."
-canonical_url: "https://riserealbali.com/guides/boutique-hotel-investment-bali/"
-language: en
-topics: ["Hotel investment", "PT PMA", "KBLI", "Licensing", "Occupancy"]
-areas: ["canggu", "uluwatu", "pererenan"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Boutique hotel investment in Bali: licensing, costs and returns
 
 > **Short answer**
 >
 > Yes, if you license it right. A foreign investor can own a Bali boutique hotel outright through a PT PMA holding a proper star-hotel or serviced-villa code, not the homestay license most guides mention. An 8-room, 500 m² property costs Rp 4.0–6.0 billion to build and pays back in 3.4–5.5 years, depending on occupancy.
 
-[Read the full guide](https://riserealbali.com/guides/boutique-hotel-investment-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/boutique-hotel-investment-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Construction costs come from a consolidated range across several Bali building c
 - [Long Term Rental in Bali: What Owners Earn and Keep](bali-long-term-rental-investment.md)
 - [Bali Apartment Investment: Ownership, Yield, Exit](bali-apartment-investment.md)
 - [Is Bali Property a Good Investment? A 10-Year Model](../1-area/is-bali-property-a-good-investment.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

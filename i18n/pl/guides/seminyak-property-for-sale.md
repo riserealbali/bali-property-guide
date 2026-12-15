@@ -1,21 +1,10 @@
----
-title: "Nieruchomości na sprzedaż w Seminyak: wille i lofty"
-description: "Nieruchomości na sprzedaż w Seminyak na Bali: 7 willi, loftów i studiów od Rp 2,69 mld. Ceny według typu, etapu budowy i okresu leasehold."
-canonical_url: "https://riserealbali.com/pl/guides/seminyak-property-for-sale/"
-language: pl
-topics: ["nieruchomości na sprzedaż w Seminyak", "Seminyak", "wille", "analizy"]
-areas: ["seminyak", "umalas"]
-last_updated: "2026-11-21"
-author: "Dmitrii Rogov"
----
-
 # Nieruchomości na sprzedaż w Seminyak: 7 willi, loftów i studiów
 
 > **W skrócie**
 >
 > Nieruchomości na sprzedaż w Seminyak na Bali kosztują od Rp 2,69 mld do Rp 8,55 mld. To 7 jednostek w 5 projektach. Wille kosztują Rp 3,10–7,81 mld, a lofty i studia Rp 2,69–8,55 mld. Wszystkie oferty to leasehold, z okresem od 23 do 80 lat. Dane pochodzą z bazy Rise Real Bali, stan na 19 listopada 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/seminyak-property-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/nieruchomosci-na-sprzedaz-seminyak/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Podane okresy wynoszą od 23 do 80 lat.
 ### Czy obcokrajowiec może kupić nieruchomość w Seminyak?
 
 Tak, w leasehold albo przez spółkę PT PMA z tytułem HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

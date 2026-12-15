@@ -1,21 +1,10 @@
----
-title: "Notariusz i PPAT na Bali: co robią i ile biorą"
-description: "Co podpisuje notariusz, a co PPAT na Bali, ustawowe limity honorariów (od 1% do 0,25%), podatki 2,5% i 5%, terminy BPN i jak sprawdzić uprawnienia."
-canonical_url: "https://riserealbali.com/pl/guides/notary-ppat-bali/"
-language: pl
-topics: ["notariusz", "PPAT", "honoraria", "BPHTB", "rejestracja gruntów"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Notariusz i PPAT na Bali: kto co podpisuje i jakie są ustawowe limity honorariów
 
 > **W skrócie**
 >
 > Notariusz (Notaris) sporządza umowy, pełnomocnictwa, akty spółek i umowy dzierżawy na mocy ustawy 30/2004. PPAT podpisuje wyłącznie akty zmieniające wpis w rejestrze gruntów, takie jak sprzedaż albo nadanie Hak Pakai, na mocy PP 24/2016. PPAT może pobrać nie więcej niż 1% ceny z aktu, a przy większych transakcjach mniej.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/notary-ppat-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/notariusz-ppat-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie. Dzierżawa to umowa notarialna i nie wchodzi do rejestru gruntów, dlatego 
 ### Jak sprawdzić, czy notariusz na Bali ma uprawnienia?
 
 Wyszukaj nazwisko w rejestrze notariuszy AHU Online Ministerstwa Sprawiedliwości albo w rejestrze PPAT ministerstwa gruntów i poproś o kopię decyzji o powołaniu.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

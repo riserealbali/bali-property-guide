@@ -1,21 +1,10 @@
----
-title: "Leasehold czy freehold na Bali: co kupujesz i ile to kosztuje"
-description: "Leasehold czy freehold na Bali: czym jest leasehold, ceny wejścia, progi Hak Pakai i dlaczego jego rentowność wygląda wyżej, niż jest naprawdę."
-canonical_url: "https://riserealbali.com/pl/guides/leasehold-vs-freehold-bali/"
-language: pl
-topics: ["leasehold", "freehold", "Hak Pakai", "rentowność najmu", "nieruchomości na Bali"]
-areas: ["ungasan", "bingin", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Leasehold czy freehold na Bali: co naprawdę kupujesz i ile to kosztuje
 
 > **W skrócie**
 >
 > Leasehold kosztuje mniej na wejściu, bo kupujesz określoną liczbę lat, nie sam grunt. Dlatego jego rentowność wygląda wyżej – choć część zwrotu to Twój kapitał, który stopniowo spada do zera. Hak Pakai albo HGB przez PT PMA kosztują więcej na wejściu i trwają do 80 lat. Przy horyzoncie poniżej około 15 lat zwykle wygrywa leasehold.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/leasehold-vs-freehold-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/leasehold-czy-freehold-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Zależy od okresu i lokalizacji, więc nie podajemy jednego rabatu. Porównaj ce
 ### Czy leasehold na 20 lat to zły zakup?
 
 Sam w sobie nie. Powinien kosztować wyraźnie mniej niż leasehold 30-letni na podobną willę, a dochód licz tylko na te 20 lat. Ryzykiem jest zapłacenie ceny za 30 lat, mając ich 20.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

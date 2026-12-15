@@ -1,21 +1,10 @@
----
-title: "El banjar en Bali: qué pagan los propietarios extranjeros"
-description: "Qué es un banjar, cuota mensual por zona (Rp 50.000–300.000), aportaciones de ceremonia, quién debe pagar y cómo afecta Nyepi a un propietario extranjero."
-canonical_url: "https://riserealbali.com/es/guides/banjar-bali-guide/"
-language: es
-topics: ["Banjar", "Comunidad", "Vivir en Bali", "Nyepi"]
-areas: ["canggu", "pererenan", "umalas", "sanur"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # El banjar en Bali: qué pagan los propietarios extranjeros y cómo funciona
 
 > **En resumen**
 >
 > El banjar es el consejo vecinal de Bali: lleva la seguridad, el mantenimiento de la calle y las ceremonias en su propio territorio. Un propietario paga normalmente Rp 50.000–300.000 al mes, menos en zonas tranquilas como Sanur, más en zonas densas de expatriados como Canggu, Berawa, Pererenan y Umalas, más aportaciones puntuales para ceremonias de Rp 100.000–500.000. Deja por escrito, en el contrato de compra o de alquiler, quién paga.
 
-[Leer más](https://riserealbali.com/es/guides/banjar-bali-guide/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/banjar-en-bali-guia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Nada formal, pero daña la relación que suaviza los problemas del día a día. 
 ### ¿Qué es Nyepi y afecta a los propietarios de villa?
 
 El Día del Silencio de Bali, que las patrullas pecalang hacen cumplir en toda la isla: nada de fuego ni luz, nada de trabajar, nada de viajar, nada de entretenimiento, durante 24 horas. En 2026 va desde las 6 de la mañana del 19 de marzo hasta las 6 de la mañana del 20. El aeropuerto cierra por completo, y las tiendas y los repartos paran ese día.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

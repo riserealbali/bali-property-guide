@@ -1,25 +1,14 @@
----
-title: "Immobilier Bali ou Turquie : propriété, rendement, citoyenneté"
-description: "Bali et Turquie comparées : prix au m², rendement net, droits de propriété et seuil de citoyenneté par investissement en Turquie, avec sources et dates."
-canonical_url: "https://riserealbali.com/fr/guides/bali-vs-turkey-property/"
-language: fr
-topics: ["Turquie", "comparatif", "rendement net", "citoyenneté", "pleine propriété"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Investir à Bali ou en Turquie : propriété, rendement et citoyenneté
 
 > **En bref**
 >
 > Avec Rp 4 Md, on achète une villa de deux chambres à Canggu ou environ 190 m² à Istanbul au prix moyen de la ville. Les villas de Bali rapportent 6 à 10 % net ; Istanbul, plutôt 5 % net.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-vs-turkey-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/bali-ou-turquie-investir/
 
 ## Chiffres clés
 
-- **[En savoir plus](https://riserealbali.com/fr/guides/bali-vs-turkey-property/)** — seuil d'achat immobilier pour la citoyenneté par investissement en Turquie, taux de septembre 2026
+- **[En savoir plus](https://riserealbali.com/fr/guides/bali-ou-turquie-investir/)** — seuil d'achat immobilier pour la citoyenneté par investissement en Turquie, taux de septembre 2026
 - **0** — citoyenneté proposée par un achat immobilier à Bali, quel qu'en soit le prix
 - **4 %** — frais de transfert du titre de propriété en Turquie (tapu harcı)
 - **6–10 %** — fourchette de rendement net que nous annonçons pour les villas de Bali
@@ -36,7 +25,7 @@ Oui, avec des limites : les biens d'un étranger ne peuvent pas dépasser 10 %
 
 ### Quel investissement immobilier donne droit à la citoyenneté turque ?
 
-Tout ce qui compte dans le total doit rester au nom de l'acheteur pendant au moins trois ans. [En savoir plus](https://riserealbali.com/fr/guides/bali-vs-turkey-property/)
+Tout ce qui compte dans le total doit rester au nom de l'acheteur pendant au moins trois ans. [En savoir plus](https://riserealbali.com/fr/guides/bali-ou-turquie-investir/)
 
 ### Acheter un bien à Bali donne-t-il accès à la citoyenneté ?
 
@@ -45,3 +34,5 @@ Non. L'Indonésie n'a aucun programme de citoyenneté par investissement. L'opti
 ### Quel est le rendement locatif d'un bien à Istanbul et à Bali ?
 
 Istanbul rapporte environ 5,2 % net après charges de copropriété, assurance et taxe foncière, pour un brut plutôt proche de 7 %. Nous annonçons les rendements des villas de Bali en net dès le départ : 6 à 10 % sur l'ensemble de l'île et 8 à 12 % dans les meilleurs secteurs de location courte durée.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

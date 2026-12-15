@@ -1,21 +1,10 @@
----
-title: "Property for Sale in Kerobokan, Bali: Prices by Type"
-description: "Property for sale in Kerobokan, Bali: 26 listings from Rp 1.27 bn to Rp 6.20 bn. Studios, villas, townhouses, build stages, and lease terms."
-canonical_url: "https://riserealbali.com/guides/kerobokan-property-for-sale/"
-language: en
-topics: ["Kerobokan property for sale", "Kerobokan", "studios", "villas", "research"]
-areas: ["umalas", "canggu", "seminyak"]
-last_updated: "2026-11-16"
-author: "Dmitrii Rogov"
----
-
 # Property for Sale in Kerobokan: 26 Listings From 10 Projects
 
 > **Short answer**
 >
 > Property for sale in Kerobokan, Bali, ranges from Rp 1.27 bn to Rp 6.20 bn across 26 listings in 10 projects. Studios cost Rp 1.33–2.39 bn, and villas Rp 1.27–6.20 bn. Listings with a stated term are leasehold. The figures come from the Rise Real Bali snapshot of 16 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/kerobokan-property-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/kerobokan-property-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 16 November 2026. Main sample: 
 - [Furnished Property in Bali: Turnkey vs Unfurnished Data](bali-furnished-property-data.md)
 - [Canggu Apartments and Studios for Sale: Prices](canggu-apartments-for-sale.md)
 - [Canggu Villas for Sale: Prices, Bedrooms and Lease Terms](canggu-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

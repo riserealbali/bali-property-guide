@@ -1,21 +1,10 @@
----
-title: "Nowe wille na Bali w sprzedaży: inwestycje według lokalizacji"
-description: "Nowe wille na Bali: 280 willi w 132 projektach przed oddaniem, mediana Rp 5,49 mld. Lokalizacje, etapy budowy i co sprawdzić przed zakupem."
-canonical_url: "https://riserealbali.com/pl/guides/new-villa-developments-bali/"
-language: pl
-topics: ["nowe wille Bali", "wille off-plan", "wille", "analizy", "nowe budownictwo"]
-areas: ["uluwatu", "ubud", "nusa-dua", "canggu"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # Nowe wille na Bali: 280 willi w sprzedaży przed oddaniem
 
 > **W skrócie**
 >
 > Nowe inwestycje deweloperskie na Bali to 280 willi w 132 projektach, na etapie projektu lub w budowie. Mediana ceny wywoławczej wynosi Rp 5,49 mld. Najwięcej nowych projektów mają Uluwatu i Ubud. Dane pochodzą ze stanu bazy Rise Real Bali z 15 listopada 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/new-villa-developments-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/nowe-wille-na-bali-inwestycje/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Dwie sypialnie: 105 willi z medianą Rp 5,16 mld.
 ### Czy obcokrajowiec może kupić willę off-plan na Bali?
 
 Tak, w leasehold albo przez spółkę PT PMA z prawem HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

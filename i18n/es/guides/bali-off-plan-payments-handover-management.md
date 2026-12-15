@@ -1,21 +1,10 @@
----
-title: "Obra nueva en Bali: pago inicial, entrega y gestión"
-description: "Obra nueva en Bali: pago inicial mediano del 30%, pico de entregas en 2027, gestoras con el 20% de los ingresos. Datos de 136 proyectos. Rise Real Bali."
-canonical_url: "https://riserealbali.com/es/guides/bali-off-plan-payments-handover-management/"
-language: es
-topics: ["plan de pagos", "entrega", "gestión de propiedades", "estudio", "sobre plano"]
-areas: ["uluwatu", "canggu", "ubud", "nusa-dua", "ungasan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Comprar obra nueva en Bali en cifras: pago inicial, fechas de entrega y comisiones de gestión
 
 > **En resumen**
 >
 > En la base de Rise Real Bali, a 9 de octubre de 2026, el pago inicial mediano de la obra nueva en Bali es del 30% del precio (136 proyectos). Una cuarta parte pide el 50% o más. De los proyectos sin terminar con fecha de entrega, 59 prometen 2026, 74 prometen 2027 y 27 prometen 2028. La comisión de gestión mediana es del 20% de los ingresos (68 proyectos). En 22 de 63 proyectos no se puede cambiar de gestora.
 
-[Leer más](https://riserealbali.com/es/guides/bali-off-plan-payments-handover-management/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/pago-inicial-entrega-gestion-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Depende del contrato: en 22 de los 63 proyectos donde se indica, no se puede.
 ### ¿Cuánto cuesta comprar una villa en Bali además del precio?
 
 Alrededor de un 10% en nuestro modelo: notario cerca del 1,5%, abogado unos Rp 35,4 millones, muebles cerca del 6% del precio y puesta en alquiler unos Rp 88,5 millones.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

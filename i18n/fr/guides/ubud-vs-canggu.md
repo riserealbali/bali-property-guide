@@ -1,21 +1,10 @@
----
-title: "Ubud ou Canggu : loyers, rendements et à qui chacun convient"
-description: "Ubud ou Canggu ? Comparez prix par nuit, occupation, prix des villas, loyers, terrains, climat et risques de zonage, le tout en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/ubud-vs-canggu/"
-language: fr
-topics: ["Ubud", "Canggu", "comparatif de quartiers", "revenus locatifs", "location longue durée"]
-areas: ["ubud", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ubud ou Canggu : jungle et nuits fraîches, ou station balnéaire, et ce que coûte chaque choix
 
 > **En bref**
 >
 > Choisissez Canggu pour la plage, le plus grand vivier d'acheteurs et une sortie facile. Choisissez Ubud pour la vue sur la jungle, les nuits fraîches et des terrains moins chers. Sur les 12 mois jusqu'à juillet 2026, une annonce moyenne de Canggu s'affichait à Rp 3,79 M la nuit et celle d'Ubud à Rp 2,00 M, pour un taux d'occupation presque identique de 36 % (AirROI).
 
-[En savoir plus](https://riserealbali.com/fr/guides/ubud-vs-canggu/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/ubud-ou-canggu/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, si vous pouvez vous passer de la mer. Les nuits restent entre 21 et 24 °C
 ### Peut-on construire ou louer une villa sur des rizières à Ubud ?
 
 Souvent non. Les terrasses du subak sont protégées, et le zonage local protège bien plus de terres agricoles que le périmètre du patrimoine mondial. Vérifiez la parcelle dans BHUMI et dans le RDTR de Gianyar avant tout acompte. La location à la nuit exige aussi une licence de location (NIB), plus le permis de construire (PBG) et le certificat de conformité (SLF).
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

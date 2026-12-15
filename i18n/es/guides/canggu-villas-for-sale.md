@@ -1,21 +1,10 @@
----
-title: "Villas en venta en Canggu: precios, dormitorios y leasehold"
-description: "Villas en venta en Canggu: mediana de Rp 6,20 mil millones en 59 tipologías. Precios por dormitorios y fase de obra, villas terminadas y leasehold."
-canonical_url: "https://riserealbali.com/es/guides/canggu-villas-for-sale/"
-language: es
-topics: ["villas en venta en Canggu", "Canggu", "estudios", "villas", "precios"]
-areas: ["canggu"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Villas en venta en Canggu: precios de 59 tipologías, dormitorios y plazos de arrendamiento
 
 > **En resumen**
 >
 > Las villas en venta en Canggu cuestan una mediana de Rp 6,20 mil millones. Son 59 tipologías de la base de Rise Real Bali a 24 de octubre de 2026. La mitad central va de Rp 4,41 a Rp 10,97 mil millones. La mediana es de Rp 39,8 millones por m². Hay 25 tipologías terminadas; el resto sigue en obra.
 
-[Leer más](https://riserealbali.com/es/guides/canggu-villas-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/villas-en-venta-canggu/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Sí, en leasehold, o en plena propiedad mediante una sociedad PT PMA.
 ### ¿Cuántos proyectos hay en la base?
 
 36 proyectos, con 45 tipologías marcadas en venta.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Precios de obra nueva en Bali: datos de 395 proyectos"
-description: "Precio del m² en Bali en 2026: mediana de Rp 53,3 millones en 395 proyectos de obra nueva. Por zona, distancia a la playa y tipo. Datos de Rise Real Bali."
-canonical_url: "https://riserealbali.com/es/guides/bali-new-build-prices-2026/"
-language: es
-topics: ["precios de propiedades en Bali", "estudio", "precio por m²", "zonas", "obra nueva"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # ¿Cuánto cuesta una propiedad en Bali? Precios de 395 proyectos de obra nueva por zona
 
 > **En resumen**
 >
 > El precio mediano de oferta del metro cuadrado en la obra nueva de Bali es de Rp 53,3 millones. El dato sale de 1.048 tipologías de 364 proyectos de la base de Rise Real Bali, a 9 de octubre de 2026. Nuanu es la zona más cara, con Rp 70,7 millones por m². Umalas, Cemagi y Ubud son las más asequibles. Un estudio parte de una mediana de Rp 2.270 millones y una villa de dos dormitorios, de Rp 5.040 millones.
 
-[Leer más](https://riserealbali.com/es/guides/bali-new-build-prices-2026/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/precios-obra-nueva-bali-2026/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Sí, pero es poco común: el 7% de las tipologías de nuestra base cuesta menos 
 ### ¿De dónde salen estas cifras?
 
 De la base de proyectos de Rise Real Bali: listas de precios, tablas de disponibilidad y presentaciones de los promotores en una sola tabla. Corte del 9 de octubre de 2026. Las medianas están disponibles en un archivo CSV.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

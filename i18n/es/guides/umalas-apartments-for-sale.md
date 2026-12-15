@@ -1,21 +1,10 @@
----
-title: "Apartamentos en venta en Umalas: precios y distribución"
-description: "Apartamentos en venta en Umalas · rango de precios Rp 2,39 mil millones – Rp 11,05 mil millones. Anuncios · 6."
-canonical_url: "https://riserealbali.com/es/guides/umalas-apartments-for-sale/"
-language: es
-topics: ["Apartamentos en venta en Umalas"]
-areas: ["umalas"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Apartamentos en venta en Umalas: precios y distribución
 
 > **En resumen**
 >
 > El catálogo recoge 6 anuncios a la venta en 2 proyectos, de Rp 2,39 mil millones a Rp 11,05 mil millones. Las cifras proceden de Airtable al 3 de diciembre de 2026. El rango permite hacer una primera selección antes de pedir las condiciones de cada unidad.
 
-[Leer más](https://riserealbali.com/es/guides/umalas-apartments-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/apartamentos-en-venta-umalas/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Consulta en la tabla de fases las unidades marcadas como terminadas. Confirma la
 ### ¿Sirven estos precios para valorar una reventa?
 
 Para valorar una reventa, busca operaciones recientes y ajusta por el estado, el plazo del contrato y la ubicación.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

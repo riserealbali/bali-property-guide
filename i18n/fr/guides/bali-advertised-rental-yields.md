@@ -1,21 +1,10 @@
----
-title: "Rendements du neuf à Bali : ce qu'annoncent 57 projets"
-description: "Le neuf à Bali annonce 14 % de rendement médian ; 15 typologies sur 176 seulement en net. Occupation par quartier et part du propriétaire. Étude Rise Real Bali."
-canonical_url: "https://riserealbali.com/fr/guides/bali-advertised-rental-yields/"
-language: fr
-topics: ["rendement locatif", "étude", "taux d'occupation", "location courte durée", "immobilier neuf"]
-areas: ["canggu", "uluwatu", "pererenan", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Quels rendements locatifs annonce le neuf à Bali, et que reste-t-il en net ?
 
 > **En bref**
 >
 > Le rendement locatif médian annoncé par le neuf à Bali est de 14 % par an. Il porte sur 176 typologies de 57 projets de la base Rise Real Bali au 9 octobre 2026. Dans 80 cas, il est donné avant charges, dans 81 la base n'est pas précisée, et seuls 15 l'indiquent en net. Après gestion, entretien et impôt, le propriétaire garde environ 60 % du chiffre d'affaires. 14 % brut donnent donc environ 8,4 % net.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-advertised-rental-yields/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/rendement-locatif-annonce-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Multipliez par environ 0,6 : gestion 18 %, entretien 12 % et impôt 10 % abs
 ### Quel impôt paie un propriétaire de villa à Bali ?
 
 Notre modèle retient 10 % du chiffre d'affaires. Un non-résident peut devoir 20 % du brut au titre de la PPh 26. C'est un conseiller fiscal qui détermine le régime applicable.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

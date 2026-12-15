@@ -1,21 +1,10 @@
----
-title: "Golden Visa Indonésie : seuils d'investissement et profils concernés"
-description: "Le golden visa de Bali en roupies : seuils par index, frais de Rp 13 M, pourquoi l’achat d’une villa ne le donne pas, permis moins chers pour propriétaires."
-canonical_url: "https://riserealbali.com/fr/guides/indonesia-golden-visa/"
-language: fr
-topics: ["Golden Visa", "E28C", "résidence", "visa Second Home", "KITAS"]
-areas: ["uluwatu", "sanur"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Golden Visa indonésien : conditions, coût et ce qu'il ne vous donne pas
 
 > **En bref**
 >
 > Le Golden Visa indonésien accorde cinq ou dix ans de résidence. La voie la moins chère, l'index E28C, exige environ Rp 6,26 Md en obligations d'État indonésiennes, actions cotées ou fonds pendant cinq ans, ou Rp 12,52 Md pour dix ans. Les frais administratifs sont de Rp 13 M ou Rp 19,5 M. Il ne confère aucun droit foncier.
 
-[En savoir plus](https://riserealbali.com/fr/guides/indonesia-golden-visa/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/golden-visa-indonesie/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Non. Les candidats au Golden Visa déposent leur dossier directement sur evisa.i
 ### Le Golden Visa fera-t-il de moi un résident fiscal indonésien ?
 
 C'est possible. La résidence découle d'un séjour de plus de 183 jours sur 12 mois ou de l'intention de vivre sur place, et un permis pluriannuel compte comme un indice d'intention. Les résidents indonésiens sont imposés sur leurs revenus de tous pays.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

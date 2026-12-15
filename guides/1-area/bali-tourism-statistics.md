@@ -1,21 +1,10 @@
----
-title: "Bali Tourism Statistics: Arrivals, Markets and the 2026 Plateau"
-description: "Bali had 6,948,754 foreign arrivals in 2025 and 3.9 million in January–July 2026, down 1.98%. Arrivals by month and country, hotel occupancy, new rooms."
-canonical_url: "https://riserealbali.com/guides/bali-tourism-statistics/"
-language: en
-topics: ["tourism statistics", "tourist arrivals", "hotel occupancy", "source markets", "Australia"]
-areas: ["sanur", "canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali tourism statistics: arrivals, source markets and the 2026 plateau
 
 > **Short answer**
 >
 > Bali recorded 6,948,754 foreign arrivals in 2025, a record and 9.72% above 2024 (BPS Bali). January to July 2026 brought 3,900,965, down 1.98% on the same months of 2025. July turned positive at +0.10%. Australia supplies about a quarter of all visitors, far ahead of China and India.
 
-[Read the full guide](https://riserealbali.com/guides/bali-tourism-statistics/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-tourism-statistics/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Annual and monthly foreign arrivals are BPS Bali's direct-arrival counts, taken 
 - [Beyond Bali: Lombok, Sumba, Flores and Nusa Penida for Property Buyers](lombok-sumba-flores-property.md)
 - [Bali Land Prices by Area: Per-Are Rates and Trends](bali-land-prices.md)
 - [Bali Property Market Report 2026: Demand, Rents and Zoning](bali-property-market-report-2026.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

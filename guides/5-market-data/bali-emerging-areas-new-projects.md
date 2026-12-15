@@ -1,21 +1,10 @@
----
-title: "Where Bali's New Construction Is Going: Area Shares"
-description: "Bali new construction: Bukit holds 46.8% of 2027+ projects, Canggu–Seminyak 17.3%, and the Tabanan coast 15.1%, across 333 dated projects."
-canonical_url: "https://riserealbali.com/guides/bali-emerging-areas-new-projects/"
-language: en
-topics: ["Bali new construction", "area shares", "Airtable Projects", "Bukit", "research"]
-areas: []
-last_updated: "2026-10-29"
-author: "Dmitrii Rogov"
----
-
 # Where Bali's New Construction Is Going: Area Shares by Project Cohort
 
 > **Short answer**
 >
 > Among projects in the 2026 cohort, Bukit holds 37.5%, the Tabanan coast 22.1%, and Canggu–Seminyak 25.0%. In the 2027+ cohort, Bukit rises to 46.8%, while Canggu–Seminyak falls to 17.3%. These shares cover 333 Airtable projects with developer-stated dates. They show where supply is planned, not what buyers demand.
 
-[Read the full guide](https://riserealbali.com/guides/bali-emerging-areas-new-projects/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-emerging-areas-new-projects/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Airtable Projects, 765 records, October 2026. Lombok, Sumba, Sumbawa, an
 - [New Villa Developments in Bali Selling Now, by Area](new-villa-developments-bali.md)
 - [Bukit Apartments for Sale: Prices and Penthouses](bukit-apartments-for-sale.md)
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

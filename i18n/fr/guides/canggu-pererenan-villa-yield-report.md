@@ -1,21 +1,10 @@
----
-title: "Rendement d'une villa à Canggu et Pererenan : le calcul 2026"
-description: "Rendement locatif d’une villa à Canggu et Pererenan : revenus par zone, trois biens réels testés à 60–80 % d’occupation, 7,5 à 8,7 % net, érosion du bail."
-canonical_url: "https://riserealbali.com/fr/guides/canggu-pererenan-villa-yield-report/"
-language: fr
-topics: ["rendement locatif", "Canggu", "Pererenan", "rendement net", "érosion du bail"]
-areas: ["canggu", "pererenan"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Rendement locatif d'une villa à Canggu et Pererenan : le calcul 2026
 
 > **En bref**
 >
 > Dans notre scénario central, trois biens de Canggu et de Pererenan rapportent 7,5 à 8,7 % net par an à 70 % d'occupation, après gestion, entretien, vacance et 10 % d'impôt. Les mêmes biens affichent 12,4 à 14,5 % brut. Sur un bail de 25 à 27 ans, environ 4 points de ce rendement net correspondent à votre propre capital qui vous revient, selon notre calcul.
 
-[En savoir plus](https://riserealbali.com/fr/guides/canggu-pererenan-villa-yield-report/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/rendement-villas-canggu-pererenan/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Prenez la moyenne du secteur, environ 36 %, comme plancher, et 60 à 70 % pour
 ### La durée du bail influe-t-elle sur le rendement ?
 
 Oui. Sur un bail de 25 ans, environ 4 % du prix s'érodent chaque année en ligne droite. Retranchez ce chiffre du rendement net pour voir ce que vous gagnez au-delà de votre propre capital. Une prolongation prévue au contrat réduit l'érosion de moitié ou plus.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

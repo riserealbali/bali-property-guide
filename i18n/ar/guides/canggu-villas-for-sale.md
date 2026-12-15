@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في كانجو: الأسعار وغرف النوم ومدة الإيجار"
-description: "فلل للبيع في كانجو: الوسيط 6.20 مليار روبية عبر 59 نوع وحدة. الأسعار حسب عدد غرف النوم ومرحلة البناء، والعقارات الجاهزة، والإيجار الطويل والتملك الحر."
-canonical_url: "https://riserealbali.com/ar/guides/canggu-villas-for-sale/"
-language: ar
-topics: ["فلل للبيع في كانجو", "كانجو", "أبحاث", "فلل", "أسعار"]
-areas: ["canggu"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في كانجو: أسعار 59 نوع وحدة، وغرف النوم ومدة الإيجار
 
 > **باختصار**
 >
 > وسيط سعر الفيلا في كانجو 6.20 مليار روبية، بحسب 59 نوع وحدة في قاعدة بيانات Rise Real Bali بتاريخ 24 أكتوبر 2026. النصف الأوسط بين 4.41 مليار و10.97 مليار روبية. وسيط سعر المتر المربع 39.8 مليون روبية. 25 نوع وحدة مكتملة، والباقي قيد الإنشاء.
 
-[المزيد](https://riserealbali.com/ar/guides/canggu-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/canggu-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كم عدد المشاريع المدرجة؟
 
 36 مشروعاً، و45 نوع وحدة مُعلَّمة كمعروضة للبيع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

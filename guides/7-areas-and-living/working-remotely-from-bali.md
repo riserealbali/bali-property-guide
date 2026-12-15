@@ -1,21 +1,10 @@
----
-title: "Working From Bali: Remote-Worker Visa, Internet and What's Legal"
-description: "Who can legally work from Bali, the E33G remote-worker permit in rupiah, measured internet speeds, home plan prices and time-zone overlap with your team."
-canonical_url: "https://riserealbali.com/guides/working-remotely-from-bali/"
-language: en
-topics: ["remote work", "E33G", "digital nomad visa", "internet", "work permit"]
-areas: ["berawa", "canggu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Working remotely from Bali: the visa, the internet and where the legal line sits
 
 > **Short answer**
 >
 > You can work remotely from Bali legally if your employer and clients are abroad, on the E33G remote-worker permit: foreign income of about Rp 1.07 bn a year and a one-year term. Working for anyone in Indonesia on a tourist visa is a crime carrying up to five years in prison and a Rp 500 million fine.
 
-[Read the full guide](https://riserealbali.com/guides/working-remotely-from-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/working-remotely-from-bali/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Criminal penalties come from the text of the Immigration Law 6/2011. Permit cond
 - [Seminyak vs Canggu: Where to Live, Stay and Invest](seminyak-vs-canggu.md)
 - [Ubud vs Canggu: Rents, Yields and Who Each Suits](ubud-vs-canggu.md)
 - [Uluwatu vs Canggu: Rent, Prices and Daily Life](uluwatu-vs-canggu.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

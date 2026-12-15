@@ -1,21 +1,10 @@
----
-title: "Leasehold o plena propiedad en Bali: qué compras y cuánto cuesta"
-description: "Leasehold o freehold en Bali: qué es el leasehold, precios de entrada, mínimos del Hak Pakai y por qué su rentabilidad parece más alta de lo que es."
-canonical_url: "https://riserealbali.com/es/guides/leasehold-vs-freehold-bali/"
-language: es
-topics: ["leasehold", "freehold", "Hak Pakai", "rentabilidad del alquiler", "comprar en Bali"]
-areas: ["ungasan", "bingin", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Leasehold o plena propiedad (freehold) en Bali: qué compras de verdad y cuánto cuesta
 
 > **En resumen**
 >
 > El leasehold cuesta menos porque compras un número de años, no el suelo. Por eso su rentabilidad parece más alta, aunque parte de ella es tu capital que se va consumiendo hasta cero. El Hak Pakai o el HGB a través de una PT PMA cuestan más de entrada y duran hasta 80 años. Si vas a mantener la villa menos de unos 15 años, casi siempre gana el leasehold.
 
-[Leer más](https://riserealbali.com/es/guides/leasehold-vs-freehold-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/leasehold-freehold-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Depende del plazo y de la zona, así que no damos un descuento único. Compara e
 ### ¿Es mala compra un leasehold de 20 años?
 
 No por sí mismo. Debería costar bastante menos que uno de 30 años sobre una villa parecida, y los ingresos se calculan solo sobre esos 20 años. El riesgo es pagar precio de 30 años por 20.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

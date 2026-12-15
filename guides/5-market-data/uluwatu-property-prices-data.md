@@ -1,21 +1,10 @@
----
-title: "Uluwatu Property Prices: Data From 79 Projects"
-description: "Uluwatu and Bukit price per m² in 2026: median Rp 58.6 mn across 79 new-build projects. Pecatu, Bukit, villa vs apartment. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/uluwatu-property-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "Uluwatu", "Bukit", "new builds"]
-areas: ["uluwatu", "pecatu", "bingin"]
-last_updated: "2026-10-13"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Uluwatu Cost? Prices From 79 New-Build Projects on the Bukit
 
 > **Short answer**
 >
 > The median asking price per square meter in Uluwatu and Bukit new builds is Rp 58.6 mn, from 255 unit types in 79 projects in the Rise Real Bali database as of 13 October 2026. An apartment meter costs Rp 69.3 mn, a villa meter Rp 43.9 mn. Half of unit types cost Rp 2.46 bn to Rp 5.66 bn.
 
-[Read the full guide](https://riserealbali.com/guides/uluwatu-property-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/uluwatu-property-prices-data/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

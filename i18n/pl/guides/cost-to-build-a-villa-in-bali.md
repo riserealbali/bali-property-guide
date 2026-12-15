@@ -1,21 +1,10 @@
----
-title: "Ile kosztuje budowa domu na Bali: cena za m² i dodatki"
-description: "Koszt budowy domu na Bali za m², udziały etapów, ceny basenów, honoraria architekta, pozwolenia i przykładowy budżet willi 200 m²."
-canonical_url: "https://riserealbali.com/pl/guides/cost-to-build-a-villa-in-bali/"
-language: pl
-topics: ["koszt budowy", "budowa willi", "cena za m²", "basen", "PBG"]
-areas: ["pererenan", "canggu", "seseh"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Ile kosztuje budowa domu na Bali: stawki za m² i pozycje, które się dokładają
 
 > **W skrócie**
 >
 > Budowa willi na Bali kosztuje ok. Rp 5,5–15 mln za m² u indonezyjskich wykonawców i Rp 15–44 mln za m² w firmach prowadzonych przez obcokrajowców, bez gruntu (cenniki 2026 r.). Fundament i konstrukcja to 30–35% budżetu. Meble dokładają kolejne 20–35%, a materiały budowlane podrożały o 9,52% rok do roku do sierpnia 2026 r. (BPS).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/cost-to-build-a-villa-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ile-kosztuje-budowa-domu-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Od fundamentu do odbioru ok. 10–16 miesięcy, a licząc projekt i pozwolenia �
 ### Czy taniej jest zbudować willę na Bali, czy ją kupić?
 
 Na papierze budowa zwykle kosztuje 25–40% mniej niż kupno porównywalnej gotowej willi. Ta oszczędność kosztuje 12–18 miesięcy bez przychodu z najmu, ryzyko budowy i sporo własnego czasu.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

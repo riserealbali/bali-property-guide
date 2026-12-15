@@ -1,21 +1,10 @@
----
-title: "Bali Villa Running Costs: Utilities, Pool, Staff and Upkeep"
-description: "What a Bali pool villa costs to run: electricity tariffs, water, staff wages, pool service, mold control and the repairs that come in years three to five."
-canonical_url: "https://riserealbali.com/guides/bali-villa-running-costs/"
-language: en
-topics: ["running costs", "electricity", "water", "staff", "mold"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali villa running costs: utilities, pool, staff and upkeep
 
 > **Short answer**
 >
 > Running a one- to three-bedroom pool villa in Bali costs about Rp 10.5–18.2 million a month before management fees (Alpha Partner Bali, May 2026). Staff are the biggest line. Power costs Rp 1,699.53 per kWh on connections of 3,500 VA or more (PLN, third quarter of 2026).
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-running-costs/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-running-costs/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Electricity rates come from PLN's tariff document for July–September 2026, sig
 - [Bali Villa Rental Yield by Area: Gross vs Net](bali-villa-rental-yield.md)
 - [Bali Villa ROI: Where the Return Actually Comes From](../6-rental-yields/bali-villa-roi.md)
 - [Large Villa in Bali: 6–8 Bedrooms, Prices and Costs](../6-rental-yields/large-villa-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

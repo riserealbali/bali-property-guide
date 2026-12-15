@@ -1,21 +1,10 @@
----
-title: "Living in Bali: The Pros and Cons Owners Don't Hear From Brochures"
-description: "Is Bali safe to live? Traffic, rabies, dengue, trash season, earthquakes, inflation and visa rules, weighed against the upside, with dates and sources."
-canonical_url: "https://riserealbali.com/guides/living-in-bali-pros-and-cons/"
-language: en
-topics: ["living in Bali", "safety", "health", "traffic", "visas"]
-areas: ["sanur", "canggu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Living in Bali: the pros and cons, measured rather than felt
 
 > **Short answer**
 >
 > Bali is safe by crime standards and risky by road standards. The measurable downsides are traffic, with 4.7 million vehicles for about 4.4 million people, rabies, with 45,365 animal bites from January to early August 2026, and yearly visa paperwork. The upsides are lower living costs, same-day private doctors and a large expat community.
 
-[Read the full guide](https://riserealbali.com/guides/living-in-bali-pros-and-cons/)
+Source: Rise Real Bali, https://riserealbali.com/guides/living-in-bali-pros-and-cons/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ We built this list from official statistics with dates: the provincial health of
 - [International Schools in Bali: Fees, Curricula and Waitlists](bali-international-schools.md)
 - [The Banjar in Bali: What Foreign Owners Pay](banjar-bali-guide.md)
 - [Sanur Property for Sale: Prices, Rents and Who Should Buy](sanur-property.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

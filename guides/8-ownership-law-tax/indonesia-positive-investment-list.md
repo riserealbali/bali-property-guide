@@ -1,21 +1,10 @@
----
-title: "Indonesia Positive Investment List: Open and Closed Sectors"
-description: "Which sectors Indonesia bars to foreign investors, PT PMA capital rules, KBLI codes and the 18 codes Bali shut to new foreign companies in 2026."
-canonical_url: "https://riserealbali.com/guides/indonesia-positive-investment-list/"
-language: en
-topics: ["Positive list", "PT PMA", "KBLI", "Foreign investment", "Bali"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Indonesia's positive investment list: open sectors, closed sectors and the Bali exception
 
 > **Short answer**
 >
 > Six sectors are closed outright under Indonesia's positive investment list (Perpres 10/2021, amended by Perpres 49/2021), and the rest are open, many to full foreign ownership. A PT PMA needs Rp 2.5 billion paid in and planned investment above Rp 10 billion for each business code and site. Bali has blocked new foreign companies in 18 codes since May 2026.
 
-[Read the full guide](https://riserealbali.com/guides/indonesia-positive-investment-list/)
+Source: Rise Real Bali, https://riserealbali.com/guides/indonesia-positive-investment-list/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ List contents come from Perpres 10/2021 and 49/2021 as published on the national
 - [Fractional Villa Ownership in Bali: How the Law Treats It](fractional-ownership-bali.md)
 - [Bali Freehold Property: What's for Sale and Prices](../5-market-data/bali-freehold-property-data.md)
 - [Business in Indonesia for Foreigners: Where They Invest Beyond Villas](../5-market-data/business-in-indonesia-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

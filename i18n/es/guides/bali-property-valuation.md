@@ -1,21 +1,10 @@
----
-title: "Cuánto vale una villa en Bali y cómo valorarla"
-description: "Cuánto vale una villa en Bali: comparables, ingresos y coste de reconstrucción con un ejemplo en rupias, qué es el NJOP y cuándo hace falta un tasador."
-canonical_url: "https://riserealbali.com/es/guides/bali-property-valuation/"
-language: es
-topics: ["valoración", "precio por m²", "NJOP", "leasehold", "tasación"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Cuánto vale una villa en Bali: cómo comprobar si el precio es justo
 
 > **En resumen**
 >
 > Una villa en Bali se valora con tres cálculos: comparables, ingresos por alquiler y coste de reconstrucción. Nuestro ejemplo en leasehold pide Rp 5.400 millones. Los comparables dan Rp 4.700 millones, reconstruirla costaría Rp 3.750 millones y el alquiler sostiene Rp 3.100 millones. Da más peso a los comparables, ajustados por los años de leasehold que quedan.
 
-[Leer más](https://riserealbali.com/es/guides/bali-property-valuation/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/cuanto-vale-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Normalmente no. Un tasador de una KJPP resulta útil cuando un banco o la agenci
 ### ¿Cómo influye el leasehold que queda en el valor de una villa?
 
 En línea recta, el valor sigue los años que quedan: una villa con 20 años vale cuatro quintos de la misma villa con 25. Los compradores castigan más los plazos cortos, sobre todo por debajo de unos 20 años (Propertia, marzo de 2026). Una prórroga por escrito a precio fijo suaviza la caída.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Prawnik przy zakupie nieruchomości na Bali: rola i koszt"
-description: "Kto może być Twoim prawnikiem przy zakupie nieruchomości na Bali, co sprawdza, ile bierze według cenników z 2026 r. (Rp 5–30 mln) i 15 pytań przed podpisem."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-lawyer/"
-language: pl
-topics: ["prawnik od nieruchomości", "due diligence prawne", "advokat", "pisemne zlecenie", "przegląd umowy leasehold"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Czy przy zakupie nieruchomości na Bali potrzebny jest prawnik? Co sprawdza i ile bierze
 
 > **W skrócie**
 >
 > Prawnik kupującego na Bali pracuje wyłącznie dla Ciebie. To licencjonowany indonezyjski advokat, który sprawdza tytuł, uprawnienia sprzedającego, strefę, pozwolenia i umowę. Zagraniczni prawnicy nie mogą praktykować indonezyjskiego prawa (ustawa 18/2003). Opublikowane cenniki z 2026 r. podają za przegląd ryczałtowy Rp 5–30 mln. Notariusz natomiast musi być bezstronny.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-lawyer/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/prawnik-przy-zakupie-nieruchomosci-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Dwa przewodniki cenowe z 2026 r. podają ryczałt Rp 5–20 mln (czerwiec) i Rp 
 ### Jakie prawo reguluje zakup nieruchomości na Bali?
 
 Na całej wyspie obowiązuje krajowe prawo indonezyjskie. Podstawowa ustawa agrarna (5/1960) określa prawa do gruntu, PP 24/1997 reguluje rejestrację i akty PPAT, a PP 16/2021 pozwolenia budowlane. Przepisy prowincji Bali dodają zasady zagospodarowania. Prawnik czyta je razem z Twoją umową.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

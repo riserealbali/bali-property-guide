@@ -1,21 +1,10 @@
----
-title: "Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms"
-description: "Apartments for sale in Nuanu, Bali: 26 studios, apartments, and penthouses from Rp 1.94 bn. Prices by type, build stage, and lease term."
-canonical_url: "https://riserealbali.com/guides/nuanu-apartments-for-sale/"
-language: en
-topics: ["Nuanu apartments for sale", "Nuanu", "apartments", "studios", "research"]
-areas: ["cemagi", "seseh"]
-last_updated: "2026-11-16"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Nuanu: 26 Studios, Apartments, and Penthouses
 
 > **Short answer**
 >
 > Apartments for sale in Nuanu, Bali, range from Rp 1.94 bn to Rp 37.17 bn across 26 units in 6 projects. Studios cost Rp 1.94–3.81 bn, and apartments Rp 2.57–7.69 bn. Stated lease terms run 27 to 60 years. The figures come from the Rise Real Bali snapshot of 16 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/nuanu-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nuanu-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 16 November 2026. Main sample: 
 - [Canggu Apartments and Studios for Sale: Prices](canggu-apartments-for-sale.md)
 - [Sanur Apartments for Sale: Studios, Lofts, Townhouses](sanur-apartments-for-sale.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

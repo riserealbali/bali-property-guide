@@ -1,21 +1,10 @@
----
-title: "Bali Property Market Report 2026: Demand, Rents and Zoning"
-description: "Bali property market 2026: flat arrivals, revenue per rental down 18–28%, zoning shares by area, the new rental rules and home prices up 1.02% a year."
-canonical_url: "https://riserealbali.com/guides/bali-property-market-report-2026/"
-language: en
-topics: ["property market", "market report", "rental revenue", "zoning", "2026"]
-areas: ["canggu", "pererenan", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali property market report 2026: demand, rents and zoning
 
 > **Short answer**
 >
 > The Bali property market in 2026 is flat on demand and crowded on supply. Foreign arrivals for January to July were 1.98% below 2025 (BPS Bali), while Pererenan's listing count rose 45.6% and each listing earned 27.9% less (AirROI). Home prices in Bali rose 1.02% a year (Bank Indonesia, Q2 2026).
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-market-report-2026/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-market-report-2026/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Arrivals are BPS Bali's direct foreign-arrival counts for 2025 and January–Jul
 - [Bali New-Build Prices: Data From 395 Projects](../5-market-data/bali-new-build-prices-2026.md)
 - [Bali New-Build Zoning: Data From 486 Projects](../5-market-data/bali-zoning-permits-data.md)
 - [Common Mistakes Buying Property in Bali (and Their Cost)](../8-ownership-law-tax/common-mistakes-buying-property-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

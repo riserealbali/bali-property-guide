@@ -1,21 +1,10 @@
----
-title: "Vérifications préalables (due diligence) à Bali : la liste avant de verser un acompte"
-description: "Vérifier un certificat foncier à Bali : ce que couvre le contrôle du bureau foncier (Rp 50 000), pourquoi le girik ne compte plus, checklist avant l’acompte."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-due-diligence-checklist/"
-language: fr
-topics: ["due diligence", "certificat foncier", "girik", "PPAT", "arnaques"]
-areas: ["uluwatu", "pecatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Due diligence immobilière à Bali : ce qu'il faut vérifier avant de verser un acompte
 
 > **En bref**
 >
 > Les vérifications préalables (due diligence) sur un bien à Bali commencent par le certificat foncier. Une consultation gratuite dans l'appli Sentuh Tanahku de l'agence foncière indique le type de titre, la surface et la durée, et une vérification officielle au bureau foncier coûte Rp 50 000 selon le PP 128/2015. Les hypothèques et autres charges, le zonage et les permis demandent des contrôles distincts, tous avant l'acompte.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-due-diligence-checklist/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/due-diligence-immobilier-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Non. Selon la loi agraire de base, tout transfert de pleine propriété à un é
 ### À quel moment faire les vérifications préalables (due diligence) ?
 
 Avant l'acompte de réservation, tant que vous pouvez encore renoncer sans frais. Dès que l'argent part, votre marge de manœuvre fond et un éventuel remboursement dépend de la rédaction du contrat. Un contrôle de base du titre, du zonage et des permis prend quelques jours.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

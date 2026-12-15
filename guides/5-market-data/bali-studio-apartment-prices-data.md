@@ -1,21 +1,10 @@
----
-title: "Bali Studio Apartment Prices: 100 Studios in Data"
-description: "A Bali new-build studio costs a median Rp 2.30 bn for 36 m². 100 studios by area, stage and lease. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-studio-apartment-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "studios", "new builds", "apartments"]
-areas: ["canggu", "ungasan", "kerobokan", "nuanu"]
-last_updated: "2026-10-20"
-author: "Dmitrii Rogov"
----
-
 # How Much Does a Studio in Bali Cost? Prices, Sizes and Areas of 100 New-Build Studios
 
 > **Short answer**
 >
 > A new-build studio in Bali costs a median Rp 2.30 bn, based on 100 studios in the Rise Real Bali database as of 20 October 2026. The median size is 36 m² and the square meter costs Rp 63.2 mn. A one-bedroom apartment costs Rp 2.57 bn for 42 m². Canggu has the most studios.
 
-[Read the full guide](https://riserealbali.com/guides/bali-studio-apartment-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-studio-apartment-prices-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md)
 - [Bali Townhouse and Penthouse Prices in Data](bali-townhouse-penthouse-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

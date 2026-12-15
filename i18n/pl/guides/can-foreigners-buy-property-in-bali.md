@@ -1,21 +1,10 @@
----
-title: "Czy obcokrajowiec może kupić dom na Bali? Co naprawdę pozwala prawo"
-description: "Czy obcokrajowiec może kupić dom na Bali? Tak, ale nie na własność. Leasehold, Hak Pakai i PT PMA: progi cen, okresy i wymóg wizy."
-canonical_url: "https://riserealbali.com/pl/guides/can-foreigners-buy-property-in-bali/"
-language: pl
-topics: ["kupujący z zagranicy", "Hak Pakai", "leasehold", "PT PMA", "prawo gruntowe Bali"]
-areas: ["kedungu", "canggu", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Czy obcokrajowiec może kupić dom na Bali? Tak, trzema legalnymi drogami
 
 > **W skrócie**
 >
 > Tak, ale nie na własność w pełnym znaczeniu. Indonezyjska ustawa agrarna (5/1960) zastrzega pełną własność, Hak Milik, dla obywateli. Obcokrajowiec kupuje przez umowę leasehold, prawo użytkowania na siebie (Hak Pakai) dostępne dla rezydentów do 80 lat, albo przez własną spółkę PT PMA, która ma prawo zabudowy (HGB). Około dziewięciu na dziesięć ofert w naszym katalogu to leasehold.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/can-foreigners-buy-property-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/czy-obcokrajowiec-moze-kupic-dom-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Zwykle leasehold. Nie ma kontroli zezwoleń ani ceny minimalnej – tylko umowa 
 ### Czy mogę sprzedać leasehold przed jego zakończeniem?
 
 Tak, jeśli umowa dopuszcza cesję. Kupujący płaci za lata, które Ci zostały, więc cena spada wraz ze skracającym się okresem.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

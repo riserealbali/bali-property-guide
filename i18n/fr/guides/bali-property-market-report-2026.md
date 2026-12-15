@@ -1,21 +1,10 @@
----
-title: "Marché immobilier de Bali en 2026 : demande, loyers et zonage"
-description: "Marché immobilier de Bali en 2026 : arrivées stables, revenu locatif en baisse de 18 à 28 %, zonage par quartier, règles de location, prix +1,02 % par an."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-market-report-2026/"
-language: fr
-topics: ["marché immobilier", "rapport de marché", "revenus locatifs", "zonage", "2026"]
-areas: ["canggu", "pererenan", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Marché immobilier à Bali en 2026 : demande, revenus locatifs et zonage
 
 > **En bref**
 >
 > Le marché immobilier de Bali en 2026 stagne côté demande et déborde côté offre. Les arrivées étrangères de janvier à juillet sont inférieures de 1,98 % à celles de 2025 (BPS Bali), tandis que le nombre d'annonces à Pererenan a progressé de 45,6 % et que chaque annonce a rapporté 27,9 % de moins (AirROI). Les prix des logements à Bali ont augmenté de 1,02 % sur un an (Bank Indonesia, T2 2026).
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-market-report-2026/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/marche-immobilier-bali-2026/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ La Perda 4/2026 est entrée en vigueur le 24 février : elle limite la construc
 ### Comment vérifier qu'une villa de Bali se trouve dans la bonne zone ?
 
 Cherchez la parcelle dans l'OSS et dans le plan de zonage détaillé de la régence (RDTR). Badung, Denpasar et Gianyar sont entièrement cartographiées. Nous faisons ce contrôle gratuitement avant que vous versiez un acompte.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

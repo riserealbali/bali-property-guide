@@ -1,21 +1,10 @@
----
-title: "Ungasan Villas for Sale: Prices, Bedrooms and Lease Terms"
-description: "Ungasan villas cost a median Rp 5.18 bn across 38 unit types in 19 projects. Compare bedrooms, lease terms, floor area, build stages, and pools."
-canonical_url: "https://riserealbali.com/guides/ungasan-villas-for-sale/"
-language: en
-topics: ["Ungasan villas for sale", "Ungasan", "villas", "research", "prices"]
-areas: ["ungasan"]
-last_updated: "2026-10-30"
-author: "Dmitrii Rogov"
----
-
 # Ungasan Villas for Sale: 38 Unit Types by Bedrooms and Lease Term
 
 > **Short answer**
 >
 > A villa in Ungasan has a median price of Rp 5.18 bn. This figure covers 38 unit types in 19 Rise Real Bali projects, using the catalog snapshot from 24 October 2026. The middle half of prices ranges from Rp 4.69 bn to Rp 7.99 bn. Across 18 two-bedroom villas, the median is Rp 4.78 bn.
 
-[Read the full guide](https://riserealbali.com/guides/ungasan-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ungasan-villas-for-sale/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Bukit Villas for Sale Outside Uluwatu: Prices](bukit-villas-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Bukit Apartments for Sale: Prices and Penthouses"
-description: "Apartments for sale on the Bukit, Bali: 19 apartments and penthouses in 6 projects, median Rp 2.04 bn. Prices by type and stage."
-canonical_url: "https://riserealbali.com/guides/bukit-apartments-for-sale/"
-language: en
-topics: ["Bukit apartments for sale", "Bukit", "apartments", "research"]
-areas: ["pandawa", "ungasan"]
-last_updated: "2026-11-20"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale on the Bukit: 19 Apartments and Penthouses
 
 > **Short answer**
 >
 > Apartments for sale on the Bukit, Bali, range from Rp 1.59 bn to Rp 4.25 bn across 19 units in 6 projects. The median asking price is Rp 2.04 bn. Listed sizes run from 25 m² to 126 m². 17 units are sold off-plan and 2 are completed. The figures come from the Rise Real Bali snapshot of 20 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bukit-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bukit-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 20 November 2026. Main sample: 
 - [Ungasan Apartments for Sale: Prices and Lease Terms](ungasan-apartments-for-sale.md)
 - [Off-Plan Apartments for Sale in Bali: Prices](bali-off-plan-apartments-for-sale.md)
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

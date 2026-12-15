@@ -1,21 +1,10 @@
----
-title: "Bali Real Estate Agent: License, Commission, How to Vet"
-description: "What the law requires of a Bali real estate agent, how to verify one in AHU and OSS, what agents charge foreign buyers and where your money should go."
-canonical_url: "https://riserealbali.com/guides/bali-real-estate-agent/"
-language: en
-topics: ["Real estate agent", "Commission", "Broker license", "AREBI", "Due diligence"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-11-07"
-author: "Dmitrii Rogov"
----
-
 # Bali real estate agent: what the law requires and what they charge
 
 > **Short answer**
 >
 > A legitimate Bali real estate agent works for a company holding an NIB under the brokerage activity code, with brokers certified by BNSP. Trade Regulation 33/2025 requires a written contract and sets a 2–5% sales commission range for the domestic market. On sales to international buyers, commission averages 5–7%, and the seller always pays it. Your payments go to a notary or developer account, never an agent's personal account.
 
-[Read the full guide](https://riserealbali.com/guides/bali-real-estate-agent/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-real-estate-agent/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ The legal framework comes from the BPK registry entry for Trade Regulation 33/20
 - [Bali Property Transaction Support: What a Buyer's Agent Handles](bali-property-transaction-support.md)
 - [Bali Property Due Diligence: The Checklist Before You Pay a Deposit](../2-checks/bali-property-due-diligence-checklist.md)
 - [Bali Property Lawyer: Role, Fees and How to Choose One](bali-property-lawyer.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

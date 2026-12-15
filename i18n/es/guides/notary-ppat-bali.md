@@ -1,21 +1,10 @@
----
-title: "Notario y PPAT en Bali: qué hacen y cuánto cobran"
-description: "Qué firma el notario en Bali y qué el PPAT, los topes legales de honorarios (del 1 al 0,25 %), impuestos del 2,5 y el 5 %, plazos del BPN y cómo verificarlos."
-canonical_url: "https://riserealbali.com/es/guides/notary-ppat-bali/"
-language: es
-topics: ["notario", "PPAT", "honorarios", "BPHTB", "registro del suelo"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Notario y PPAT en Bali: quién firma qué y los topes legales de honorarios
 
 > **En resumen**
 >
 > El notario (Notaris) redacta contratos, poderes, escrituras de sociedades y contratos de leasehold según la Ley 30/2004. El PPAT solo firma las escrituras que cambian el registro del suelo, como una compraventa o la concesión de un Hak Pakai, según el PP 24/2016. Un PPAT no puede cobrar más del 1 % del precio de la escritura, y menos en operaciones grandes.
 
-[Leer más](https://riserealbali.com/es/guides/notary-ppat-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/notario-ppat-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No. El leasehold es un contrato notarial y no entra en el registro del suelo, y 
 ### ¿Cómo compruebo que un notario de Bali está habilitado?
 
 Busca su nombre en AHU Online, el registro de notarios del Ministerio de Justicia, o en el registro de PPAT del ministerio del suelo, y pide una copia de su resolución de nombramiento.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

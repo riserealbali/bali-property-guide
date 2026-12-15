@@ -1,21 +1,10 @@
----
-title: "معدلات إشغال الفلل في بالي والموسمية"
-description: "إشغال فلل بالي: 36% للإعلان المتوسط، و60–75% للفيلا المُدارة، وإشغال الفنادق حسب الشهر، وأثر موسم الأمطار على الدخل."
-canonical_url: "https://riserealbali.com/ar/guides/bali-villa-occupancy-rates/"
-language: ar
-topics: ["الإشغال", "الموسمية", "موسم الأمطار", "الموسم المرتفع", "نيبي"]
-areas: ["uluwatu", "pererenan", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # معدلات إشغال الفلل في بالي والموسمية
 
 > **باختصار**
 >
 > ملأ التأجير قصير المدى المتوسط في بالي 36% من الليالي خلال الأشهر الاثني عشر حتى سبتمبر 2026 (AirROI)، وسجّلت مناطق الفلل الرئيسية 36–46%. تراوحت الفنادق المصنَّفة بين 46.6% في مارس 2025 و69.5% في أغسطس من العام نفسه (BPS Bali). تبلغ الفلل المُدارة جيداً 60–75% سنوياً. فبراير ومارس هما الأضعف.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-villa-occupancy-rates/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-villa-occupancy-rates/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل يجب أن أتجنب الشراء قبل الموسم المنخفض؟
 
 يمكنك الشراء في أي شهر. التوقيت يهم للإطلاق: الفيلا التي تبدأ التأجير بين أبريل ويونيو تجمع مراجعات قبل الذروة، بينما تبدأ التي تفتتح في نوفمبر في أضعف ربع سنة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

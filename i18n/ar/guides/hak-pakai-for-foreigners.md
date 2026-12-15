@@ -1,21 +1,10 @@
----
-title: "Hak Pakai للأجانب: حق الانتفاع مقارنة بـ HGB وHak Milik"
-description: "Hak Pakai للأجانب: من يستوفي الشروط، حد 5 مليار روبية في بالي، لماذا المدة 80 أو 30 سنة، ومقارنته بـ HGB وHak Milik."
-canonical_url: "https://riserealbali.com/ar/guides/hak-pakai-for-foreigners/"
-language: ar
-topics: ["Hak Pakai", "التملك الحر", "Hak Milik", "حقوق الأرض", "المشتري الأجنبي"]
-areas: ["nyanyi", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Hak Pakai للأجانب: كيف يعمل حق الانتفاع مقارنة بـ HGB وHak Milik
 
 > **باختصار**
 >
 > Hak Pakai حق انتفاع مسجَّل باسم المقيم الأجنبي في هيئة الأراضي الإندونيسية. على أرض الدولة يصل إلى 80 سنة على ثلاث مراحل (PP 18/2021). في بالي يقتصر على منازل سعرها من 5 مليار روبية وشقق من 2 مليار روبية (قرار وزاري 1241/2022).
 
-[المزيد](https://riserealbali.com/ar/guides/hak-pakai-for-foreigners/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/hak-pakai-for-foreigners/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### كيف أتحقق من شهادة أرض في بالي بنفسي؟
 
 استخدم تطبيق Sentuh Tanahku برقم الشهادة، أو خريطة bhumi.atrbpn.go.id. كلاهما يُظهر الحائز والمساحة والإحداثيات والرهون، مجاناً.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

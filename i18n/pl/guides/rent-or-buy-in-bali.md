@@ -1,21 +1,10 @@
----
-title: "Wynajmować czy kupić na Bali: rachunek na pięć lat"
-description: "Wynajem czy zakup willi na Bali w 5 lat: czynsze według lokalizacji, realny koszt posiadania leasehold i ile miesięcy wynajmu domyka różnicę."
-canonical_url: "https://riserealbali.com/pl/guides/rent-or-buy-in-bali/"
-language: pl
-topics: ["wynajem czy zakup", "najem długoterminowy", "leasehold", "Canggu", "koszty życia"]
-areas: ["canggu", "pererenan", "ubud", "umalas"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Wynajmować czy kupić na Bali: rachunek na pięć lat
 
 > **W skrócie**
 >
 > Dla domu, w którym mieszkasz, zwykle wygrywa wynajem. Roczna umowa na willę z dwiema sypialniami w Canggu kosztuje ok. Rp 337 mln rocznie. Posiadanie podobnej willi leasehold za Rp 5 mld kosztuje ok. Rp 420 mln rocznie – utrata wartości leasehold, utrzymanie i koszty startowe (nasz model). Wynajmowanie willi przez ok. trzy miesiące w roku domyka tę różnicę.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/rent-or-buy-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wynajac-czy-kupic-dom-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zgodnie z art. 1576 indonezyjskiego kodeksu cywilnego sprzedaż nie kończy istn
 ### Czy cudzoziemiec może kupić dom na Bali bez zezwolenia na pobyt?
 
 Tak, przez leasehold. Prawo użytkowania (Hak Pakai) wymaga zezwolenia na pobyt. Nierezydent płaci też 20% podatku u źródła od przychodu z najmu zamiast 10% podatku zryczałtowanego dla rezydentów.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "¿Hipoteca para comprar en Bali? Las opciones de financiación que existen"
-description: "Por qué un leasehold no lleva hipoteca indonesia, quién financia un Hak Pakai, la tarifa de BCA (1,23 % frente a 11 % variable) y el plan de la promotora."
-canonical_url: "https://riserealbali.com/es/guides/bali-mortgage-for-foreigners/"
-language: es
-topics: ["hipoteca", "financiación", "plan de pagos", "Hak Tanggungan", "Hak Pakai"]
-areas: ["ungasan", "nyanyi"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # ¿Hipoteca para comprar en Bali? Las opciones de financiación que existen de verdad
 
 > **En resumen**
 >
 > En la práctica, no. Los bancos indonesios prestan sobre un título inscrito, y la mayoría de los extranjeros compran villas en Bali en leasehold, que no se puede pignorar. Un extranjero residente con KITAS o KITAP puede financiar una propiedad en Hak Pakai a través de algún programa puntual, como el plan sharia de Permata para trabajadores extranjeros. La mayoría de los compradores usa el plan de pagos de la promotora o pide un préstamo en España.
 
-[Leer más](https://riserealbali.com/es/guides/bali-mortgage-for-foreigners/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/hipoteca-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, y es la vía habitual en villas sobre plano, con planes de 12 a 24 meses li
 ### ¿Puedo usar una hipoteca española para comprar en Bali?
 
 No contra la propiedad de Bali. La vía práctica es pedir un préstamo con garantía de una vivienda que ya tengas en España, y pagar la villa al contado.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

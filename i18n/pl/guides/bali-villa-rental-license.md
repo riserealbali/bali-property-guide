@@ -1,21 +1,10 @@
----
-title: "Licencja na najem krótkoterminowy na Bali: co jest potrzebne"
-description: "Co jest potrzebne, żeby wynajmować willę na Bali krótkoterminowo: NIB przez OSS, KBLI 55193 a pondok wisata, PBG i SLF oraz delisting od sierpnia 2026."
-canonical_url: "https://riserealbali.com/pl/guides/bali-villa-rental-license/"
-language: pl
-topics: ["licencja na najem", "NIB", "KBLI 55193", "pondok wisata", "Airbnb"]
-areas: ["seminyak", "berawa"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Licencja na najem willi na Bali: co jest potrzebne, żeby wynajmować krótkoterminowo
 
 > **W skrócie**
 >
 > Żeby legalnie wynajmować willę na Bali krótkoterminowo, operator potrzebuje NIB z systemu OSS pod właściwym kodem działalności, KBLI 55193 dla willi, na budynku z PBG i SLF, w strefie dopuszczającej zakwaterowanie. Indonezyjskie Ministerstwo Turystyki wyznaczyło 1 sierpnia 2026 r. jako start delistingu niezalicencjonowanych operatorów z platform rezerwacyjnych.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-villa-rental-license/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/licencja-najem-krotkoterminowy-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie znaleźliśmy zweryfikowanych kar pieniężnych. Rozporządzenie Ministra Tu
 ### Moja willa stoi na dawnym polu ryżowym. Czy to problem dla licencjonowania?
 
 Może być. Licencja nie legalizuje użytkowania w strefie, która go zakazuje, a Perda Bali 4/2026 ogranicza przekształcanie produktywnego gruntu w wille. Sprawdź strefę działki osobno od licencji.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

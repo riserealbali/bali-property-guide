@@ -1,21 +1,10 @@
----
-title: "Bali Beachfront Land: 100 m Setback and Building Rules"
-description: "Bali beachfront land rules: 100 m coastal setback, cliffs, public access, PBG and SLF permits, asking prices and a buyer due diligence checklist."
-canonical_url: "https://riserealbali.com/guides/bali-beachfront-land-setback-rules/"
-language: en
-topics: ["Bali beachfront land", "100 m setback", "sempadan pantai", "coastal zoning", "PBG and SLF", "research"]
-areas: []
-last_updated: "2026-10-28"
-author: "Dmitrii Rogov"
----
-
 # Bali Beachfront Land: the 100 m Setback and What You Can Build
 
 > **Short answer**
 >
 > Bali's coastal strip must be at least 100 m wide, measured inland from the highest tide point. This rule comes from Perpres No. 51/2016, dated June 14, 2016. The province sets directions, while the regency or city records the exact boundary in its RTRW. A beachfront label does not make the waterfront buildable. Verify the plot coordinates, RDTR zoning, and official coastal boundary before you buy.
 
-[Read the full guide](https://riserealbali.com/guides/bali-beachfront-land-setback-rules/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-beachfront-land-setback-rules/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ The sources are Perpres No. 51/2016, Perda Provinsi Bali No. 2/2023, tarubali.ba
 - [Bali Land Size per Villa: 1–4 Bedrooms and a Pool](bali-land-size-per-villa.md)
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](bukit-uluwatu-land-prices.md)
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

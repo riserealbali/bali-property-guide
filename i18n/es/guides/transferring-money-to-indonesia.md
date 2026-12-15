@@ -1,21 +1,10 @@
----
-title: "Cómo enviar dinero de España a Indonesia para comprar y cobrar el alquiler"
-description: "Pagar una propiedad en Bali desde España: solo rupias, transferencias por tramos, límite de Rp 100 millones en efectivo, topes de Wise y cómo traer el alquiler."
-canonical_url: "https://riserealbali.com/es/guides/transferring-money-to-indonesia/"
-language: es
-topics: ["transferencia de dinero", "rupia", "declaración de efectivo", "repatriación", "cuenta bancaria"]
-areas: ["berawa", "jimbaran"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Cómo enviar dinero de España a Indonesia para comprar una villa, y cómo traer el alquiler de vuelta
 
 > **En resumen**
 >
 > Paga la propiedad en Bali por transferencia bancaria internacional, en rupias, a la cuenta indonesia que figura en el contrato, un envío por cada tramo. Cuenta con uno a cinco días hábiles por transferencia. Todo pago y contrato dentro de Indonesia tiene que estar en rupias según la norma del banco central indonesio. Llevar Rp 100 millones o más en efectivo hay que declararlo en la aduana, tanto al entrar en Indonesia como al salir de España con esa cantidad o su equivalente.
 
-[Leer más](https://riserealbali.com/es/guides/transferring-money-to-indonesia/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/enviar-dinero-indonesia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Solo con KITAS, KITAP o Golden Visa. La cuenta online de Bank Mandiri para extra
 ### ¿Puedo enviar a España el alquiler que cobro en Bali?
 
 Sí. Indonesia no pone tope a las salidas de dinero. Desde julio de 2026, los bancos piden documentos de respaldo, como tu contrato de arrendamiento o de gestión y los justificantes fiscales, una vez que una transferencia o la compra mensual de divisa supera ciertos límites.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Selling a Villa in Bali: Tax, Commission and Time on Market"
-description: "Selling a villa in Bali: 2.5% final tax on the price, leasehold assignment at 10% or 20%, 5% commission, notary caps, a Rp 5 bn example and time on market."
-canonical_url: "https://riserealbali.com/guides/selling-a-villa-in-bali/"
-language: en
-topics: ["selling", "capital gains tax", "PPh final", "commission", "leasehold"]
-areas: ["canggu", "ungasan", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Selling a villa in Bali: tax, commission and time on market
 
 > **Short answer**
 >
 > Selling a Bali title costs the seller 2.5% of the price in final income tax (PP 34/2016) and roughly 5% in agent's commission. With a notary budget of up to 1%, a Rp 5 bn sale leaves about 91.5% in hand. Lease assignments are often taxed as lease income, at 10% or 20%.
 
-[Read the full guide](https://riserealbali.com/guides/selling-a-villa-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/selling-a-villa-in-bali/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Tax rates come from PP 34/2016 on transfers of land and buildings and PP 34/2017
 - [Bali Villa Occupancy Rates and Seasonality](bali-villa-occupancy-rates.md)
 - [Bali Villa Running Costs: Utilities, Pool, Staff and Upkeep](bali-villa-running-costs.md)
 - [Bali Villa Rental Yield by Area: Gross vs Net](bali-villa-rental-yield.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

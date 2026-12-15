@@ -1,21 +1,10 @@
----
-title: "Property for Sale in Jimbaran, Bali: Villas and Prices"
-description: "Property for sale in Jimbaran, Bali: 14 listings from Rp 2.83 bn to Rp 19.66 bn. Villas, apartments, build stages, and lease terms."
-canonical_url: "https://riserealbali.com/guides/jimbaran-property-for-sale/"
-language: en
-topics: ["Jimbaran property for sale", "Jimbaran", "villas", "research", "prices"]
-areas: ["jimbaran", "uluwatu", "nusa-dua"]
-last_updated: "2026-11-16"
-author: "Dmitrii Rogov"
----
-
 # Property for Sale in Jimbaran: 14 Listings From 7 Projects
 
 > **Short answer**
 >
 > Property for sale in Jimbaran, Bali, ranges from Rp 2.83 bn to Rp 19.66 bn across 14 listings in 7 projects. Villas cost Rp 2.83–19.66 bn, apartments Rp 3.63–4.37 bn. 6 of the 14 units are at the foundation stage. The figures come from the Rise Real Bali snapshot of 16 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/jimbaran-property-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/jimbaran-property-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 16 November 2026. Main sample: 
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
 - [Villas for Sale in Bingin, Bali: Prices and Build Stages](bingin-villas-for-sale.md)
 - [Bukit Villas for Sale Outside Uluwatu: Prices](bukit-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

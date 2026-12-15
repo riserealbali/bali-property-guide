@@ -1,21 +1,10 @@
----
-title: "Wille na sprzedaż Canggu: ceny, sypialnie i okres dzierżawy"
-description: "Wille na sprzedaż Canggu: mediana Rp 6,20 mld dla 59 typów jednostek. Ceny według liczby sypialni i etapu budowy, gotowe nieruchomości, leasehold i freehold."
-canonical_url: "https://riserealbali.com/pl/guides/canggu-villas-for-sale/"
-language: pl
-topics: ["wille na sprzedaż Canggu", "Canggu", "analizy", "wille", "ceny"]
-areas: ["canggu"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # Wille na sprzedaż Canggu: ceny 59 typów jednostek, sypialnie i okres dzierżawy
 
 > **W skrócie**
 >
 > Wille na sprzedaż w Canggu kosztują w medianie Rp 6,20 mld. To wynik dla 59 typów jednostek z bazy Rise Real Bali, stan na 24 października 2026 r. Środkowa połowa mieści się między Rp 4,41 mld a Rp 10,97 mld. Mediana za m² to Rp 39,8 mln. Gotowych jest 25 typów, reszta jest jeszcze w budowie.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/canggu-villas-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wille-na-sprzedaz-canggu/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tak, w leasehold albo jako freehold przez spółkę PT PMA.
 ### Ile projektów jest w bazie?
 
 36 projektów i 45 typów jednostek oznaczonych jako dostępne w sprzedaży.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

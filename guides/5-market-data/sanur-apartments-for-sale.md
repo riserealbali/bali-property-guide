@@ -1,21 +1,10 @@
----
-title: "Sanur Apartments for Sale: Studios, Lofts, Townhouses"
-description: "Apartments for sale in Sanur, Bali: 18 studios, apartments, lofts, and townhouses from Rp 1.75 bn. Prices by type and build stage."
-canonical_url: "https://riserealbali.com/guides/sanur-apartments-for-sale/"
-language: en
-topics: ["Sanur apartments for sale", "Sanur", "apartments", "studios", "research"]
-areas: ["sanur", "nusa-dua"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Sanur: 18 Studios, Lofts, and Townhouses
 
 > **Short answer**
 >
 > Apartments for sale in Sanur, Bali, range from Rp 1.75 bn to Rp 8.58 bn across 18 units in 8 projects. Apartments cost Rp 2.00–4.42 bn, and studios Rp 1.75–2.65 bn. Most units have one bedroom. The figures come from the Rise Real Bali snapshot of 18 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/sanur-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/sanur-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 18 November 2026. Main sample: 
 - [Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms](nuanu-apartments-for-sale.md)
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Seseh Apartments and Studios for Sale: Prices](seseh-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Bali o Tailandia (Phuket): dónde rinde más una villa"
-description: "Bali o Phuket para invertir: precio por m², plena propiedad de condominio contra leasehold, la sentencia tailandesa de 30 años, impuestos y rentabilidad neta."
-canonical_url: "https://riserealbali.com/es/guides/bali-vs-phuket-property/"
-language: es
-topics: ["Phuket", "Tailandia", "comparación", "rentabilidad neta", "leasehold"]
-areas: ["canggu", "pererenan", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali o Tailandia (Phuket): dónde rinde más una villa
 
 > **En resumen**
 >
 > Bali suele rendir más. Phuket suele darte el título más sólido. En nuestro modelo, una villa gestionada en Bali deja un 6–10 % neto, frente al 4–6 % neto que citan las agencias para los condominios de Phuket. Pero en Tailandia un extranjero puede tener un condominio en plena propiedad dentro del cupo del 49 % del edificio, mientras que en Bali la vía habitual es un leasehold de 25–30 años.
 
-[Leer más](https://riserealbali.com/es/guides/bali-vs-phuket-property/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/bali-o-phuket-invertir/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Unos Rp 78 millones al cambio de septiembre de 2026. El apartamento mediano de n
 ### ¿Comprar propiedad en Tailandia da un visado?
 
 No. En Indonesia, hace falta primero un permiso de estancia para tener un derecho de uso, y un leasehold no necesita ninguno.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

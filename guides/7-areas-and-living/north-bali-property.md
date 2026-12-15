@@ -1,21 +1,10 @@
----
-title: "North Bali Property for Sale: Lovina, Prices and Risks"
-description: "North Bali property: Lovina land about 80% below Canggu, the 2.5–3.5 hour drive, the airport that has no site, zoning gaps and who the north suits."
-canonical_url: "https://riserealbali.com/guides/north-bali-property/"
-language: en
-topics: ["North Bali", "Lovina", "Buleleng", "land prices", "airport"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # North Bali property: cheap land, a long road and an airport that isn't built
 
 > **Short answer**
 >
 > North Bali land asks about 80% less than Canggu: Rp 2.59 million per m² in Lovina and Singaraja against Rp 13 million in Canggu (OwnPropertyAbroad, May 2026). The drive from the airport takes 2.5–3.5 hours, and no new airport has a confirmed site. Buy for the north's own market, not for the airport.
 
-[Read the full guide](https://riserealbali.com/guides/north-bali-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/north-bali-property/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Land asking prices come from OwnPropertyAbroad's May 2026 overview, which quotes
 - [Bali Land Prices by Area: Per-Are Rates and Trends](../1-area/bali-land-prices.md)
 - [International Schools in Bali: Fees, Curricula and Waitlists](bali-international-schools.md)
 - [The Banjar in Bali: What Foreign Owners Pay](banjar-bali-guide.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

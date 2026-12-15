@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في أولواتو: الأسعار والإطلالات ومراحل البناء"
-description: "فلل للبيع في أولواتو: الوسيط 5.13 مليار روبية عبر 125 نوع وحدة. الأسعار حسب عدد غرف النوم ومرحلة البناء، والعقارات الجاهزة، والإيجار الطويل والتملك الحر."
-canonical_url: "https://riserealbali.com/ar/guides/uluwatu-villas-for-sale/"
-language: ar
-topics: ["فلل للبيع في أولواتو", "أولواتو", "أبحاث", "فلل", "أسعار"]
-areas: ["uluwatu", "pecatu", "bingin"]
-last_updated: "2026-11-20"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في أولواتو: أسعار 125 نوع وحدة، وغرف النوم ومدة الإيجار
 
 > **باختصار**
 >
 > وسيط سعر الفيلا في أولواتو 5.13 مليار روبية، بحسب 125 نوع وحدة في قاعدة بيانات Rise Real Bali بتاريخ 24 أكتوبر 2026. النصف الأوسط بين 3.89 مليار و6.99 مليار روبية. وسيط سعر المتر المربع 43.9 مليون روبية. 26 نوع وحدة مكتملة، والباقي قيد الإنشاء.
 
-[المزيد](https://riserealbali.com/ar/guides/uluwatu-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/uluwatu-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كم عدد المشاريع المدرجة؟
 
 58 مشروعاً، و92 نوع وحدة مُعلَّمة كمعروضة للبيع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

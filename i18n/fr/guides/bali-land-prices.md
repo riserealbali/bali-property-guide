@@ -1,21 +1,10 @@
----
-title: "Prix des terrains à Bali par zone : prix à l'are et tendances"
-description: "Prix des terrains à Bali à l’are : Canggu Rp 1,2 à 2,5 Md, Uluwatu Rp 0,5 à 1,5 Md, Ubud Rp 0,4 à 1,2 Md. Loyers de leasehold, surcote du freehold, tendance."
-canonical_url: "https://riserealbali.com/fr/guides/bali-land-prices/"
-language: fr
-topics: ["prix des terrains", "prix à l'are", "leasehold", "pleine propriété", "tendance des prix"]
-areas: ["canggu", "uluwatu", "ubud", "seseh", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Prix des terrains à Bali par quartier : prix à l'are, loyers de leasehold et tendance
 
 > **En bref**
 >
 > Un terrain en pleine propriété (freehold) au centre de Canggu s'affiche à Rp 1,2 à 2,5 Md l'are, Uluwatu à Rp 0,5 à 1,5 Md et Ubud à Rp 0,4 à 1,2 Md (Magnum Estate, mai 2026). Louer un are à Canggu coûte Rp 25 à 45 M par an. Les prix ont progressé d'environ 15 à 30 % sur 2024-2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-land-prices/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/prix-terrain-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Les terrains ont gagné environ 15 à 30 % sur 2024-2026, la hausse se déplaç
 ### Pourquoi les rapports sur les prix des terrains d'un même quartier diffèrent-ils autant ?
 
 Leurs échantillons diffèrent. L'un compte des lots de promoteurs dans les secteurs les plus recherchés, l'autre toutes les parcelles des portails. Pour Uluwatu, cela donne Rp 5 à 8 M le m² dans une analyse et environ Rp 14 M dans une autre.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

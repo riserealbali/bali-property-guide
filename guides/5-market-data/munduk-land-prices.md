@@ -1,21 +1,10 @@
----
-title: "Munduk Land Prices per Are, Climate and Building Rules"
-description: "Munduk land asks Rp 15–200 mn per are by plot type. Compare Brighton ranges, mountain climate, RDTR, access, water and purchase checks."
-canonical_url: "https://riserealbali.com/guides/munduk-land-prices/"
-language: en
-topics: ["Munduk land prices", "price per are", "Munduk climate", "RDTR", "research"]
-areas: []
-last_updated: "2026-10-28"
-author: "Dmitrii Rogov"
----
-
 # Munduk Land Prices per Are, Mountain Climate and What You Can Build
 
 > **Short answer**
 >
 > Land in Munduk asks Rp 15–200 mn per are. The lower end covers estates of at least five hectares; the upper end covers valley-view building plots. These are Brighton asking prices from October 2026, not completed sales. Before paying a deposit, have independent advisers check the plot's RDTR zoning, certificate, legal access, water supply, and slope.
 
-[Read the full guide](https://riserealbali.com/guides/munduk-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/munduk-land-prices/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Land figures are Brighton asking prices from October 2026, not completed sales. 
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

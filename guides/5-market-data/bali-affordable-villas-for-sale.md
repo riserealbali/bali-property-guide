@@ -1,21 +1,10 @@
----
-title: "Affordable Villas for Sale in Bali: Prices by Area"
-description: "Affordable villas in Bali under Rp 5.31 bn: median Rp 3.80 bn across 244 villas. Prices by bedrooms and area, build stages, and what to check."
-canonical_url: "https://riserealbali.com/guides/bali-affordable-villas-for-sale/"
-language: en
-topics: ["affordable villas Bali", "cheap villa Bali", "villas", "research", "prices"]
-areas: ["ubud", "uluwatu", "nusa-dua", "ungasan"]
-last_updated: "2026-11-09"
-author: "Dmitrii Rogov"
----
-
 # Affordable Villas in Bali: 244 Villas Under Rp 5.31 bn
 
 > **Short answer**
 >
 > An affordable villa in Bali, priced under Rp 5.31 bn, has a median asking price of Rp 3.80 bn across 244 villas. The figures come from the Rise Real Bali snapshot of 24 October 2026. Two-bedroom villas lead with a median of Rp 4.25 bn. Ubud and Uluwatu have the most options.
 
-[Read the full guide](https://riserealbali.com/guides/bali-affordable-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-affordable-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: t
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

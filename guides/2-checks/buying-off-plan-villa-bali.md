@@ -1,21 +1,10 @@
----
-title: "Buying Off-Plan in Bali: Deposits, Payment Schedules and Handover"
-description: "Buying off-plan property in Bali: booking fee vs deposit, the 30/30/40 schedule, PP 12/2021 cancellation rules, delay clauses and the handover checklist."
-canonical_url: "https://riserealbali.com/guides/buying-off-plan-villa-bali/"
-language: en
-topics: ["off-plan", "payment schedule", "deposit", "handover", "developer"]
-areas: ["nyanyi", "kedungu", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Buying off-plan in Bali: deposits, payment schedules and handover
 
 > **Short answer**
 >
 > An off-plan purchase in Bali runs in four steps: reservation, document checks, a contract with a construction-linked payment schedule, and handover against an inspection report. The common schedule is 30/30/40, usually interest-free. Tie each payment to a visible stage on site, and hold the last one until the certificate of occupancy (SLF) arrives.
 
-[Read the full guide](https://riserealbali.com/guides/buying-off-plan-villa-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/buying-off-plan-villa-bali/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ The sequence, schedules and inspection list describe our off-plan deals in Bali 
 - [Off-Plan Apartments for Sale in Bali: Prices](../5-market-data/bali-off-plan-apartments-for-sale.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](../5-market-data/bali-off-plan-vs-completed-prices-data.md)
 - [Villa Handover Checklist for Bali: Inspect Before You Sign](../8-ownership-law-tax/villa-handover-checklist-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

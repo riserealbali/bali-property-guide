@@ -1,21 +1,10 @@
----
-title: "Seminyak ou Canggu : où vivre, séjourner ou investir ?"
-description: "Seminyak ou Canggu à Bali : tarifs par nuit, prix des villas, durée des baux, loyers longue durée, plage, circulation et écoles comparés, en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/seminyak-vs-canggu/"
-language: fr
-topics: ["Seminyak", "Canggu", "Seminyak ou Canggu", "revenus locatifs", "location longue durée"]
-areas: ["seminyak", "canggu", "umalas", "berawa"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Seminyak ou Canggu : quel quartier de Bali pour votre séjour, votre maison et votre argent ?
 
 > **En bref**
 >
 > Seminyak convient à qui veut un quartier abouti, l'aéroport proche et le tarif par nuit le plus élevé de l'île, Rp 4,92 M. Canggu convient à qui veut surf, cafés et le marché de revente le plus profond. Sur un an à juillet 2026, l'annonce moyenne a rapporté Rp 514 M à Seminyak et Rp 376 M à Canggu (AirROI).
 
-[En savoir plus](https://riserealbali.com/fr/guides/seminyak-vs-canggu/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/seminyak-ou-canggu/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, si le bail est assez long. Seminyak affiche le tarif par nuit le plus élev
 ### Quelle plage est la meilleure, Seminyak ou Canggu ?
 
 Batu Bolong, à Canggu, est meilleur pour apprendre à surfer, tandis que Seminyak l'emporte pour les couchers de soleil et les beach clubs. Les courants sont forts des deux côtés : baignez-vous entre les drapeaux, là où patrouillent les sauveteurs. Pour de jeunes enfants qui veulent une eau calme, ni l'une ni l'autre n'est adaptée.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

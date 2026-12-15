@@ -1,21 +1,10 @@
----
-title: "Hak Pakai pour les étrangers : droit d'usage, HGB et Hak Milik comparés"
-description: "Hak Pakai pour étrangers : qui y a droit, plancher de Rp 5 Md à Bali, pourquoi 80 ou 30 ans de durée, et comparaison avec HGB et Hak Milik."
-canonical_url: "https://riserealbali.com/fr/guides/hak-pakai-for-foreigners/"
-language: fr
-topics: ["Hak Pakai", "Pleine propriété (freehold)", "Hak Milik", "titres fonciers", "acheteurs étrangers"]
-areas: ["nyanyi", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Hak Pakai pour les étrangers : comment fonctionne le droit d'usage face au HGB et au Hak Milik
 
 > **En bref**
 >
 > Le Hak Pakai est un droit d'usage enregistré au nom d'un étranger résident auprès de l'agence foncière indonésienne. Sur terrain de l'État, il peut durer jusqu'à 80 ans en trois étapes (PP 18/2021). À Bali, il ne couvre que les maisons à partir de Rp 5 Md et les appartements à partir de Rp 2 Md (arrêté ministériel 1241/2022).
 
-[En savoir plus](https://riserealbali.com/fr/guides/hak-pakai-for-foreigners/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/hak-pakai-etrangers/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Pour une seule maison où vous vivrez, le Hak Pakai est plus simple et n'impose 
 ### Comment vérifier soi-même un certificat foncier à Bali ?
 
 Utilisez l'application Sentuh Tanahku avec le numéro du certificat, ou la carte bhumi.atrbpn.go.id. Les deux indiquent le titulaire, la surface, les coordonnées et les charges, gratuitement.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

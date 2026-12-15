@@ -1,21 +1,10 @@
----
-title: "Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up"
-description: "Bali villa construction cost per m², stage shares, pool prices, architect and permit fees, and a worked budget for a 200 m² villa on leased land."
-canonical_url: "https://riserealbali.com/guides/cost-to-build-a-villa-in-bali/"
-language: en
-topics: ["construction cost", "build a villa", "per m²", "pool", "PBG"]
-areas: ["pererenan", "canggu", "seseh"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Cost to build a villa in Bali: per-m² rates and the lines that add up
 
 > **Short answer**
 >
 > Building a villa in Bali costs about Rp 5.5–15 million per m² from Indonesian contractors and Rp 15–44 million per m² from Western-run firms, excluding land (2026 price lists). Foundation and structure take 30–35% of the budget. Furniture adds another 20–35%, and construction materials rose 9.52% in the year to August 2026 (BPS).
 
-[Read the full guide](https://riserealbali.com/guides/cost-to-build-a-villa-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/cost-to-build-a-villa-in-bali/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Per-m² rates come from six sources: Indonesian contractors' 2026 price lists an
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [One Large Villa or Two Small Villas in Bali for the Same Money](one-large-villa-or-two-small-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Villas de gama media en venta en Bali: precios por zona"
-description: "Villas de gama media en venta en Bali: 231 villas de Rp 5,31 a Rp 17,70 mil millones, mediana de Rp 7,79 mil millones. Precios por zona y dormitorios."
-canonical_url: "https://riserealbali.com/es/guides/bali-mid-range-villas-for-sale/"
-language: es
-topics: ["villas de gama media en venta", "villas en venta en Bali", "villas", "estudios", "precios"]
-areas: ["ubud", "uluwatu", "canggu", "nusa-dua"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Villas de gama media en venta en Bali: 231 villas de Rp 5,31 mil millones a Rp 17,70 mil millones
 
 > **En resumen**
 >
 > Bali tiene 231 villas de gama media en venta en 142 proyectos, de Rp 5,31 a algo menos de Rp 17,70 mil millones. La mediana es de Rp 7,79 mil millones. Lideran las de tres dormitorios: 101 anuncios con una mediana de Rp 8,30 mil millones. Ubud, Uluwatu y Canggu tienen más oferta. Las cifras salen de la instantánea de Rise Real Bali del 16 de noviembre de 2026.
 
-[Leer más](https://riserealbali.com/es/guides/bali-mid-range-villas-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/villas-gama-media-bali/
 
 ## Datos
 
@@ -53,3 +42,5 @@ Sí, 57 villas de esta franja están terminadas.
 ### ¿Puede un extranjero comprar una villa en Bali?
 
 Sí, en leasehold o mediante una sociedad PT PMA con derecho de superficie HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

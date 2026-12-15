@@ -1,21 +1,10 @@
----
-title: "Cost of Living in Bali: A Monthly Budget by Household"
-description: "What it costs expats to live in Bali each month, for a single person, a couple and a family: rent, food, utilities, transport, insurance and school fees."
-canonical_url: "https://riserealbali.com/guides/cost-of-living-in-bali/"
-language: en
-topics: ["cost of living", "budget", "rent", "groceries", "schools"]
-areas: ["seminyak", "nusa-dua"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Cost of living in Bali: a monthly budget for a single person, a couple and a family
 
 > **Short answer**
 >
 > Rent aside, one person lives in Bali on about Rp 5.2 million a month, a couple on Rp 11.8 million and a family with a child in international school on Rp 31.8 million, by our September 2026 count. Rent adds Rp 6.8 million for a Denpasar apartment to Rp 36 million for a Canggu villa.
 
-[Read the full guide](https://riserealbali.com/guides/cost-of-living-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/cost-of-living-in-bali/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Rent medians are from 480 long-term listings we gathered on September 7, 2026, a
 - [Living in Bali: The Pros and Cons Owners Don't Hear From Brochures](living-in-bali-pros-and-cons.md)
 - [Retire in Bali: Visa, Budget and Where to Live](retire-in-bali.md)
 - [Bali Leasehold Cost per Year: Area Ranking](../5-market-data/bali-leasehold-cost-per-year-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

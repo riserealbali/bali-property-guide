@@ -1,21 +1,10 @@
----
-title: "S'installer à Bali : le plan pas à pas pour un acheteur"
-description: "S’installer à Bali pas à pas : le bon visa, un mois de repérage, un bail court, téléphone et banque, l’interdiction des animaux, et le bon moment pour acheter."
-canonical_url: "https://riserealbali.com/fr/guides/moving-to-bali/"
-language: fr
-topics: ["s'installer à Bali", "KITAS", "visa à l'arrivée", "animaux de compagnie", "location"]
-areas: ["pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # S'installer à Bali : un plan pas à pas, du premier visa à l'achat d'un logement
 
 > **En bref**
 >
 > S'installer à Bali se prépare dans un ordre précis : choisir son visa, repérer les lieux pendant 30 à 60 jours avec un visa à l'arrivée (Rp 500 000, prolongeable une fois), louer à court terme, s'équiper en téléphone et en moyens de paiement, obtenir un KITAS, puis acheter. Les chiens et les chats ne peuvent pas vous suivre : Bali en interdit l'entrée depuis 2008.
 
-[En savoir plus](https://riserealbali.com/fr/guides/moving-to-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/demenager-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En général, pas un compte classique. Les comptes ordinaires exigent un permis 
 ### Faut-il enregistrer son téléphone à Bali ?
 
 Un téléphone acheté à l'étranger fonctionne 90 jours avec une carte SIM touristique locale. Si vous restez plus longtemps, enregistrez son IMEI au comptoir des douanes à votre arrivée, dans la limite de deux appareils par passager. Si vous l'enregistrez plus tard, vous perdez la franchise de droits.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Licencia de alquiler turístico en Bali: qué necesitas para alquilar por noches"
-description: "Qué necesita una villa en Bali para alquilar por noches: NIB por OSS, KBLI 55193 o pondok wisata, PBG y SLF, y la retirada de las plataformas en agosto de 2026."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-rental-license/"
-language: es
-topics: ["licencia de alquiler turístico", "NIB", "KBLI 55193", "pondok wisata", "Airbnb"]
-areas: ["seminyak", "berawa"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Licencia de alquiler turístico en Bali: qué hace falta para alquilar por noches
 
 > **En resumen**
 >
 > Para alquilar legalmente una villa en Bali por noches, quien la explota necesita un NIB del sistema OSS con el código de actividad correcto, el KBLI 55193 para villas, en un edificio con PBG y SLF y en una zona que permita alojamiento. El Ministerio de Turismo fijó el 1 de agosto de 2026 como inicio de la retirada de las plataformas de los operadores sin licencia.
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-rental-license/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/licencia-alquiler-turistico-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No hemos encontrado multas en rupias verificadas. El Reglamento del Ministro de 
 ### Mi villa está en un antiguo arrozal. ¿Es un problema para la licencia?
 
 Puede serlo. Una licencia no hace legal un uso en una zona que lo prohíbe, y la Perda Bali 4/2026 limita la transformación de suelo productivo en villas. Comprueba la zona de la parcela aparte de la licencia.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

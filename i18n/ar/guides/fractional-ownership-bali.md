@@ -1,21 +1,10 @@
----
-title: "التملك الجزئي لفيلا في بالي: كيف يعامله القانون"
-description: "كيف يعمل التملك الجزئي للفلل في بالي للأجانب: أسهم PT PMA وإيجار مشترك وعقود الليالي والرموز الرقمية، مع قواعد رأس المال والتكاليف وضريبة البيع."
-canonical_url: "https://riserealbali.com/ar/guides/fractional-ownership-bali/"
-language: ar
-topics: ["التملك الجزئي", "PT PMA", "الملكية المشتركة", "الترميز", "ضريبة بيع الأسهم"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # التملك الجزئي في بالي: ماذا تعطيك حصة في فيلا فعلاً
 
 > **باختصار**
 >
 > التملك الجزئي ليس فئة قانونية في بالي. يحوز الأجنبي حصته عبر أسهم شركة PT PMA أو إيجار طويل مشترك أو عقد مع مشغّل، ولا يحوز الأرض نفسها أبداً. يجب أن يبلغ رأس مال PT PMA المدفوع نقداً 2.5 مليار روبية. وغير المقيم الذي يبيع أسهم شركة خاصة يدفع ضريبة نهائية 5% من الثمن.
 
-[المزيد](https://riserealbali.com/ar/guides/fractional-ownership-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/fractional-ownership-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل فلل بالي المرمّزة ملكية حقيقية؟
 
 لا. تخلص دراسة 2026 في Pagaruyuang Law Journal إلى أن الرمز العقاري مطالبة تعاقدية على الجهة المصدِرة، لا حق على الأرض أو الفيلا. وما زالت هيئة OJK تعدّ قواعد لرموز الأصول الحقيقية. اسأل من يصدر الرمز وماذا يحدث لمطالبتك إن تعثرت الجهة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "شقق للبيع في أومالاس: الأسعار والتوزيع الداخلي"
-description: "شقق للبيع في أومالاس · نطاق الأسعار 2.39 مليار روبية – 11.05 مليار روبية. العروض · 6."
-canonical_url: "https://riserealbali.com/ar/guides/umalas-apartments-for-sale/"
-language: ar
-topics: ["شقق للبيع في أومالاس"]
-areas: ["umalas"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # شقق للبيع في أومالاس: الأسعار والتوزيع الداخلي
 
 > **باختصار**
 >
 > يضم الكتالوج 6 عرضاً للبيع في 2 مشاريع، من 2.39 مليار روبية إلى 11.05 مليار روبية. الأرقام من لقطة Airtable في 3 ديسمبر 2026. يساعدك النطاق على اختيار وحدات للمعاينة قبل المقارنة بين العقود.
 
-[المزيد](https://riserealbali.com/ar/guides/umalas-apartments-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/umalas-apartments-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُستخدم هذه الأسعار لتقييم إعادة البيع؟
 
 لتقييم إعادة البيع، قارن الصفقات الحديثة مع مراعاة حالة العقار ومدة العقد والموقع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

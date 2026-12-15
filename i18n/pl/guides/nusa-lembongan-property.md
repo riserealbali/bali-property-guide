@@ -1,21 +1,10 @@
----
-title: "Nieruchomości na Nusa Lembongan: dojazd, grunt, ryzyka"
-description: "Nieruchomości na Nusa Lembongan: łódź z Sanur, jak cudzoziemiec może mieć grunt, luki w planach zagospodarowania, woda i prąd oraz co sprawdzić przed wpłatą."
-canonical_url: "https://riserealbali.com/pl/guides/nusa-lembongan-property/"
-language: pl
-topics: ["Nusa Lembongan", "wyspy", "Klungkung", "leasehold", "plan zagospodarowania"]
-areas: ["sanur"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Nieruchomości na Nusa Lembongan: co daje wyspa i co sprawdzić przed zakupem
 
 > **W skrócie**
 >
 > Na Nusa Lembongan cudzoziemcy biorą grunt w leasehold zamiast go posiadać, a wyspa ma 8,7 km² i około 5 000 mieszkańców. Szybka łódź z Sanur płynie 30–45 minut i kosztuje Rp 175 000–450 000 w jedną stronę. Szczegółowe plany zagospodarowania obejmowały w lutym 2026 r. 0% regencji Klungkung, więc każdą działkę sprawdź samodzielnie.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/nusa-lembongan-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/nusa-lembongan-nieruchomosci/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ W regencji Klungkung, w dystrykcie Nusa Penida, a nie w Badung jak większość 
 ### Czy na Nusa Lembongan można jeździć samochodem?
 
 Samochody nie przejadą Żółtym Mostem do Nusa Ceningan, który przepuszcza tylko motocykle i pieszych. Nowy most dla pojazdów czterokołowych miał budżet Rp 112 mld i planowano go na 2026 r., ale nie znaleźliśmy doniesienia, że prace ruszyły. Licz się z motocyklem i spacerami.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

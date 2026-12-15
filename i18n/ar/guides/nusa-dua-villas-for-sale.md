@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في نوسا دوا: منازل عائلية حسب غرف النوم"
-description: "فلل للبيع في نوسا دوا: الوسيط 5.04 مليار روبية عبر 42 نوع وحدة في 14 مشروعاً. قارن غرف النوم ومراحل البناء ومدد الإيجار وأسعار الشقق."
-canonical_url: "https://riserealbali.com/ar/guides/nusa-dua-villas-for-sale/"
-language: ar
-topics: ["فلل للبيع في نوسا دوا", "فيلا عائلية", "نوسا دوا", "أبحاث", "أسعار"]
-areas: ["nusa-dua"]
-last_updated: "2026-11-21"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في نوسا دوا: 42 منزلاً عائلياً حسب غرف النوم ومرحلة البناء
 
 > **باختصار**
 >
 > وسيط السعر المطلوب للفيلا في نوسا دوا 5.04 مليار روبية. يشمل ذلك 42 نوع وحدة في 14 مشروعاً من لقطة Rise Real Bali بتاريخ 24 أكتوبر 2026. النصف الأوسط من الأسعار بين 3.49 و8.26 مليار روبية. والفيلا هنا تكلّف نحو ضعف سعر الشقة في المنطقة نفسها.
 
-[المزيد](https://riserealbali.com/ar/guides/nusa-dua-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/nusa-dua-villas-for-sale/
 
 ## حقائق
 
@@ -53,3 +42,5 @@ author: "Dmitrii Rogov"
 ### ماذا أسأل المطوّر أولاً؟
 
 اسأل عن جدول الدفع وموعد التسليم ورخصة البناء (PBG) وشروط تمديد إيجار الأرض.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

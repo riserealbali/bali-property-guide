@@ -1,21 +1,10 @@
----
-title: "Zarządzanie willą na Bali: prowizje operatora i gwarancje najmu"
-description: "Zarządzanie willą na Bali: prowizja 15–20% przychodu, resort ok. 23%. Które klauzule decydują o dochodzie i jak sprawdzić gwarancję najmu."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-management-fees/"
-language: pl
-topics: ["zarządzanie nieruchomością", "prowizja za zarządzanie", "gwarancja najmu", "PBJT", "podatek od dochodu z najmu"]
-areas: ["nusa-dua", "ubud", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Zarządzanie willą na Bali: prowizje operatora i gwarancje najmu
 
 > **W skrócie**
 >
 > Operatorzy willi na Bali biorą 15–20% przychodu w segmencie średnim, 20–25% w tanim i 12–15% przy willach premium. Operatorzy resortowi biorą około 23%. Po opłatach, utrzymaniu, pustostanach i podatku właścicielowi zostaje mniej więcej 55–60%. Gwarancja najmu wypłaca stały procent ceny przez ustalony okres, zwykle kilka lat.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-management-fees/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/zarzadzanie-willa-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Jeśli jesteś rezydentem podatkowym Indonezji – końcowe 10% przychodu brutto
 ### Czy mogę mieszkać we własnej willi, jeśli jest pod zarządzaniem?
 
 Tak, w ramach nocy właściciela ustalonych w umowie. Operatorzy często rezerwują lipiec, sierpień i tygodnie Nowego Roku dla płacących gości, więc ustal swoje terminy przed podpisaniem umowy.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Rendement locatif d'une villa à Bali par quartier : brut et net"
-description: "Rendement locatif d’une villa à Bali : tarifs par nuit, occupation, revenus à Seminyak, Uluwatu, Canggu, Pererenan, Ubud ; pourquoi 6 à 10 % net est réaliste."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-rental-yield/"
-language: fr
-topics: ["rendement locatif", "rendement net", "taux d'occupation", "Canggu", "Uluwatu"]
-areas: ["uluwatu", "canggu", "pererenan", "seminyak", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Rendement locatif d'une villa à Bali par quartier : brut et net
 
 > **En bref**
 >
 > Une villa bien gérée à Bali rapporte 6 à 10 % net par an, et 8 à 12 % dans les meilleurs emplacements, même quand la brochure annonce 15 à 20 % brut. Sur les 12 mois jusqu'en septembre 2026, l'annonce moyenne de Seminyak a généré environ Rp 514 M (AirROI). Environ 60 % du chiffre d'affaires revient au propriétaire après la gestion, l'entretien, les nuits vides et l'impôt.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-rental-yield/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/rendement-locatif-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ L'offre a progressé plus vite que la demande. Pererenan a gagné 45,6 % d'anno
 ### Un rendement garanti de 15 % est-il réaliste ?
 
 En net, rarement. Vérifiez si le taux est brut ou net, quel taux d'occupation il suppose et qui paie la garantie. Notre guide de la gestion et des garanties détaille les clauses du contrat.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

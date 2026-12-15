@@ -1,21 +1,10 @@
----
-title: "ROI d'une villa à Bali : d'où vient vraiment la rentabilité"
-description: "ROI d’une villa à Bali sur dix ans : loyers, hausse des prix, érosion du bail et frais de sortie pour Rp 4 Md, durée de détention idéale. TRI en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-roi/"
-language: fr
-topics: ["ROI", "TRI", "leasehold", "modèle sur 10 ans", "durée de détention"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # ROI d'une villa à Bali sur dix ans : loyers, hausse des prix, érosion du bail et revente
 
 > **En bref**
 >
 > Une villa en leasehold (bail de longue durée) à Rp 4 Md restitue environ 1,5 fois les Rp 4,4 Md investis sur dix ans, soit un TRI (taux de rentabilité interne) proche de 5,2 % (notre modèle). Les loyers apportent Rp 3,36 Md, mais un tiers du bail s'éteint et emporte Rp 1,33 Md avec lui. Une hausse des prix de 2,5 % par an en récupère Rp 0,75 Md.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-roi/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/retour-investissement-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Prévoyez dix ans. Après trois ans de détention, notre modèle donne un TRI d'
 ### L'immobilier à Bali rapporte-t-il plus que les obligations indonésiennes ?
 
 Pas dans le scénario central. L'obligation d'État à 10 ans rendait 7,29 % le 30 juillet 2026, contre un TRI de 5,2 % pour notre villa du scénario central. Une villa ne l'égale qu'avec une hausse des prix proche de 6 % par an à 60 % d'occupation, ou de 4 % à 70 %.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

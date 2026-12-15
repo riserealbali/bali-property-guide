@@ -1,21 +1,10 @@
----
-title: "Berawa Property for Sale: Villas, Townhouses, Lofts"
-description: "Property for sale in Berawa, Canggu: 7 villas, townhouses, and lofts from Rp 1.77 bn. Prices by type, build stage, and ownership."
-canonical_url: "https://riserealbali.com/guides/berawa-property-for-sale/"
-language: en
-topics: ["Berawa property for sale", "Berawa", "Canggu", "research"]
-areas: ["berawa", "canggu"]
-last_updated: "2026-11-20"
-author: "Dmitrii Rogov"
----
-
 # Property for Sale in Berawa: 7 Villas, Townhouses, and Lofts
 
 > **Short answer**
 >
 > Property for sale in Berawa, Bali, ranges from Rp 1.77 bn to Rp 25.88 bn across 7 units in 6 projects. Lofts cost Rp 1.77–1.95 bn, and townhouses Rp 4.16–4.96 bn. Villas run from Rp 2.65 bn to Rp 25.88 bn. 5 of the 7 units are completed. The figures come from the Rise Real Bali snapshot of 20 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/berawa-property-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/berawa-property-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 20 November 2026. Main sample: 
 - [Canggu Apartments and Studios for Sale: Prices](canggu-apartments-for-sale.md)
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Canggu Villas for Sale: Prices, Bedrooms and Lease Terms](canggu-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

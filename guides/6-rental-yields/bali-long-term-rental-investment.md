@@ -1,21 +1,10 @@
----
-title: "Long Term Rental in Bali: What Owners Earn and Keep"
-description: "Long term rental in Bali: what yearly and monthly leases earn, net yield on a Rp 4 bn villa, 10% vs 20% tax, lease terms and when nightly rentals pay more."
-canonical_url: "https://riserealbali.com/guides/bali-long-term-rental-investment/"
-language: en
-topics: ["long-term rental", "yearly rental", "monthly rental", "rental yield", "landlord tax"]
-areas: ["canggu", "pererenan", "seminyak", "ubud", "sanur"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Long-term rental in Bali as an investment: yearly and monthly leases
 
 > **Short answer**
 >
 > A Bali villa let on yearly leases earns about 8% gross and 5–6.5% net in our model. The owner pays a final 10% tax on gross rent, or 20% as a non-resident, while the tenant pays utilities. Nightly rentals can beat that, but they carry more vacancy and more work.
 
-[Read the full guide](https://riserealbali.com/guides/bali-long-term-rental-investment/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-long-term-rental-investment/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Rents come from our own survey of 480 asking listings from September 2026, plus 
 - [Bali New-Build Yields: What 57 Projects Advertise](../5-market-data/bali-advertised-rental-yields.md)
 - [Is Bali Property a Good Investment? A 10-Year Model](../1-area/is-bali-property-a-good-investment.md)
 - [Boutique Hotel Investment in Bali: Cost and Licensing](boutique-hotel-investment-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

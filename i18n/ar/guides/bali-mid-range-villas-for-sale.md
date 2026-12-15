@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في بالي من الفئة المتوسطة: الأسعار حسب المنطقة"
-description: "فلل للبيع في بالي من الفئة المتوسطة: 231 فيلا من 5.31 إلى 17.70 مليار روبية، والوسيط 7.79 مليار روبية. الأسعار حسب المنطقة وغرف النوم ومرحلة البناء."
-canonical_url: "https://riserealbali.com/ar/guides/bali-mid-range-villas-for-sale/"
-language: ar
-topics: ["فلل للبيع من الفئة المتوسطة", "فلل للبيع في بالي", "فلل", "أبحاث", "أسعار"]
-areas: ["ubud", "uluwatu", "canggu", "nusa-dua"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في بالي من الفئة المتوسطة: 231 فيلا من 5.31 مليار روبية إلى 17.70 مليار روبية
 
 > **باختصار**
 >
 > فلل الفئة المتوسطة للبيع في بالي، بأسعار من 5.31 مليار روبية إلى ما دون 17.70 مليار روبية بقليل، عددها 231 فيلا في 142 مشروعاً. الوسيط 7.79 مليار روبية. تتصدر الفلل بثلاث غرف نوم بـ 101 عرض ووسيط 8.30 مليار روبية. وأكثر الخيارات في Ubud وUluwatu وCanggu. الأرقام من لقطة Rise Real Bali بتاريخ 16 نوفمبر 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-mid-range-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-mid-range-villas-for-sale/
 
 ## حقائق
 
@@ -53,3 +42,5 @@ Ubud (39 فيلا) وUluwatu (36) وCanggu (32).
 ### هل يمكن للأجنبي شراء فيلا في بالي؟
 
 نعم، بالإيجار الطويل أو عبر شركة PT PMA تحمل حق مساطحة HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

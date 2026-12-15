@@ -1,21 +1,10 @@
----
-title: "Ilu turystów odwiedza Bali: przyjazdy, rynki źródłowe i plateau 2026"
-description: "Bali miało 6 948 754 przyjazdów zagranicznych w 2025 r. i 3,9 mln w styczniu–lipcu 2026, czyli o 1,98% mniej. Przyjazdy wg miesięcy i krajów, obłożenie hoteli."
-canonical_url: "https://riserealbali.com/pl/guides/bali-tourism-statistics/"
-language: pl
-topics: ["statystyki turystyczne", "przyjazdy turystów", "obłożenie hoteli", "rynki źródłowe", "Australia"]
-areas: ["sanur", "canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Statystyki turystyczne Bali: przyjazdy, rynki źródłowe i plateau 2026
 
 > **W skrócie**
 >
 > Bali zanotowało 6 948 754 przyjazdów zagranicznych w 2025 r. – rekord, o 9,72% więcej niż w 2024 r. (BPS Bali). Styczeń–lipiec 2026 r. przyniósł 3 900 965, o 1,98% mniej niż w tych samych miesiącach 2025 r. Lipiec wyszedł na plus, +0,10%. Australia dostarcza około jednej czwartej wszystkich odwiedzających, daleko przed Chinami i Indiami.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-tourism-statistics/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/turysci-bali-statystyki/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Hotele z gwiazdkami zapełniły 67,29% pokoi w lipcu 2026 r., a pięciogwiazdkow
 ### Kiedy jest najbardziej ruchliwy miesiąc na Bali?
 
 Lipiec i sierpień. W 2026 r. lipiec przyniósł 697 809 przyjazdów zagranicznych, o 48% więcej niż marzec, najspokojniejszy miesiąc. Szczyt napędzają australijskie ferie szkolne, a krótszy drugi tworzy okres świąteczny.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

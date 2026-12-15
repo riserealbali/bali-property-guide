@@ -1,21 +1,10 @@
----
-title: "Cómo comprar una casa en Bali paso a paso (también desde España)"
-description: "Cómo comprar casa en Bali siendo extranjero: leasehold, Hak Pakai o PT PMA, un 10 % de depósito con el notario y la firma desde España con poder apostillado."
-canonical_url: "https://riserealbali.com/es/guides/how-to-buy-property-in-bali/"
-language: es
-topics: ["proceso de compra", "leasehold", "Hak Pakai", "apostilla", "notario"]
-areas: ["uluwatu", "kedungu", "virgin-beach"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Cómo comprar una casa en Bali paso a paso, también desde España
 
 > **En resumen**
 >
 > Un extranjero compra en Bali por una de tres vías legales: leasehold, Hak Pakai o una sociedad PT PMA. El orden es este: eliges la vía, reservas con un depósito que guarda el notario, haces la revisión legal, firmas ante notario o PPAT y recibes las llaves. Una operación limpia se cierra en un plazo de cuatro a ocho semanas, según la guía 2026 de Excel Bali.
 
-[Leer más](https://riserealbali.com/es/guides/how-to-buy-property-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/como-comprar-casa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Depende de la vía. Cuando cambia de manos un derecho inscrito, tú pagas el BPH
 ### ¿Dónde tiene que ir el depósito de reserva?
 
 Al notario que lleva la operación, con los datos de la cuenta impresos en el MOU firmado. Un depósito que guarda el notario sigue ahí si las comprobaciones destapan un problema.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

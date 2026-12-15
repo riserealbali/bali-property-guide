@@ -1,21 +1,10 @@
----
-title: "Entrega de una villa en Bali: qué revisar antes de firmar"
-description: "Lista para recibir una villa en Bali: siete áreas que inspeccionar, quién responde de los defectos, qué papeles recoger y cómo firmar un acta condicionada."
-canonical_url: "https://riserealbali.com/es/guides/villa-handover-checklist-bali/"
-language: es
-topics: ["Entrega de llaves", "Lista de defectos", "Responsabilidad por defectos", "SLF", "Inspección"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Entrega de una villa en Bali: la lista de defectos que debes recorrer antes de firmar el acta
 
 > **En resumen**
 >
 > La revisión de entrega de una villa cubre siete áreas: piscina, instalación eléctrica, agua, aire acondicionado, cubierta y carpintería, drenaje y mobiliario. Recórrelas antes de firmar el acta y anota cada fallo por escrito. La Ley 2/2017 mantiene al contratista responsable del fallo estructural hasta 10 años tras la entrega final, pero los defectos pequeños se reclaman mejor al inspeccionar.
 
-[Leer más](https://riserealbali.com/es/guides/villa-handover-checklist-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/revision-entrega-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Empieza por la piscina y la filtración, la instalación eléctrica, la presión
 ### ¿Puedo negarme a recibir la villa si tiene defectos?
 
 Lo decide tu contrato. Muchos contratos de preventa fijan una fecha de entrega y un procedimiento para anotar los defectos, y una villa con fallos abiertos no ha llegado a su terminación práctica. En lugar de negarte sin más, firma un acta condicionada con cada punto abierto y su fecha, y deja el último pago ligado al SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

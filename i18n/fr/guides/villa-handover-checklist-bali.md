@@ -1,21 +1,10 @@
----
-title: "Livraison d'une villa à Bali : checklist à passer avant de signer"
-description: "Liste de réserves à la livraison d’une villa à Bali : sept points à inspecter, qui répond des défauts, papiers à récupérer, réception conditionnelle."
-canonical_url: "https://riserealbali.com/fr/guides/villa-handover-checklist-bali/"
-language: fr
-topics: ["Livraison", "Liste de réserves", "Responsabilité pour défauts", "SLF", "Inspection"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Livraison d'une villa à Bali : la liste de réserves à parcourir avant de signer le procès-verbal de réception
 
 > **En bref**
 >
 > Une checklist de livraison de villa couvre sept points : piscine, électricité, eau, climatisation, toiture et menuiseries, évacuation des eaux et mobilier. Parcourez-les avant de signer le procès-verbal de réception et consignez chaque défaut par écrit. La loi 2/2017 maintient la responsabilité de l'entrepreneur pour une défaillance structurelle jusqu'à 10 ans après la livraison définitive, mais les petits défauts se réclament plus facilement lors de l'inspection.
 
-[En savoir plus](https://riserealbali.com/fr/guides/villa-handover-checklist-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/verifier-livraison-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Commencez par la piscine et la filtration, l'électricité, la pression et l'eau
 ### Puis-je refuser la livraison d'une villa si elle présente des défauts ?
 
 Votre contrat décide. Beaucoup de contrats de vente sur plan fixent une date de livraison et une procédure de consignation des défauts, et une villa aux défauts ouverts n'a pas atteint l'achèvement effectif. Plutôt que de refuser en bloc, signez un procès-verbal conditionnel qui liste chaque point ouvert avec une date, et gardez le dernier paiement lié au SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

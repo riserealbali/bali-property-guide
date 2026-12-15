@@ -1,21 +1,10 @@
----
-title: "Indonesia Golden Visa: Investment Thresholds and Who It Suits"
-description: "The Bali golden visa in rupiah: thresholds by index, the Rp 13 million fee, why a villa purchase doesn't qualify, and cheaper permits for owners."
-canonical_url: "https://riserealbali.com/guides/indonesia-golden-visa/"
-language: en
-topics: ["Golden Visa", "E28C", "residency", "Second Home visa", "KITAS"]
-areas: ["uluwatu", "sanur"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Indonesia's Golden Visa: what it takes to qualify, what it costs and what it doesn't give you
 
 > **Short answer**
 >
 > Indonesia's Golden Visa grants five or ten years of residence. The cheapest route, index E28C, needs about Rp 6.26 bn in Indonesian government bonds, listed shares or funds for five years, or Rp 12.52 bn for ten. Government fees are Rp 13 million or Rp 19.5 million. It confers no land rights.
 
-[Read the full guide](https://riserealbali.com/guides/indonesia-golden-visa/)
+Source: Rise Real Bali, https://riserealbali.com/guides/indonesia-golden-visa/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Thresholds, indexes and the January 2026 change come from the immigration direct
 - [NPWP and Tax Residency in Indonesia for Foreign Owners](npwp-tax-residency-indonesia.md)
 - [How to Buy Property in Bali, Step by Step (Including From Abroad)](how-to-buy-property-in-bali.md)
 - [Moving to Bali: A Step-by-Step Plan for Buyers](../7-areas-and-living/moving-to-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

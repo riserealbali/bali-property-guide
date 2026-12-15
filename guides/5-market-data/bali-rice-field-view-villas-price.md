@@ -1,21 +1,10 @@
----
-title: "Bali Rice-Field View Villas: Prices and Land Checks"
-description: "Rice-field views in Bali: 15 properties at Rp 1.88–13.63 bn, no villa median, and practical LP2B, LBS, and neighboring RDTR checks."
-canonical_url: "https://riserealbali.com/guides/bali-rice-field-view-villas-price/"
-language: en
-topics: ["rice-field view", "LP2B", "LBS", "RDTR", "research"]
-areas: []
-last_updated: "2026-10-29"
-author: "Dmitrii Rogov"
----
-
 # How Much Is a Rice-Field View in Bali, and Can It Be Built Over?
 
 > **Short answer**
 >
 > The Rise Real Bali catalog has 15 properties marked with rice-field views. Prices run from Rp 1.88 bn to Rp 13.63 bn. Nine are villas, so no villa median is published. Neighboring RDTR zones and LP2B and LBS status help assess whether the view may survive. The current view alone offers no protection from construction.
 
-[Read the full guide](https://riserealbali.com/guides/bali-rice-field-view-villas-price/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-rice-field-view-villas-price/
 
 ## Key figures
 
@@ -82,3 +71,5 @@ Catalog source: Airtable Units, snapshot of 24 October 2026 plus one record date
 - [Ocean-View Villas for Sale in Bali: Prices by Area](bali-ocean-view-villas-for-sale.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

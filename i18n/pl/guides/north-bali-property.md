@@ -1,21 +1,10 @@
----
-title: "Nieruchomości na północy Bali: Lovina, ceny i ryzyka"
-description: "Nieruchomości na północy Bali: grunt w Lovina o około 80% tańszy niż w Canggu, 2,5–3,5 godziny drogi, lotnisko bez lokalizacji i luki w planach."
-canonical_url: "https://riserealbali.com/pl/guides/north-bali-property/"
-language: pl
-topics: ["północ Bali", "Lovina", "Buleleng", "ceny gruntów", "lotnisko"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Północ Bali: tani grunt, długa droga i lotnisko, którego nie ma
 
 > **W skrócie**
 >
 > Grunt na północy Bali jest o około 80% tańszy niż w Canggu: Rp 2,59 mln za m² w Lovina i Singaraja wobec Rp 13 mln w Canggu (OwnPropertyAbroad, maj 2026 r.). Z lotniska jedzie się 2,5–3,5 godziny, a nowe lotnisko nie ma potwierdzonej lokalizacji. Kupuj pod lokalny rynek północy, nie pod lotnisko.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/north-bali-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/nieruchomosci-polnoc-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zasady są jak w reszcie Bali, bez wyjątków dla północy. Cudzoziemiec nie mo
 ### Czy północ Bali nadaje się na najem?
 
 Nie znaleźliśmy wiarygodnych danych o obłożeniu dla Lovina, a liczby z południa się nie przenoszą. Licz najem długoterminowy albo własne użytkowanie. Przychód z doby wliczaj dopiero wtedy, gdy nieruchomość pokaże własną 12-miesięczną historię rezerwacji i ma ważną licencję na najem.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

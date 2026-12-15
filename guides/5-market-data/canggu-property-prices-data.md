@@ -1,21 +1,10 @@
----
-title: "Canggu Property Prices: Data From 60 Projects"
-description: "Canggu price per m² in 2026: median Rp 53.1 mn across 60 new-build projects. Villa vs apartment, stage and lease. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/canggu-property-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "Canggu", "new builds"]
-areas: ["canggu"]
-last_updated: "2026-10-13"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Canggu Cost? Prices From 60 New-Build Projects
 
 > **Short answer**
 >
 > The median asking price of a square meter in Canggu new builds is Rp 53.1 mn, from 127 unit types in 60 projects in the Rise Real Bali database as of 13 October 2026. A villa meter costs Rp 39.8 mn, an apartment meter Rp 56.5 mn. Half of unit types cost Rp 2.83 bn to Rp 6.88 bn.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-property-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-property-prices-data/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Pererenan and Seseh Property Prices: 29 Projects](pererenan-seseh-property-prices-data.md)
 - [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

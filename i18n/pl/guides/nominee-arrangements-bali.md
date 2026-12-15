@@ -1,21 +1,10 @@
----
-title: "Zakup na podstawioną osobę (nominee) na Bali: co mówi prawo"
-description: "Zakup na podstawioną osobę (nominee) na Bali: co mówi prawo, co dodaje rozporządzenie 4/2026, sygnały ostrzegawcze i legalne drogi zakupu."
-canonical_url: "https://riserealbali.com/pl/guides/nominee-arrangements-bali/"
-language: pl
-topics: ["nominee", "Hak Milik", "prawo gruntowe Bali", "kupujący z zagranicy"]
-areas: ["berawa", "ungasan", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Zakup na podstawioną osobę (nominee) na Bali: co mówi prawo i co naprawdę byś miał
 
 > **W skrócie**
 >
 > Umowa nominee w Indonezji jest nieważna. Artykuł 26 ust. 2 ustawy agrarnej (5/1960) unieważnia każdą transakcję przenoszącą pełną własność na cudzoziemca, wprost albo pośrednio, a zapłaconych pieniędzy nie da się odzyskać. Ustawa 25/2007 unieważnia podstawione udziały w spółkach. Rozporządzenie prowincji Bali 4/2026 dodaje zakaz na poziomie prowincji z sankcjami administracyjnymi.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/nominee-arrangements-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/nominee-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Rozporządzeniem prowincji przyjętym w 2026 r. o kontroli konwersji gruntów pr
 ### Czego użyć zamiast nominee?
 
 Notarialnego leasehold, Hak Pakai, jeśli mieszkasz tu na KITAS lub KITAP, albo HGB na spółkę, którą masz. Sąd wyegzekwuje każde z tych trzech, i każde da się sprzedać dalej.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

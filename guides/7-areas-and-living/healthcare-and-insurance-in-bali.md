@@ -1,21 +1,10 @@
----
-title: "Healthcare and Insurance in Bali for Expats"
-description: "Bali health insurance for expats: hospitals, what a doctor costs, BPJS state cover, international policies, and the scooter and maternity clauses."
-canonical_url: "https://riserealbali.com/guides/healthcare-and-insurance-in-bali/"
-language: en
-topics: ["healthcare", "insurance", "hospitals", "BPJS", "maternity"]
-areas: ["sanur", "nusa-dua", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Healthcare and insurance in Bali: hospitals, costs and the policy clauses that decide a claim
 
 > **Short answer**
 >
 > Bali has private hospitals with English-speaking doctors, and a GP visit at a large one costs about Rp 350,000 during office hours. Health insurance isn't required for entry, but the state doesn't cover evacuation. Most expats pair an international policy with state BPJS, which costs Rp 150,000 monthly for first class in 2026.
 
-[Read the full guide](https://riserealbali.com/guides/healthcare-and-insurance-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/healthcare-and-insurance-in-bali/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Prices come from sources that publish them: BIMC's membership page for the GP fe
 - [Retire in Bali: Visa, Budget and Where to Live](retire-in-bali.md)
 - [Sanur Property for Sale: Prices, Rents and Who Should Buy](sanur-property.md)
 - [International Schools in Bali: Fees, Curricula and Waitlists](bali-international-schools.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

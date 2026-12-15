@@ -1,21 +1,10 @@
----
-title: "Risque de tsunami à Bali : historique, alertes et où acheter"
-description: "Risque de tsunami à Bali : vagues enregistrées depuis 1815, délais d’alerte, sirènes, évacuation, altitude par zone, vérifications avant d’acheter côté mer."
-canonical_url: "https://riserealbali.com/fr/guides/bali-tsunami-risk/"
-language: fr
-topics: ["tsunami", "séismes", "BMKG", "immobilier en bord de mer", "sécurité"]
-areas: ["kuta", "sanur", "nusa-dua", "uluwatu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Risque de tsunami à Bali : ce qui s'est passé, comment fonctionnent les alertes et quoi vérifier avant d'acheter
 
 > **En bref**
 >
 > Oui, mais rarement. La pire vague connue a frappé la côte nord en 1815 et mesurait 2 à 3 mètres ; celle de 1994 a atteint jusqu'à 5 mètres dans le sud-ouest. Selon l'agence indonésienne BMKG, l'alerte part désormais en 3 minutes maximum. Pour une villa en bord de mer, vérifiez l'altitude de la parcelle et le trajet à pied jusqu'à un point haut.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-tsunami-risk/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/risque-tsunami-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Pas dans le contrat de base. La garantie séisme est une extension qui regroupe 
 ### Combien de séismes Bali connaît-elle chaque année ?
 
 La station de géophysique de Denpasar en a enregistré 547 dans la région de Bali en 2025 et 582 en 2024. Dix ont été ressentis l'an dernier, et le plus fort atteignait la magnitude 5,4. La plupart sont bien trop faibles pour être perçus, mais un séisme peu profond près de maisons mal construites peut tout de même causer des dégâts.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

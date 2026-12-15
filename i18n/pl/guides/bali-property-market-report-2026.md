@@ -1,21 +1,10 @@
----
-title: "Rynek nieruchomości na Bali 2026: popyt, czynsze i planowanie przestrzenne"
-description: "Rynek nieruchomości na Bali 2026: płaskie przyjazdy, przychód z najmu w dół o 18–28%, strefy zagospodarowania, nowe przepisy i ceny domów w górę o 1,02%."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-market-report-2026/"
-language: pl
-topics: ["rynek nieruchomości", "raport rynkowy", "przychód z najmu", "strefy zagospodarowania", "2026"]
-areas: ["canggu", "pererenan", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Rynek nieruchomości na Bali 2026: popyt, czynsze i planowanie przestrzenne
 
 > **W skrócie**
 >
 > Rynek nieruchomości na Bali w 2026 r. to płaski popyt i przeciążona podaż. Przyjazdy zagraniczne od stycznia do lipca były 1,98% niższe niż w 2025 r. (BPS Bali), a liczba ofert w Pererenan wzrosła o 45,6%, przy czym każda oferta zarobiła o 27,9% mniej (AirROI). Ceny domów na Bali wzrosły o 1,02% rok do roku (Bank Indonesia, II kw. 2026).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-market-report-2026/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/rynek-nieruchomosci-bali-2026/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Perda 4/2026 weszła w życie 24 lutego, ograniczając zabudowę żyznych pól r
 ### Jak sprawdzić, czy willa na Bali leży w odpowiedniej strefie?
 
 Sprawdź działkę w systemie OSS i w szczegółowym planie zagospodarowania (RDTR) regencji. Badung, Denpasar i Gianyar są w pełni zmapowane. Tę kontrolę robimy bezpłatnie, zanim zapłacisz zadatek.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

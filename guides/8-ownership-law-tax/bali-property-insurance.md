@@ -1,21 +1,10 @@
----
-title: "Bali Villa Insurance: What It Covers and What It Costs"
-description: "What villa insurance covers in Bali, the OJK rates for fire, flood and earthquake cover, a worked premium on a Rp 2 bn rebuild and what rental owners add."
-canonical_url: "https://riserealbali.com/guides/bali-property-insurance/"
-language: en
-topics: ["Villa insurance", "Earthquake cover", "Fire policy", "OJK", "Rental villa"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Insuring a villa in Bali: the cover that matters, the rates and the gaps
 
 > **Short answer**
 >
 > Bali villa insurance starts with a fire policy covering fire, lightning, explosion, aircraft impact and smoke. Earthquake, eruption, tsunami and flood are paid extensions. On a Rp 2 billion rebuild cost in Badung, the regulated rates put fire, flood and earthquake cover at roughly Rp 4.2–4.5 million a year (our estimate).
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-insurance/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-insurance/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Rates come from OJK Circular 6/SEOJK.05/2017 (fire rate for dwellings in Appendi
 - [Bali Building Height Limit: The 15 Meter Rule Explained](bali-building-height-limit.md)
 - [Bali Property Lawyer: Role, Fees and How to Choose One](bali-property-lawyer.md)
 - [Bali Property Transaction Support: What a Buyer's Agent Handles](bali-property-transaction-support.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

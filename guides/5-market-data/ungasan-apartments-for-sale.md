@@ -1,21 +1,10 @@
----
-title: "Ungasan Apartments for Sale: Prices and Lease Terms"
-description: "Ungasan apartments cost a median Rp 2.83 bn across 31 listings in 9 projects. Compare bedrooms, lease terms, shared pools, and nearby areas."
-canonical_url: "https://riserealbali.com/guides/ungasan-apartments-for-sale/"
-language: en
-topics: ["Ungasan apartments for sale", "Ungasan", "apartments", "research", "prices"]
-areas: ["ungasan"]
-last_updated: "2026-10-31"
-author: "Dmitrii Rogov"
----
-
 # Ungasan Apartments for Sale: 31 Listings, Shared Pools and Management
 
 > **Short answer**
 >
 > An apartment in Ungasan has a median asking price of Rp 2.83 bn across 31 listings in 9 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. That is almost half the price of a median villa in the same area. The typical unit has one bedroom, about 52 m², and a shared pool.
 
-[Read the full guide](https://riserealbali.com/guides/ungasan-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ungasan-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

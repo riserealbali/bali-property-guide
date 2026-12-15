@@ -1,21 +1,10 @@
----
-title: "How to Check a Bali Developer Before You Pay"
-description: "Check a Bali developer in four free registers (AHU, OSS, GISTARU, BPN), confirm KKPR, PBG and SLF, and read the 20% PPJB rule before your first payment."
-canonical_url: "https://riserealbali.com/guides/how-to-check-a-bali-developer/"
-language: en
-topics: ["developers", "PPJB", "PBG", "OSS", "escrow"]
-areas: ["canggu", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # How to check a Bali developer before your first payment
 
 > **Short answer**
 >
 > Check a Bali developer in four free government registers: AHU for the company, OSS for its business license (NIB), GISTARU for the plot's zone and ATR/BPN for the land title. Then confirm the permit chain, KKPR, PBG and SLF. Under PP 12/2021, a presale agreement (PPJB) needs 20% of the project built.
 
-[Read the full guide](https://riserealbali.com/guides/how-to-check-a-bali-developer/)
+Source: Rise Real Bali, https://riserealbali.com/guides/how-to-check-a-bali-developer/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Registers and procedures come from official portals: Ministry of Law AHU, OSS RB
 - [Common Mistakes Buying Property in Bali (and Their Cost)](../8-ownership-law-tax/common-mistakes-buying-property-in-bali.md)
 - [Cost to Build a Villa in Bali: Per-m² Rates and What Adds Up](../5-market-data/cost-to-build-a-villa-in-bali.md)
 - [Bali New-Build Zoning: Data From 486 Projects](../5-market-data/bali-zoning-permits-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

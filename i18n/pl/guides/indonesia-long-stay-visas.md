@@ -1,21 +1,10 @@
----
-title: "KITAS i wizy na dłuższy pobyt w Indonezji dla właścicieli nieruchomości"
-description: "Wiza po przylocie, D1, KITAS dla pracujących zdalnie i inwestorów, Second Home i emerytalna – w rupiach, z tym, co zezwolenie daje właścicielowi."
-canonical_url: "https://riserealbali.com/pl/guides/indonesia-long-stay-visas/"
-language: pl
-topics: ["KITAS", "KITAP", "e-VOA", "Second Home", "E33G"]
-areas: ["ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # KITAS i wizy na dłuższy pobyt w Indonezji: który wariant pasuje właścicielowi willi na Bali
 
 > **W skrócie**
 >
 > Większość cudzoziemców mieszkających na Bali ma KITAS – roczne lub dwuletnie zezwolenie na pobyt, dobrane do źródła dochodu. Pracujący zdalnie biorą E33G przy dochodzie z zagranicy rzędu Rp 1,07 mld rocznie, inwestorzy ze spółką – E28A przy udziałach od Rp 10 mld. Krótkie wizyty załatwia wiza po przylocie za Rp 500 000.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/indonesia-long-stay-visas/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wiza-dlugi-pobyt-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tak, raz, o kolejne 30 dni za Rp 500 000. Przedłużenie składa się online, ni
 ### Jaka jest różnica między KITAS a KITAP?
 
 KITAS to ograniczone zezwolenie na rok lub dwa lata. KITAP to wersja stała: pięć lat na raz, odnawialna dowolną liczbę razy. Do KITAP kwalifikujesz się po dwóch do czterech nieprzerwanych lat na KITAS w tej samej kategorii.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

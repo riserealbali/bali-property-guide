@@ -1,21 +1,10 @@
----
-title: "Avocat immobilier à Bali : rôle, honoraires et critères de choix"
-description: "Qui peut être votre avocat immobilier à Bali, ce qu’il vérifie, les honoraires publiés en 2026 (Rp 5 à 30 M) et 15 questions à poser avant de signer."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-lawyer/"
-language: fr
-topics: ["Avocat immobilier", "Due diligence juridique", "Avocats", "Lettre de mission", "Relecture de bail"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Faut-il un avocat immobilier à Bali ? Ce qu'il vérifie et ce qu'il facture
 
 > **En bref**
 >
 > Aucune loi n'impose de prendre un avocat, mais un avocat immobilier à Bali est le seul professionnel de la transaction qui travaille pour vous seul. Un avocat indonésien (advokat) agréé contrôle le titre, le pouvoir de vendre du vendeur, le zonage, les permis et le contrat. Les barèmes publiés en 2026 situent un audit au forfait entre Rp 5 et 30 M. Le notaire, lui, doit rester neutre.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-lawyer/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/avocat-immobilier-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Deux barèmes datés de 2026 citent des forfaits de Rp 5 à 20 M (juin) et de 
 ### Quelle loi régit les achats immobiliers à Bali ?
 
 Le droit national indonésien s'applique sur toute l'île. La loi agraire de base (5/1960) définit les droits fonciers, le PP 24/1997 encadre l'enregistrement et les actes de PPAT, et le PP 16/2021 couvre les autorisations de construire. Les règlements provinciaux de Bali ajoutent des règles de zonage. L'avocat lit l'ensemble avec votre contrat.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

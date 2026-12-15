@@ -1,21 +1,10 @@
----
-title: "Villas de dos dormitorios en venta en Bali: qué compra cada presupuesto"
-description: "Villas de dos dormitorios en venta en Bali: mediana de Rp 5,00 mil millones en 210 anuncios. Qué compra cada presupuesto, mejores zonas y fases de obra."
-canonical_url: "https://riserealbali.com/es/guides/bali-2-bedroom-villas-for-sale/"
-language: es
-topics: ["villa de dos dormitorios en Bali", "villas en venta", "villas", "estudios", "precios"]
-areas: ["ubud", "uluwatu", "canggu", "ungasan"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Villas de dos dormitorios en venta en Bali: 210 anuncios por presupuesto y zona
 
 > **En resumen**
 >
 > Una villa de dos dormitorios en venta en Bali tiene un precio de lista mediano de Rp 5,00 mil millones en 210 anuncios de 165 proyectos. La mitad central cuesta Rp 4,01–6,16 mil millones. Ubud, Uluwatu y Canggu tienen más oferta. Las cifras salen de la instantánea de Rise Real Bali del 15 de noviembre de 2026.
 
-[Leer más](https://riserealbali.com/es/guides/bali-2-bedroom-villas-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/villas-2-dormitorios-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Las villas terminadas tienen una mediana de Rp 4,94 mil millones, cerca de la me
 ### ¿Puede un extranjero comprar una villa de dos dormitorios?
 
 Sí, en leasehold o mediante una sociedad PT PMA con derecho de superficie HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

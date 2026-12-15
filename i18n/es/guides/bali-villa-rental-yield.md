@@ -1,21 +1,10 @@
----
-title: "Rentabilidad de una villa en Bali por zonas: bruta y neta"
-description: "Rentabilidad de una villa en Bali: tarifas, ocupación y facturación en Seminyak, Uluwatu, Canggu, Pererenan y Ubud, y por qué lo realista es un 6–10 % neto."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-rental-yield/"
-language: es
-topics: ["rentabilidad", "rentabilidad neta", "ocupación", "Canggu", "Uluwatu"]
-areas: ["uluwatu", "canggu", "pererenan", "seminyak", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Rentabilidad de una villa en Bali por zonas: bruta y neta
 
 > **En resumen**
 >
 > Una villa bien gestionada en Bali deja entre un 6 y un 10 % neto al año, y entre un 8 y un 12 % en las mejores zonas. El folleto dirá 15–20 %, pero eso es bruto. En los 12 meses hasta septiembre de 2026, el anuncio medio de Seminyak facturó unos Rp 514 millones (AirROI). Al dueño le llega cerca del 60 % tras gastos e impuestos.
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-rental-yield/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/rentabilidad-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ La oferta creció más que la demanda. Pererenan sumó un 45,6 % más de anuncio
 ### ¿Es realista una rentabilidad garantizada del 15 %?
 
 Como cifra neta, rara vez. Comprueba si el tipo es bruto o neto, qué ocupación supone y quién paga la garantía. Las cláusulas del contrato están en nuestra guía de gestión y garantías.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

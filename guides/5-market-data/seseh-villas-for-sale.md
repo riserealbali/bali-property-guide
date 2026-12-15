@@ -1,21 +1,10 @@
----
-title: "Seseh Villas for Sale: Catalog Prices and Sizes"
-description: "Seseh villas cost a median Rp 6.41 bn across 10 villas in 8 projects. Price range, sizes, build stage, and a comparison with Pererenan."
-canonical_url: "https://riserealbali.com/guides/seseh-villas-for-sale/"
-language: en
-topics: ["Seseh villas for sale", "Seseh", "villas", "research", "prices"]
-areas: ["seseh"]
-last_updated: "2026-11-08"
-author: "Dmitrii Rogov"
----
-
 # Seseh Villas for Sale: 10 Villas on the Quiet Coast Past Pererenan
 
 > **Short answer**
 >
 > A villa in Seseh has a median asking price of Rp 6.41 bn across 10 villas in 8 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. Prices range from Rp 2.12 bn to Rp 30.39 bn. Three villas are completed and four are at the finishing stage.
 
-[Read the full guide](https://riserealbali.com/guides/seseh-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/seseh-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

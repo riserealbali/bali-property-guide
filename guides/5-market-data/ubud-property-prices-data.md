@@ -1,21 +1,10 @@
----
-title: "Ubud Property Prices: Data From 59 Projects"
-description: "Ubud price per m² in 2026: median Rp 46.0 mn across 59 new-build projects. Villa vs apartment, stage and lease. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/ubud-property-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "Ubud", "new builds"]
-areas: ["ubud"]
-last_updated: "2026-10-13"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Ubud Cost? Prices From 59 New-Build Projects
 
 > **Short answer**
 >
 > The median asking price per square meter in Ubud new builds is Rp 46.0 mn, from 131 unit types in 59 projects in the Rise Real Bali database as of 13 October 2026. A villa meter costs Rp 41.3 mn and an apartment meter Rp 55.0 mn. Half of unit types cost Rp 2.65 bn to Rp 5.94 bn.
 
-[Read the full guide](https://riserealbali.com/guides/ubud-property-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ubud-property-prices-data/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Pererenan and Seseh Property Prices: 29 Projects](pererenan-seseh-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

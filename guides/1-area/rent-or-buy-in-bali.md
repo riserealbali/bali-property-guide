@@ -1,21 +1,10 @@
----
-title: "Rent or Buy in Bali: The Numbers Over Five Years"
-description: "Renting vs buying a villa in Bali over five years: long-term rents by area, the real cost of owning a leasehold, and how many months of letting close the gap."
-canonical_url: "https://riserealbali.com/guides/rent-or-buy-in-bali/"
-language: en
-topics: ["rent or buy", "long-term rental", "leasehold", "Canggu", "cost of living"]
-areas: ["canggu", "pererenan", "ubud", "umalas"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Rent or buy in Bali: the numbers over five years
 
 > **Short answer**
 >
 > For a home you live in, renting usually wins. An annual lease on a two-bedroom Canggu villa costs about Rp 337 million a year. Owning a similar Rp 5 billion leasehold costs about Rp 420 million a year in lease run-off, upkeep and set-up (our model). Letting the villa out about three months a year closes the gap.
 
-[Read the full guide](https://riserealbali.com/guides/rent-or-buy-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/rent-or-buy-in-bali/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Rents come from our own sample of 480 long-term listings in nine areas, collecte
 - [Bali vs Dubai Property: Net Yield, Costs and Exit](bali-vs-dubai-property.md)
 - [Canggu vs Pererenan: Prices, Rents and Who Each Suits](canggu-vs-pererenan.md)
 - [Bali Land Prices by Area: Per-Are Rates and Trends](bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

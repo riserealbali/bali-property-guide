@@ -1,21 +1,10 @@
----
-title: "Villa de 6 à 8 chambres à Bali : prix et coûts"
-description: "Villas de six à huit chambres à Bali : surface, prix par chambre, tarif de nuit nécessaire, personnel, électricité, licences et zonage. Prix en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/large-villa-bali/"
-language: fr
-topics: ["grande villa", "villa 8 chambres", "villa 6 chambres", "charges d'exploitation", "location pour groupes"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Combien coûte une grande villa à Bali ? Six à huit chambres, par chambre et par an de fonctionnement
 
 > **En bref**
 >
 > Une villa de six à huit chambres de notre catalogue couvre 379 à 865 m² et se vend de Rp 9,52 Md à Rp 66,45 Md, soit de Rp 1,59 à 8,31 Md par chambre. Pour dégager 6 % net par an, une telle villa doit générer 10 % de son prix en chiffre d'affaires brut. Une équipe de sept employés coûte à elle seule environ Rp 28 à 38 M par mois (notre estimation).
 
-[En savoir plus](https://riserealbali.com/fr/guides/large-villa-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/grande-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Une équipe de sept personnes (un gérant, trois employés de maison, un jardini
 ### Un étranger peut-il acheter une grande villa à Bali ?
 
 Oui, par un leasehold, un droit d'usage (Hak Pakai) pour les résidents titulaires d'un permis de séjour, ou une PT PMA qui détient le terrain en HGB. Un particulier étranger ne peut pas posséder en son nom un terrain en pleine propriété, y compris pour des villas en pleine propriété comme celle de huit chambres.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

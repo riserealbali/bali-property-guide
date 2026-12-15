@@ -1,21 +1,10 @@
----
-title: "Télétravailler à Bali : visa E33G, internet et ce que la loi permet"
-description: "Qui peut légalement travailler depuis Bali, permis télétravailleur E33G en roupies, débits internet mesurés, prix des offres à domicile et décalage horaire."
-canonical_url: "https://riserealbali.com/fr/guides/working-remotely-from-bali/"
-language: fr
-topics: ["télétravail", "E33G", "visa nomade numérique", "internet", "permis de travail"]
-areas: ["berawa", "canggu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Télétravailler depuis Bali : le visa, la connexion et où passe la limite légale
 
 > **En bref**
 >
 > Vous pouvez télétravailler légalement depuis Bali si votre employeur et vos clients sont à l'étranger, avec le permis de télétravailleur E33G : des revenus de source étrangère d'environ Rp 1,07 Md par an et une durée d'un an. Travailler pour quiconque en Indonésie avec un visa touristique est un délit passible de cinq ans de prison et de Rp 500 M d'amende.
 
-[En savoir plus](https://riserealbali.com/fr/guides/working-remotely-from-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/visa-nomade-numerique-indonesie/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En général, si vous choisissez soigneusement la maison. Le débit descendant f
 ### Les télétravailleurs de Bali paient-ils l'impôt indonésien ?
 
 Souvent, oui. Dépasser 183 jours sur 12 mois fait de vous un résident fiscal, et un permis d'un an peut être lu comme le signe que vous comptez vivre ici. Les résidents sont imposés sur leurs revenus de partout.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

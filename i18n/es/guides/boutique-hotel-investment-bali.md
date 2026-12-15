@@ -1,21 +1,10 @@
----
-title: "Hotel boutique en Bali: licencias, costes y rentabilidad"
-description: "Qué cuesta montar un hotel boutique en Bali, qué licencia necesita un extranjero, ocupación real y un modelo de recuperación a ocho habitaciones."
-canonical_url: "https://riserealbali.com/es/guides/boutique-hotel-investment-bali/"
-language: es
-topics: ["Inversión hotelera", "PT PMA", "KBLI", "Licencias", "Ocupación"]
-areas: ["canggu", "uluwatu", "pererenan"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Invertir en un hotel boutique en Bali: licencias, costes y rentabilidad
 
 > **En resumen**
 >
 > Sí, si licencias bien el proyecto. Un extranjero puede ser propietario íntegro de un hotel boutique en Bali a través de una PT PMA con un código de hotel con estrellas o de villas con servicio, no con la licencia de pondok wisata que citan la mayoría de las guías. Un edificio de 8 habitaciones y 500 m² cuesta entre Rp 4.000 y 6.000 millones y se recupera en 3,4–5,5 años, según la ocupación.
 
-[Leer más](https://riserealbali.com/es/guides/boutique-hotel-investment-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/hotel-boutique-en-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ En nuestro modelo, para un proyecto de 8 habitaciones y Rp 4.950 millones, la re
 ### ¿Qué impuestos paga un hotel en Bali sobre los ingresos por habitación?
 
 Hasta un 10 % de PBJT sobre los ingresos brutos por habitación, cobrado antes de descontar gastos, más el 22 % de impuesto de sociedades sobre el beneficio de la PT PMA y el 20 % de retención si el beneficio sale de Indonesia como dividendo.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

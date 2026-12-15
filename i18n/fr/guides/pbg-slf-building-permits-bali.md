@@ -1,21 +1,10 @@
----
-title: "PBG et SLF à Bali : permis de construire et certificat de conformité"
-description: "PBG et IMB, ce que prouve un SLF, sa durée (20 ou 5 ans), pourquoi certaines villas achevées de Bali n’en ont pas et quoi demander avant un acompte."
-canonical_url: "https://riserealbali.com/fr/guides/pbg-slf-building-permits-bali/"
-language: fr
-topics: ["PBG", "SLF", "IMB", "permis de construire", "certificat de conformité"]
-areas: ["seseh", "cemagi"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PBG et SLF à Bali : le permis de construire et le certificat de conformité
 
 > **En bref**
 >
 > Le PBG est le permis de construire indonésien : il a remplacé l'IMB en vertu du PP 16/2021 et doit être obtenu avant les travaux. Le SLF, certificat de conformité, est délivré après l'inspection du bâtiment achevé. Selon le PP 16/2021, un SLF dure 20 ans pour une maison individuelle et 5 ans pour les autres bâtiments, puis doit être renouvelé.
 
-[En savoir plus](https://riserealbali.com/fr/guides/pbg-slf-building-permits-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/permis-construire-pbg-slf-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Vingt ans pour une maison individuelle ou en bande et cinq ans pour les autres b
 ### Qui délivre le PBG et le SLF à Bali ?
 
 Le gouvernement du kabupaten, par le système en ligne SIMBG. Chaque kabupaten fixe sa propre redevance de PBG, et les délais de traitement varient d'un kabupaten à l'autre.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

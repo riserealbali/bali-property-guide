@@ -1,21 +1,10 @@
----
-title: "Bali Leasehold Extensions: What Happens When the Lease Runs Out"
-description: "Bali leasehold extension explained: what happens when the lease expires, the six clauses to check, and what to do if your contract has none."
-canonical_url: "https://riserealbali.com/guides/bali-leasehold-extension/"
-language: en
-topics: ["leasehold extension", "Hak Sewa", "lease contract", "Bali property"]
-areas: ["kedungu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali leasehold extensions: what happens when the lease runs out
 
 > **Short answer**
 >
 > At the end of a Bali leasehold (Hak Sewa), the land and the building revert to the landowner. Indonesian law has no automatic extension. Your right to extend exists only if the contract grants it, with a price formula and a notice deadline. About six in ten leasehold listings in our catalog quote one (September 2026).
 
-[Read the full guide](https://riserealbali.com/guides/bali-leasehold-extension/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-leasehold-extension/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ The legal position comes from the Indonesian Civil Code (Articles 1575 and 1576)
 - [Bali Leasehold in Numbers: Terms of 254 Projects](../5-market-data/bali-leasehold-terms-data.md)
 - [Bali Leasehold Cost per Year: Area Ranking](../5-market-data/bali-leasehold-cost-per-year-data.md)
 - [PT PMA for Property in Bali: When It Makes Sense and What It Costs](pt-pma-for-property-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

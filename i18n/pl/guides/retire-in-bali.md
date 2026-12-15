@@ -1,21 +1,10 @@
----
-title: "Emerytura na Bali: wiza, budżet i gdzie zamieszkać"
-description: "Emerytura na Bali: zasady zezwoleń E33F i E33E, miesięczny budżet w rupiach, opieka zdrowotna, podatki i co emeryt może kupić. Progi sprawdzone w 2026 r."
-canonical_url: "https://riserealbali.com/pl/guides/retire-in-bali/"
-language: pl
-topics: ["Emerytura", "Wiza emerytalna", "E33E", "E33F", "Koszty życia"]
-areas: ["sanur", "ubud", "nusa-dua"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Jak przejść na emeryturę na Bali: zezwolenie, miesięczny budżet i co wolno kupić
 
 > **W skrócie**
 >
 > Na emeryturze na Bali potrzebujesz zezwolenia na pobyt emerytalny, dostępnego od 55. roku życia. Roczne E33F idzie przez sponsora. Pięcioletnie E33E nie wymaga sponsora, ale żąda około Rp 895 mln na rachunku w banku państwowym. Para wydaje miesięcznie około Rp 11,8 mln, bez czynszu (nasze wyliczenie).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/retire-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/emerytura-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie. Oba zezwolenia zakazują pracy najemnej u lokalnych pracodawców i sprzeda�
 ### Czy emerytura na Bali jest tańsza niż w Polsce?
 
 Na co dzień często tak. Mieszkając samotnie, wydasz około Rp 5,2 mln miesięcznie przed czynszem, a prywatna wizyta u lekarza ogólnego w BIMC kosztuje Rp 350 000. Różnicę zmniejsza ubezpieczenie, bo polisy międzynarodowe dla starszego wieku wycenia się według wieku i historii. Zdobądź ofertę, potem porównaj całą miesięczną sumę.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

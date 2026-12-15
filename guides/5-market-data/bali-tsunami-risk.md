@@ -1,21 +1,10 @@
----
-title: "Bali Tsunami Risk: History, Warnings and Where to Buy"
-description: "Bali tsunami risk in facts: waves recorded since 1815, warning times, sirens, evacuation, elevation by area and what to check before buying near the coast."
-canonical_url: "https://riserealbali.com/guides/bali-tsunami-risk/"
-language: en
-topics: ["tsunami", "earthquakes", "BMKG", "coastal property", "safety"]
-areas: ["kuta", "sanur", "nusa-dua", "uluwatu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Bali tsunami risk: what has happened, how warnings work and what to check before you buy
 
 > **Short answer**
 >
 > Yes, but rarely. The worst recorded wave hit the north coast in 1815 and stood 2 to 3 meters high, and a 1994 wave reached up to 5 meters in the southwest. BMKG says alerts now go out within 3 minutes. For a coastal villa, check the plot's elevation and the walk to high ground.
 
-[Read the full guide](https://riserealbali.com/guides/bali-tsunami-risk/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-tsunami-risk/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Event dates, magnitudes and wave heights come from Wikipedia summaries of the sc
 - [Living in Bali: The Pros and Cons Owners Don't Hear From Brochures](../7-areas-and-living/living-in-bali-pros-and-cons.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

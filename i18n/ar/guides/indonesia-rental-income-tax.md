@@ -1,21 +1,10 @@
----
-title: "ضريبة دخل الإيجار في إندونيسيا: PPh 26 وPBJT والرقم الضريبي NPWP"
-description: "غير المقيم يدفع 20% PPh 26 على إيجار فيلا في بالي، والمقيم 10% على إيجار طويل، والنزيل 10% PBJT. متى تحتاج NPWP، ومتى تصبح مقيماً ضريبياً."
-canonical_url: "https://riserealbali.com/ar/guides/indonesia-rental-income-tax/"
-language: ar
-topics: ["PPh 26", "ضريبة دخل الإيجار", "PBJT", "NPWP", "الإقامة الضريبية"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # ضريبة دخل الإيجار في إندونيسيا: من يدفع PPh 26، ومتى تحتاج الرقم الضريبي NPWP
 
 > **باختصار**
 >
 > المالك غير المقيم ضريبياً في إندونيسيا يدفع استقطاعاً 20% (PPh 26) على الإيجار الإجمالي، دون خصومات ودون تخفيف من أي اتفاقية. المقيم الضريبي الذي يؤجّر بعقد طويل يدفع 10% نهائية بموجب اللائحة الحكومية 34/2017. الإيجار الليلي يخضع أيضاً لضريبة إقليمية 10% (PBJT، وكانت تُعرف بـPHR) يدفعها النزيل.
 
-[المزيد](https://riserealbali.com/ar/guides/indonesia-rental-income-tax/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/indonesia-rental-income-tax/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل تفرض إندونيسيا ضريبة إضافية إن لم يكن لديك رقم NPWP؟
 
 نعم على بعض البنود: استقطاع الأجور يرتفع 20%، وPPh 22 وPPh 23 يتضاعفان. أما الضريبة النهائية 10% على الإيجار الطويل فتبقى كما هي بوجود الرقم أو دونه، لكن شركة الإدارة ستطلبه غالباً قبل أول تحويل.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

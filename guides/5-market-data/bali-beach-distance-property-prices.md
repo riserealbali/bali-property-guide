@@ -1,21 +1,10 @@
----
-title: "Beach Distance and Property Prices in Bali"
-description: "How beach distance changes Bali property prices: 770 unit types in five zones. Villa and apartment price per m², areas by distance to the ocean."
-canonical_url: "https://riserealbali.com/guides/bali-beach-distance-property-prices/"
-language: en
-topics: ["Bali beachfront property prices", "research", "beach distance", "villas", "apartments"]
-areas: ["cemagi", "kedungu", "sanur", "seseh"]
-last_updated: "2026-10-23"
-author: "Dmitrii Rogov"
----
-
 # How Much Is Being Near the Beach Worth in Bali? Prices of 770 Unit Types by Distance to the Ocean
 
 > **Short answer**
 >
 > In Bali, villa price per m² is almost flat within 2 km of the beach at Rp 46.9 mn. Beyond 2 km villas are 14% cheaper per m². For apartments the line is closer: 1–2 km from the beach costs 16% less per m² than within 1 km. Based on 770 unit types in the Rise Real Bali database, 23 October 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-beach-distance-property-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-beach-distance-property-prices/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali House for Sale: Prices of 2–4 Bedroom Villas by Area](bali-house-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

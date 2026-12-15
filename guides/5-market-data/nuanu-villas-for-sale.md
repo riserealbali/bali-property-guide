@@ -1,21 +1,10 @@
----
-title: "Nuanu Villas for Sale: Prices and Ownership Type"
-description: "Nuanu villas cost a median Rp 10.44 bn across 19 villas in 9 projects. Prices by bedrooms, build stage, and ownership type."
-canonical_url: "https://riserealbali.com/guides/nuanu-villas-for-sale/"
-language: en
-topics: ["Nuanu villas for sale", "Nuanu", "villas", "research", "prices"]
-areas: ["nuanu"]
-last_updated: "2026-11-08"
-author: "Dmitrii Rogov"
----
-
 # Nuanu Villas for Sale: 19 Villas in a New City
 
 > **Short answer**
 >
 > A villa in Nuanu has a median asking price of Rp 10.44 bn across 19 villas in 9 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. Most villas are sold off-plan. Seven villas list freehold in the catalog.
 
-[Read the full guide](https://riserealbali.com/guides/nuanu-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nuanu-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

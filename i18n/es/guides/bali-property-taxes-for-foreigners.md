@@ -1,21 +1,10 @@
----
-title: "Impuestos de una casa en Bali para extranjeros: compra, tenencia y venta"
-description: "Qué paga un extranjero en Bali: 5 % de BPHTB, 2,5 % del vendedor, 0,2–0,3 % de PBB-P2 anual en Badung, y por qué el leasehold evita el BPHTB."
-canonical_url: "https://riserealbali.com/es/guides/bali-property-taxes-for-foreigners/"
-language: es
-topics: ["BPHTB", "PBB-P2", "NJOP", "impuestos", "IVA"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Impuestos de una casa en Bali para extranjeros: qué pagas al comprar, mantener y vender
 
 > **En resumen**
 >
 > Un extranjero que pasa un título a su nombre en Bali paga el BPHTB, un impuesto de transmisión del 5 % sobre el precio por encima de una franquicia de Rp 80 millones. El vendedor paga un 2,5 % de impuesto final sobre la renta. El impuesto anual sobre el suelo y la construcción (PBB-P2) en Badung es del 0,2–0,3 % del valor catastral oficial. Un leasehold normal no paga BPHTB en absoluto.
 
-[Leer más](https://riserealbali.com/es/guides/bali-property-taxes-for-foreigners/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/impuestos-casa-bali-extranjeros/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No existe un impuesto de plusvalía separado. Quien vende un título paga un 2,5
 ### ¿Indonesia tiene impuesto de sucesiones?
 
 No. La propiedad heredada no tributa como renta. El heredero paga BPHTB sobre un título, con una franquicia mayor de Rp 300 millones en Badung, y Denpasar aplica el 0 % a herederos en línea directa.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

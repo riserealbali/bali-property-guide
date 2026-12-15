@@ -1,21 +1,10 @@
----
-title: "Leasehold en Bali en cifras: plazos de 254 proyectos"
-description: "Leasehold en Bali: mediana de 29 años, el 82% de los proyectos con 30 o menos. Condiciones de renovación y coste por año por zona. Estudio de Rise Real Bali."
-canonical_url: "https://riserealbali.com/es/guides/bali-leasehold-terms-data/"
-language: es
-topics: ["leasehold", "estudio", "prórroga del arrendamiento", "propiedad", "coste por año"]
-areas: ["uluwatu", "canggu", "ubud", "pererenan", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Leasehold en Bali en cifras: cuánto duran los arrendamientos y cuánto cuesta un año de propiedad
 
 > **En resumen**
 >
 > El plazo mediano del leasehold en la obra nueva de Bali es de 29 años. El dato sale de 254 proyectos de la base de Rise Real Bali, a 9 de octubre de 2026. El 82% de los proyectos ofrece 30 años o menos; solo el 7% ofrece 50 años o más. La renovación suele hacerse al precio de mercado del momento: solo 9 de 64 proyectos la fijan por adelantado. Un año de propiedad cuesta una mediana de Rp 99,1 millones en Uluwatu y de Rp 221 millones en Pererenan.
 
-[Leer más](https://riserealbali.com/es/guides/bali-leasehold-terms-data/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/plazos-leasehold-bali-datos/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Compare el coste por año: una villa a 30 años por Rp 5.310 millones cuesta Rp 
 ### ¿Pueden los extranjeros comprar en propiedad plena en Bali?
 
 El Hak Milik es solo para ciudadanos indonesios. Un extranjero puede tener una propiedad a través de su propia PT PMA, con Hak Guna Bangunan (30 + 20 + 30 años).
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

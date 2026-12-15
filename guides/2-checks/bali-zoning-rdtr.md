@@ -1,21 +1,10 @@
----
-title: "Bali Zoning (RDTR): How to Read It and Why It Decides Everything"
-description: "How Bali zoning works: the RDTR, the 50% and 15 m caps, KDB and KDH, green zones, the 2025 moratorium and how to check a plot before a deposit."
-canonical_url: "https://riserealbali.com/guides/bali-zoning-rdtr/"
-language: en
-topics: ["zoning", "RDTR", "KKPR", "green zone", "moratorium"]
-areas: ["kedungu", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali zoning (RDTR): how to read the plan for your plot
 
 > **Short answer**
 >
 > Each regency's detailed spatial plan, the RDTR, decides what you can build on a Bali plot. The land certificate doesn't. Provincial Regulation 2/2023 caps tourism-zone buildings at 50% plot coverage and 15 meters. Detailed plans covered 31.49% of Bali on February 12, 2026, with Badung, Gianyar and Denpasar fully mapped.
 
-[Read the full guide](https://riserealbali.com/guides/bali-zoning-rdtr/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-zoning-rdtr/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Regulatory points come from the texts of Perda Provinsi Bali 2/2023, Law 26/2007
 - [Bali Property Market Report 2026: Demand, Rents and Zoning](../1-area/bali-property-market-report-2026.md)
 - [Bali Building Height Limit: The 15 Meter Rule Explained](../8-ownership-law-tax/bali-building-height-limit.md)
 - [Bali Leasehold Extensions: What Happens When the Lease Runs Out](bali-leasehold-extension.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

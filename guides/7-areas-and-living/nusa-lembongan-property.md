@@ -1,21 +1,10 @@
----
-title: "Nusa Lembongan Property for Sale: Access, Land and Risks"
-description: "Nusa Lembongan property: the Sanur boat, how foreigners can hold land, zoning gaps, water and power, and what to check before you pay a deposit."
-canonical_url: "https://riserealbali.com/guides/nusa-lembongan-property/"
-language: en
-topics: ["Nusa Lembongan", "islands", "Klungkung", "leasehold", "zoning"]
-areas: ["sanur"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Nusa Lembongan property: what the island offers and what to check before you buy
 
 > **Short answer**
 >
 > On Nusa Lembongan, foreigners lease land rather than own it, on an island of 8.7 km² and about 5,000 residents. The fast boat from Sanur takes 30–45 minutes and costs Rp 175,000–450,000 one way. Klungkung's detailed zoning plans covered 0% of the regency in February 2026, so verify every plot yourself.
 
-[Read the full guide](https://riserealbali.com/guides/nusa-lembongan-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nusa-lembongan-property/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Island size and population come from Wikipedia's Nusa Lembongan entry and are es
 - [Nusa Dua and Sanur Property Prices: 30 Projects](../5-market-data/nusa-dua-sanur-property-prices-data.md)
 - [Beyond Bali: Lombok, Sumba, Flores and Nusa Penida for Property Buyers](../1-area/lombok-sumba-flores-property.md)
 - [Bali Apartment Investment: Ownership, Yield, Exit](../6-rental-yields/bali-apartment-investment.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

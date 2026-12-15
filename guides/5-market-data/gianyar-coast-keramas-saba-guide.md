@@ -1,21 +1,10 @@
----
-title: "Gianyar Coast: Keramas, Saba and Lebih Land Prices"
-description: "Keramas and Saba land at Rp 150–950 mn per are, conflicting Saba benchmarks, surf and airport access, plus coastal plot checks."
-canonical_url: "https://riserealbali.com/guides/gianyar-coast-keramas-saba-guide/"
-language: en
-topics: ["Gianyar", "Keramas", "Saba", "Lebih", "coastal land"]
-areas: []
-last_updated: "2026-10-29"
-author: "Dmitrii Rogov"
----
-
 # Gianyar Coast: Surf, Roads and Land in Keramas, Saba and Lebih
 
 > **Short answer**
 >
 > Keramas land asks Rp 150–950 mn per are in Brighton's October overview. For Saba, the source's square-meter rates convert to Rp 200–800 mn per are. The same overview separately quotes a usual Rp 150–200 mn, so the two benchmarks conflict. Keramas is 45–60 minutes from the airport via the I.B. Mantra bypass.
 
-[Read the full guide](https://riserealbali.com/guides/gianyar-coast-keramas-saba-guide/)
+Source: Rise Real Bali, https://riserealbali.com/guides/gianyar-coast-keramas-saba-guide/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Land figures are Brighton asking prices from October 2026, not completed sales. 
 - [Tanah Lot and Kaba-Kaba: Land and Roads Near Nuanu](tanah-lot-kaba-kaba-area-guide.md)
 - [West Bali: Balian and Medewi Surf, Roads and Land Prices](west-bali-balian-medewi-guide.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Studia na sprzedaż w Ungasan: ceny i rzuty"
-description: "Studia na sprzedaż w Ungasan · przedział cen Rp 1,57 mld – Rp 2,83 mld. Oferty · 9."
-canonical_url: "https://riserealbali.com/pl/guides/ungasan-studios-for-sale/"
-language: pl
-topics: ["Studia na sprzedaż w Ungasan"]
-areas: ["ungasan"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Studia na sprzedaż w Ungasan: ceny i rzuty
 
 > **W skrócie**
 >
 > W katalogu jest 9 ofert sprzedaży w 5 projektach, od Rp 1,57 mld do Rp 2,83 mld. Dane pochodzą z Airtable według stanu na 3 grudnia 2026 r. Przedział pomaga wybrać lokale do oględzin przed porównaniem umów.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/ungasan-studios-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/studia-na-sprzedaz-ungasan/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tabela etapów pokazuje, które lokale oznaczono jako ukończone. Potwierdź dos
 ### Czy te ceny pomogą wycenić odsprzedaż?
 
 Przy odsprzedaży porównaj niedawne transakcje i uwzględnij stan nieruchomości, czas trwania umowy oraz lokalizację.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

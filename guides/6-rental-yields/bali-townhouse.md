@@ -1,21 +1,10 @@
----
-title: "Bali Townhouse for Sale: Prices, Titles and Fees"
-description: "Bali townhouse for sale: price per m² from our catalog, townhouse vs villa, the title a foreigner can hold, shared fees and the permits to check."
-canonical_url: "https://riserealbali.com/guides/bali-townhouse/"
-language: en
-topics: ["bali townhouse", "townhouse for sale bali", "townhouse vs villa", "leasehold townhouse", "service charge"]
-areas: ["nyanyi", "umalas", "cemagi", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # A Bali townhouse for sale: what a shared wall does to price and rent
 
 > **Short answer**
 >
 > A Bali townhouse is a house in a row: it shares at least one wall, has its own entrance and usually sits in a managed cluster. In our October 2026 catalog sample, townhouses cost Rp 2.64–9.06 billion, all on leasehold. The median was Rp 47.3 million per m², above the villa median of Rp 42.1 million.
 
-[Read the full guide](https://riserealbali.com/guides/bali-townhouse/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-townhouse/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ Catalog figures come from townhouse listings and villa units (single stated floo
 - [Long Term Rental in Bali: What Owners Earn and Keep](bali-long-term-rental-investment.md)
 - [Bali Property Valuation: How to Value a Villa](bali-property-valuation.md)
 - [Bali Villa Construction Materials: Frames, Walls, Roofs](bali-villa-construction-materials.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

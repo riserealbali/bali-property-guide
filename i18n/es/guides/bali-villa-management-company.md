@@ -1,21 +1,10 @@
----
-title: "Gestora de villas en Bali: cómo elegir la tuya"
-description: "Cómo elegir una gestora de villas en Bali: licencias, cláusulas del contrato, informes al propietario, base de la comisión y señales de alarma antes de firmar."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-management-company/"
-language: es
-topics: ["gestión de villas", "contrato de gestión", "extracto del propietario", "gestora de alquiler", "licencia de alquiler"]
-areas: ["canggu", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Cómo elegir una empresa de gestión de villas en Bali: contrato, informes y señales de alarma
 
 > **En resumen**
 >
 > Antes de firmar con una gestora de villas en Bali, comprueba cinco cosas: un NIB consultable en el portal OSS, referencias de propietarios actuales, un extracto mensual de muestra, un contrato escrito con la base de la comisión clara y una cláusula de salida. Las comisiones publicadas van del 10 al 30 % de la facturación (2026).
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-management-company/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/gestora-de-villas-en-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, si el contrato lo permite. Escribe cuántas noches de propietario tienes, c
 ### ¿Qué pasa si a mi gestora le falta la licencia?
 
 Las plataformas pueden retirar el anuncio de tu villa. El ministerio dijo que la retirada podía empezar el 1 de agosto de 2026. No hay multa por la retirada, pero las reservas se detienen hasta que el operador complete la licencia. Un operador que termine los trámites puede volver a las plataformas. Pide el NIB antes de firmar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

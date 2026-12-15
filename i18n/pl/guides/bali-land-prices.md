@@ -1,21 +1,10 @@
----
-title: "Ile kosztuje działka na Bali: ceny za ar według lokalizacji"
-description: "Ceny działek na Bali za ar: Canggu Rp 1,2–2,5 mld, Uluwatu Rp 0,5–1,5 mld, Ubud Rp 0,4–1,2 mld. Czynsz leasehold, premia freehold i trend cen."
-canonical_url: "https://riserealbali.com/pl/guides/bali-land-prices/"
-language: pl
-topics: ["ceny działek", "cena za ar", "leasehold", "freehold", "trend cen"]
-areas: ["canggu", "uluwatu", "ubud", "seseh", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Ceny działek na Bali według lokalizacji: stawki za ar, czynsz leasehold i trend
 
 > **W skrócie**
 >
 > Grunt na własność (freehold) w centrum Canggu wystawiany jest za Rp 1,2–2,5 mld za ar, w Uluwatu za Rp 0,5–1,5 mld, a w Ubud za Rp 0,4–1,2 mld (Magnum Estate, maj 2026). Dzierżawa ara w Canggu kosztuje Rp 25–45 mln rocznie. Ceny wzrosły w latach 2024–2026 o mniej więcej 15–30%.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-land-prices/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ile-kosztuje-dzialka-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Grunt podrożał o mniej więcej 15–30% w latach 2024–2026, a wzrost przesuw
 ### Dlaczego raporty o cenach gruntów dla tej samej lokalizacji tak bardzo się różnią?
 
 Bo różnie dobierają próbę. Jeden liczy działki deweloperskie w najlepszych punktach, drugi – każdą działkę na portalach. Dla Uluwatu daje to Rp 5–8 mln za m² w jednym przeglądzie i ok. Rp 14 mln w drugim.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

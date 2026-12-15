@@ -1,21 +1,10 @@
----
-title: "Canggu ou Pererenan : où acheter une villa à Bali ?"
-description: "Canggu ou Pererenan pour acheter à Bali ? Prix des villas, loyers à l’année, revenus à la nuitée, surf, circulation et zonage comparés en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/canggu-vs-pererenan/"
-language: fr
-topics: ["Canggu", "Pererenan", "comparatif de quartiers", "revenus locatifs", "location longue durée"]
-areas: ["canggu", "pererenan", "umalas", "berawa"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Canggu ou Pererenan : deux voisins, une même clientèle, des arbitrages différents
 
 > **En bref**
 >
 > Canggu convient à qui veut une sortie facile et tout à pied. Pererenan convient à qui veut la même clientèle dans une rue plus calme. Sur les douze mois jusqu'à juillet 2026, une annonce de Pererenan a rapporté Rp 386 M, contre Rp 376 M à Canggu (AirROI). Mais l'offre a progressé de 45,6 % à Pererenan, alors qu'elle a reculé de 8 % à Canggu.
 
-[En savoir plus](https://riserealbali.com/fr/guides/canggu-vs-pererenan/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/canggu-vs-pererenan/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Pas facilement. La vague de Pererenan casse sur le récif et la roche et convien
 ### Canggu ou Pererenan pour une famille ?
 
 Les deux conviennent pour l'accès à l'école, car la Canggu Community School est proche. Aucune des deux plages n'est adaptée à la baignade des jeunes enfants. Les familles qui veulent des rues tranquilles choisissent souvent Umalas, celles qui veulent une mer calme choisissent Sanur.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Banjar na Bali: ile płacą zagraniczni właściciele i jak to działa"
-description: "Czym jest banjar, miesięczne składki według okolicy (Rp 50 000–300 000), opłaty na ceremonie, kto powinien płacić i jak działa Nyepi dla właściciela willi."
-canonical_url: "https://riserealbali.com/pl/guides/banjar-bali-guide/"
-language: pl
-topics: ["Banjar", "Społeczność", "Życie na Bali", "Nyepi"]
-areas: ["canggu", "pererenan", "umalas", "sanur"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Banjar na Bali: ile płacą zagraniczni właściciele i jak to działa
 
 > **W skrócie**
 >
 > Banjar to balijska rada sąsiedzka, coś jak wspólnota mieszkaniowa oparta na świątyni i kalendarzu ceremonii zamiast na księdze wieczystej. Prowadzi ochronę, utrzymanie drogi i ceremonie na swoim terenie. Właściciel płaci zwykle Rp 50 000–300 000 miesięcznie – mniej w cichych okolicach jak Sanur, więcej w gęstych rejonach ekspatów jak Canggu, Berawa, Pererenan i Umalas – plus okazjonalne składki na ceremonie, Rp 100 000–500 000. To zwyczaj sąsiedzki, nie podatek – ale kto płaci, zapisz w umowie.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/banjar-bali-guide/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/banjar-na-bali-przewodnik/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Formalnie nic, ale to szkodzi relacji, która ułatwia codzienne sprawy. Ignorow
 ### Czym jest Nyepi i czy dotyczy właścicieli willi?
 
 To balijski Dzień Ciszy, egzekwowany na całej wyspie przez patrole pecalang: bez ognia i światła, bez pracy, bez podróży, bez rozrywki, przez 24 godziny. W 2026 r. trwa od 6:00 19 marca do 6:00 20 marca. Lotnisko zamyka się całkowicie, a sklepy i dostawy nie działają przez cały dzień.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

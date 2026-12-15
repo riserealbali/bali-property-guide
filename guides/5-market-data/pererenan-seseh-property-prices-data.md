@@ -1,21 +1,10 @@
----
-title: "Pererenan and Seseh Property Prices: 29 Projects"
-description: "Pererenan and Seseh price per m² in 2026: median Rp 58.9 mn across 29 new-build projects. Stage, villa vs apartment, lease. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/pererenan-seseh-property-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "price per m²", "Pererenan", "Seseh", "new builds"]
-areas: ["pererenan", "seseh"]
-last_updated: "2026-10-13"
-author: "Dmitrii Rogov"
----
-
 # How Much Does Property in Pererenan and Seseh Cost? Prices From 29 New-Build Projects
 
 > **Short answer**
 >
 > The median asking price per square meter in Pererenan and Seseh new builds is Rp 58.9 mn, from 62 unit types in 29 projects in the Rise Real Bali database as of 13 October 2026. Only 12 of 63 unit types with a stated stage are completed. The median unit type costs Rp 5.15 bn.
 
-[Read the full guide](https://riserealbali.com/guides/pererenan-seseh-property-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pererenan-seseh-property-prices-data/
 
 ## Key figures
 
@@ -83,3 +72,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Nusa Dua and Sanur Property Prices: 30 Projects](nusa-dua-sanur-property-prices-data.md)
 - [Ubud Property Prices: Data From 59 Projects](ubud-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

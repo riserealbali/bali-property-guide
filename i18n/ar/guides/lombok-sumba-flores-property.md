@@ -1,21 +1,10 @@
----
-title: "ما بعد بالي: الاستثمار في لومبوك وسومبا وفلوريس ونوسا بينيدا"
-description: "العقار خارج بالي في 2026: أسعار الأراضي والمطارات والطلب الإيجاري في لومبوك وجيلي ونوسا بينيدا ولابوان باجو وسومبا، والقانون ومخاطر الخروج."
-canonical_url: "https://riserealbali.com/ar/guides/lombok-sumba-flores-property/"
-language: ar
-topics: ["لومبوك", "سومبا", "لابوان باجو", "نوسا بينيدا", "الجزر"]
-areas: ["sanur", "canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # ما بعد بالي: الاستثمار في لومبوك وسومبا وفلوريس ونوسا بينيدا
 
 > **باختصار**
 >
 > جزر بالي المجاورة تقايض دخولاً أرخص بخروج أبطأ. أرض الشاطئ في جنوب لومبوك تُطلب بـ2.7–6.2 مليون روبية للمتر، مقابل أكثر من 10 مليون في كانجو. نما مطار لومبوك 16.6% في النصف الأول من 2026 (أنتارا)، لكن المشترين قليلون حين يأتي وقت البيع. خطط للاحتفاظ بها من خمس إلى عشر سنوات.
 
-[المزيد](https://riserealbali.com/ar/guides/lombok-sumba-flores-property/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/lombok-sumba-flores-property/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### هل تملك سومبا رحلات دولية؟
 
 ليس حتى سبتمبر 2026. مطارا تامبولاكا وواينغابو برحلات محلية فقط، وتمديد مدرج تامبولاكا المخطَّط بلا جدول زمني.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

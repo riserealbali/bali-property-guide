@@ -1,21 +1,10 @@
----
-title: "Seminyak vs Canggu: Where to Live, Stay and Invest"
-description: "Seminyak or Canggu: nightly rates, villa prices, lease length, long-term rent, beach, traffic and schools compared side by side, in rupiah."
-canonical_url: "https://riserealbali.com/guides/seminyak-vs-canggu/"
-language: en
-topics: ["Seminyak", "Canggu", "Seminyak or Canggu", "rental income", "long-term rent"]
-areas: ["seminyak", "canggu", "umalas", "berawa"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Seminyak or Canggu? Which Bali area fits your stay, your home and your money
 
 > **Short answer**
 >
 > Seminyak suits buyers and guests who want a finished area, a short airport run and the island's highest nightly rate, Rp 4.92 million. Canggu suits those who want surf, cafés and the deepest resale market. Over the year to July 2026, the average Seminyak listing earned Rp 514 million, Canggu's Rp 376 million (AirROI).
 
-[Read the full guide](https://riserealbali.com/guides/seminyak-vs-canggu/)
+Source: Rise Real Bali, https://riserealbali.com/guides/seminyak-vs-canggu/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Nightly rate, occupancy, revenue per listing and listing counts are AirROI avera
 - [Canggu vs Pererenan: Prices, Rents and Who Each Suits](../1-area/canggu-vs-pererenan.md)
 - [Uluwatu vs Canggu: Rent, Prices and Daily Life](uluwatu-vs-canggu.md)
 - [Canggu Townhouses and Lofts for Sale: Prices](../5-market-data/canggu-townhouses-and-lofts-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

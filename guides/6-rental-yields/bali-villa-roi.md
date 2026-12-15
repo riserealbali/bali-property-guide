@@ -1,21 +1,10 @@
----
-title: "Bali Villa ROI: Where the Return Actually Comes From"
-description: "Bali villa ROI over ten years: rent, price growth, lease run-off and exit costs for a Rp 4 billion villa, plus how long to hold. IRR in rupiah."
-canonical_url: "https://riserealbali.com/guides/bali-villa-roi/"
-language: en
-topics: ["ROI", "IRR", "leasehold", "10-year model", "holding period"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Bali villa ROI over ten years: rent, price growth, lease run-off and the exit
 
 > **Short answer**
 >
 > A Rp 4 billion Bali leasehold villa gives back roughly 1.5 times the Rp 4.4 billion put in over ten years, an IRR near 5.2% (our model). Rent adds Rp 3.36 billion, but a third of the lease expires and takes Rp 1.33 billion with it. Price growth of 2.5% a year wins back Rp 0.75 billion.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-roi/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-roi/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ We track one two-bedroom pool villa in Canggu for ten years. It costs Rp 4 billi
 - [Selling a Villa in Bali: Tax, Commission and Time on Market](../4-owning/selling-a-villa-in-bali.md)
 - [Is Bali Property a Good Investment? A 10-Year Model](../1-area/is-bali-property-a-good-investment.md)
 - [Bali Property Valuation: How to Value a Villa](bali-property-valuation.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

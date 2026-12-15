@@ -1,21 +1,10 @@
----
-title: "Bali Freehold Property: What's for Sale and Prices"
-description: "Freehold is 2% of Bali new builds, median Rp 11.24 bn. Freehold villa prices, HGB title through PT PMA, freehold vs leasehold."
-canonical_url: "https://riserealbali.com/guides/bali-freehold-property-data/"
-language: en
-topics: ["Bali freehold", "research", "PT PMA", "ownership", "villas"]
-areas: ["uluwatu", "nuanu", "ungasan", "canggu"]
-last_updated: "2026-10-22"
-author: "Dmitrii Rogov"
----
-
 # Freehold Property in Bali: 25 Unit Types — Prices, Areas and How Foreigners Hold Them
 
 > **Short answer**
 >
 > Freehold is rare in Bali: 25 of 1,112 unit types in the Rise Real Bali database as of 22 October 2026. The median price is Rp 11.24 bn, mostly villas. Hak Milik is for Indonesian citizens only; foreigners hold freehold through their own PT PMA company with HGB title: 30 + 20 + 30 years.
 
-[Read the full guide](https://riserealbali.com/guides/bali-freehold-property-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-freehold-property-data/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
 - [Bali House for Sale: Prices of 2–4 Bedroom Villas by Area](bali-house-for-sale-prices.md)
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

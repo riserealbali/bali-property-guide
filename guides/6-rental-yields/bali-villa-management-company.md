@@ -1,21 +1,10 @@
----
-title: "Bali Villa Management Company: How to Choose"
-description: "How to choose a Bali villa management company: licenses, contract clauses, owner reports, fee base and red flags to check before you sign."
-canonical_url: "https://riserealbali.com/guides/bali-villa-management-company/"
-language: en
-topics: ["villa management", "management contract", "owner statement", "property manager", "rental license"]
-areas: ["canggu", "uluwatu", "seminyak", "ubud"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # How to choose a Bali villa management company: contract, reports and red flags
 
 > **Short answer**
 >
 > Choose a Bali villa management company by checking five things before you sign: a valid NIB you can look up on the OSS portal, references from current owners, a sample monthly statement, a written contract with a clear fee base, and an exit clause. Published commissions run 10–30% of revenue (agency guides, 2026).
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-management-company/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-management-company/
 
 ## Key figures
 
@@ -81,3 +70,5 @@ Commission ranges come from published 2026 guides: Global Investments (18–25%,
 - [Bali Villa Rental License: What You Need to Rent Out Short-Term](../4-owning/bali-villa-rental-license.md)
 - [Bali Villa Rental Yield by Area: Gross vs Net](../4-owning/bali-villa-rental-yield.md)
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](../5-market-data/bali-3-bedroom-villa-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "تكلفة المعيشة في بالي شهرياً: ميزانية حسب نوع الأسرة"
-description: "كم تكلّف المعيشة في بالي شهرياً لشخص واحد وزوجين وأسرة: الإيجار والطعام والمرافق والتنقل والتأمين ورسوم المدارس."
-canonical_url: "https://riserealbali.com/ar/guides/cost-of-living-in-bali/"
-language: ar
-topics: ["تكلفة المعيشة", "الميزانية", "الإيجار", "البقالة", "المدارس"]
-areas: ["seminyak", "nusa-dua"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # تكلفة المعيشة في بالي: ميزانية شهرية لشخص واحد وزوجين وأسرة
 
 > **باختصار**
 >
 > بمعزل عن الإيجار، يعيش الشخص الواحد في بالي على نحو 5.2 مليون روبية شهرياً، والزوجان على 11.8 مليون روبية، والأسرة بطفل في مدرسة دولية على 31.8 مليون روبية، بحسب حصرنا لسبتمبر 2026. الإيجار يضيف من 6.8 مليون روبية لشقة في دنباسار إلى 36 مليون روبية لفيلا في كانغو.
 
-[المزيد](https://riserealbali.com/ar/guides/cost-of-living-in-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/cost-of-living-in-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### كم تكلفة المدارس الدولية في بالي؟
 
 الرسوم السنوية تتراوح من نحو 117 مليون روبية للمرحلة المبكرة في Canggu Community School إلى 319 مليون روبية للصفّين الأخيرين في Green School في 2025–26، قبل رسوم القبول والرسوم السنوية.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

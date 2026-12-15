@@ -1,21 +1,10 @@
----
-title: "Willa na Bali a polski fiskus: PIT, umowa z Indonezją i obowiązki rezydenta"
-description: "Rezydent podatkowy w Polsce: czynsz i sprzedaż willi na Bali w PIT, umowa z Indonezją z 1994 r. i różnica wobec ryczałtu za najem w kraju."
-canonical_url: "https://riserealbali.com/pl/guides/podatki-w-polsce-willa-na-bali/"
-language: pl
-topics: ["PIT", "umowa o unikaniu podwójnego opodatkowania", "rezydencja podatkowa", "ryczałt od najmu", "PIT-36"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Willa na Bali a polski fiskus: co pokazujesz w PIT i co mówi umowa z Indonezją
 
 > **W skrócie**
 >
 > Jeśli jesteś polskim rezydentem podatkowym, czynsz z willi na Bali wykazujesz w PIT-36 z załącznikiem PIT/ZG jako dochód zwolniony metodą wyłączenia z progresją. Reguluje to umowa między Polską a Indonezją, w mocy od 20 kwietnia 1994 r. (Dz.U. 1994 nr 46 poz. 187). Sprzedaż willi przed upływem pięciu lat od nabycia to w Polsce 19% podatku od dochodu, tak samo jak przy nieruchomości krajowej. Najem prywatny w Polsce to osobna kategoria – ryczałt 8,5%/12,5%.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/podatki-w-polsce-willa-na-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/podatki-w-polsce-willa-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Jeśli sprzedajesz przed upływem pięciu lat od końca roku, w którym kupiłe�
 ### Co jeśli spędzam na Bali więcej niż pół roku?
 
 Sprawdź, czy nie przekraczasz indonezyjskiej reguły 183 dni – wtedy możesz stać się rezydentem podatkowym również w Indonezji. O tym, który kraj ma pierwszeństwo w takiej sytuacji, decyduje umowa między Polską a Indonezją.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

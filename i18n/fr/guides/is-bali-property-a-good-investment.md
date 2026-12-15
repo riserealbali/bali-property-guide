@@ -1,21 +1,10 @@
----
-title: "Investir dans l'immobilier à Bali : est-ce rentable ? Modèle sur 10 ans"
-description: "Modèle sur 10 ans d’une villa en leasehold à Bali : loyers, érosion du bail, prix de revente et TRI selon trois taux d’occupation ; quand Bali fonctionne."
-canonical_url: "https://riserealbali.com/fr/guides/is-bali-property-a-good-investment/"
-language: fr
-topics: ["investissement", "TRI", "leasehold", "Canggu", "rendement locatif"]
-areas: ["canggu", "pererenan", "uluwatu", "ubud"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Investir dans l'immobilier à Bali : est-ce une bonne idée ? Un modèle sur 10 ans
 
 > **En bref**
 >
 > Cela peut l'être, si vous achetez pour les loyers et payez le juste prix pour les années de bail restantes. Dans notre modèle sur 10 ans, une villa en leasehold à Canggu à Rp 4 Md rapporte environ 1,5 fois la mise, soit un taux de rendement interne (TRI) proche de 5 %. À 50 % d'occupation et avec des tarifs figés, elle rend à peine la mise.
 
-[En savoir plus](https://riserealbali.com/fr/guides/is-bali-property-a-good-investment/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/immobilier-bali-bon-investissement/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Les estimations des agences situent la hausse du prix des terrains entre 15 et 3
 ### Le marché immobilier de Bali est-il saturé ?
 
 En partie. Sur l'année à septembre 2026, les annonces de courte durée à Pererenan ont progressé de 45,6 % tandis que le revenu par annonce reculait de 27,9 % (AirROI). Uluwatu a maintenu son revenu par annonce, seul parmi les secteurs qu'AirROI suit pour nous.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

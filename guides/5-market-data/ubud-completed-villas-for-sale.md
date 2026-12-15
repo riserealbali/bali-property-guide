@@ -1,21 +1,10 @@
----
-title: "Completed Villas in Ubud: Asking Prices and Layouts"
-description: "Completed Villas in Ubud · asking range Rp 2.66 bn – Rp 31.86 bn. Listings · 29."
-canonical_url: "https://riserealbali.com/guides/ubud-completed-villas-for-sale/"
-language: en
-topics: ["Completed Villas in Ubud"]
-areas: ["ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # Completed Villas in Ubud: Asking Prices and Layouts
 
 > **Short answer**
 >
 > Our catalog has 29 listings in 24 projects marked for sale, with asking prices of Rp 2.66 bn to Rp 31.86 bn. The figures come from the December 4, 2026 Airtable snapshot. Use the range to shortlist units before comparing the terms of a specific contract.
 
-[Read the full guide](https://riserealbali.com/guides/ubud-completed-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ubud-completed-villas-for-sale/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Source: Rise Real Bali, Airtable Units, snapshot December 4, 2026. Filter: compl
 - [Northern Ubud: Tegallalang and Payangan Land Prices](north-ubud-tegallalang-payangan.md)
 - [Ubud Apartments for Sale: Completed Units and Entry Price](ubud-apartments-for-sale.md)
 - [Ubud Land Prices per Are by Micro-Area](ubud-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

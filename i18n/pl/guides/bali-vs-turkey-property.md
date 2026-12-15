@@ -1,25 +1,14 @@
----
-title: "Bali czy Turcja — gdzie inwestować w nieruchomość: własność, zwrot i obywatelstwo"
-description: "Bali i Turcja: cena za m², zwrot netto, prawa własności i próg tureckiego obywatelstwa przez inwestycję – ze źródłami i datami."
-canonical_url: "https://riserealbali.com/pl/guides/bali-vs-turkey-property/"
-language: pl
-topics: ["Turcja", "porównanie", "zwrot netto", "obywatelstwo", "pełna własność"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Bali czy Turcja: porównanie własności, zwrotu i obywatelstwa przez inwestycję
 
 > **W skrócie**
 >
 > Za Rp 4 mld kupisz dwusypialnianą willę w Canggu albo około 190 m² w Stambule po średniej cenie miejskiej. Wille na Bali dają netto 6–10%; Stambuł netto bliżej 5%.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-vs-turkey-property/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/bali-czy-turcja-inwestycja/
 
 ## Fakty
 
-- **[Czytaj dalej](https://riserealbali.com/pl/guides/bali-vs-turkey-property/)** — próg nieruchomości pod obywatelstwo przez inwestycję w Turcji, kurs z września 2026 r.
+- **[Czytaj dalej](https://riserealbali.com/pl/poradniki/bali-czy-turcja-inwestycja/)** — próg nieruchomości pod obywatelstwo przez inwestycję w Turcji, kurs z września 2026 r.
 - **0** — ofert obywatelstwa przez zakup nieruchomości na Bali, przy jakiejkolwiek cenie
 - **4%** — opłata transferowa tytułu własności w Turcji (tapu harcı)
 - **6–10%** — widełki stopy zwrotu netto, które podajemy dla willi na Bali
@@ -36,7 +25,7 @@ Tak, z ograniczeniami: udziały cudzoziemca w jednym dystrykcie nie mogą przekr
 
 ### Ile trzeba zainwestować w nieruchomość, żeby dostać tureckie obywatelstwo?
 
-Wszystko, co liczy się do sumy, musi zostać na nazwisku kupującego minimum trzy lata. [Czytaj dalej](https://riserealbali.com/pl/guides/bali-vs-turkey-property/)
+Wszystko, co liczy się do sumy, musi zostać na nazwisku kupującego minimum trzy lata. [Czytaj dalej](https://riserealbali.com/pl/poradniki/bali-czy-turcja-inwestycja/)
 
 ### Czy zakup nieruchomości na Bali prowadzi do obywatelstwa?
 
@@ -45,3 +34,5 @@ Nie. Indonezja nie ma żadnego programu obywatelstwa przez inwestycję. Najbliż
 ### Jaka jest stopa zwrotu z najmu w Stambule wobec Bali?
 
 Stambuł daje netto około 5,2% po opłatach wspólnoty, ubezpieczeniu i podatku od nieruchomości, wobec liczby brutto bliższej 7%. Zwrot z willi na Bali podajemy netto od początku – 6–10% w skali wyspy i 8–12% w najsilniejszych lokalizacjach pod najem krótkoterminowy.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

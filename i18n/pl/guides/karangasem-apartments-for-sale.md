@@ -1,21 +1,10 @@
----
-title: "Apartamenty na sprzedaż w Karangasem: przegląd cen na wschodzie Bali"
-description: "Porównaj ceny ofertowe w Karangasem, rodzaje lokali i etapy budowy przed oględzinami. Rp 5,04 mld – Rp 11,15 mld."
-canonical_url: "https://riserealbali.com/pl/guides/karangasem-apartments-for-sale/"
-language: pl
-topics: ["Karangasem"]
-areas: []
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Apartamenty na sprzedaż w Karangasem: przegląd cen na wschodzie Bali
 
 > **W skrócie**
 >
 > W zestawieniu Rise Real Bali dla Karangasem znalazło się 7 ofert z ceną. Liczba inwestycji wynosi 1. Metraż lokali z uzupełnionym polem wynosi od 47,49 do 105,4 m². Tabele ułatwiają porównanie cen, układów i postępu budowy przed wyborem lokalu do obejrzenia. Wszystkie oferty w tej próbie pochodzą z jednej inwestycji. Przedział dotyczy tego konkretnego projektu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/karangasem-apartments-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/apartamenty-na-sprzedaz-karangasem/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Zajrzyj do kart nieruchomości w katalogu i poproś o aktualny rzut wybranego lo
 ### Jak ustalić budżet przed oględzinami?
 
 W obrębie jednej inwestycji porównaj piętro, orientację i powierzchnię wewnętrzną. Przy zakupie przed odbiorem poproś o harmonogram płatności i pisemny zakres wykończenia.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

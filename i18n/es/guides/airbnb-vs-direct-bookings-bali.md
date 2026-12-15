@@ -1,21 +1,10 @@
----
-title: "Airbnb, Booking o reservas directas: cuánto se llevan las comisiones"
-description: "Lo que le queda al dueño de una villa en Bali tras el 15,5 % de Airbnb, el 15–20 % de otras plataformas, el impuesto de alojamiento y el de la renta."
-canonical_url: "https://riserealbali.com/es/guides/airbnb-vs-direct-bookings-bali/"
-language: es
-topics: ["Airbnb", "Booking.com", "reservas directas", "comisión de plataforma", "ingresos de la villa"]
-areas: ["canggu", "seminyak", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Airbnb, Booking.com o reservas directas: cuánto se comen las comisiones de los ingresos de una villa
 
 > **En resumen**
 >
 > Desde el 15 de septiembre de 2026, Airbnb cobra a los anfitriones de fuera de Europa una comisión única del 15,5 %, según su Centro de Ayuda. Booking.com y Expedia se llevan en torno al 15–20 %. Después de plataforma, gestión, gastos, tarjeta e impuestos, al dueño de una villa en Bali le llega un 45–55 % de lo que pagó el huésped. En una reserva directa no hay comisión de plataforma.
 
-[Leer más](https://riserealbali.com/es/guides/airbnb-vs-direct-bookings-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/airbnb-booking-reservas-directas/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Los residentes pagan un 10 % del alquiler bruto como impuesto final según el PP
 ### ¿Es rentable alquilar una villa en Bali por Airbnb?
 
 Puede serlo, siempre que lo calcules con datos de villas. El anuncio medio de Canggu facturó unos Rp 376 millones en los últimos 12 meses con un 36,2 % de ocupación (AirROI). Una villa bien gestionada supera esa media, pero un cálculo hecho con ocupación hotelera no se sostiene.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "فلل فاخرة للبيع في بالي: الأسعار والمناطق"
-description: "فلل فاخرة للبيع في بالي: الوسيط 26.20 مليار روبية عبر 31 فيلا من 17.7 مليار روبية. المناطق، ومساحة المنزل والأرض، وغرف النوم ومراحل البناء."
-canonical_url: "https://riserealbali.com/ar/guides/bali-luxury-villas-for-sale/"
-language: ar
-topics: ["فلل فاخرة في بالي", "عقارات فاخرة في بالي", "فلل", "أبحاث", "أسعار"]
-areas: ["ungasan", "nuanu", "ubud", "pererenan"]
-last_updated: "2026-11-19"
-author: "Dmitrii Rogov"
----
-
 # فلل فاخرة للبيع في بالي: 31 فيلا من 17.7 مليار روبية
 
 > **باختصار**
 >
 > وسيط سعر الطلب للفيلا الفاخرة في بالي 26.20 مليار روبية، عبر 31 فيلا تبدأ أسعارها من 17.7 مليار روبية. الأرقام من لقطة بيانات Rise Real Bali بتاريخ 24 أكتوبر 2026. وسيط المنزل 445 م² على أرض 489.5 م². تضم أونغاسان ونوانو أكبر عدد من الفلل في هذه الشريحة.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-luxury-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-luxury-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن شراؤها بالتملك الحر؟
 
 التملك الحر مذكور لـ 4 فلل، ويحوزه الأجانب عبر شركة PT PMA.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

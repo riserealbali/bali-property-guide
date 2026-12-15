@@ -1,21 +1,10 @@
----
-title: "كاتب العدل وPPAT في بالي: ماذا يفعلان وكم يتقاضيان"
-description: "ماذا يوقّع كل من كاتب العدل وPPAT في بالي، والسقوف القانونية للأتعاب (1% إلى 0.25%)، وضريبتا النقل 2.5% و5%، ومواقيت BPN، وكيف تتحقق من التعيين."
-canonical_url: "https://riserealbali.com/ar/guides/notary-ppat-bali/"
-language: ar
-topics: ["كاتب العدل", "PPAT", "الأتعاب", "BPHTB", "تسجيل الأراضي"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # كاتب العدل وPPAT في بالي: من يوقّع ماذا، والسقوف القانونية للأتعاب
 
 > **باختصار**
 >
 > يصوغ كاتب العدل (Notaris) العقود والتوكيلات وعقود تأسيس الشركات واتفاقات الإيجار بموجب القانون 30/2004. أما كاتب عدل الأراضي (PPAT) فيوقّع فقط العقود التي تغيّر سجل الأراضي، مثل عقد بيع أو منح Hak Pakai، بموجب PP 24/2016. لا يجوز أن يتقاضى PPAT أكثر من 1% من سعر العقد، وأقل في الصفقات الأكبر.
 
-[المزيد](https://riserealbali.com/ar/guides/notary-ppat-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/notary-ppat-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### كيف أتحقق أن كاتب عدل في بالي مرخّص؟
 
 ابحث عن الاسم في سجل AHU Online لوزارة العدل الخاص بكتّاب العدل، أو سجل وزارة الأراضي لـPPAT، واطلب نسخة من قرار التعيين.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Completed Villas and Apartments for Sale in Bali: Price Data"
-description: "Finished villas in Bali: median Rp 5.66 bn; apartments Rp 2.82 bn. 245 unit types in completed projects by area, lease and checks."
-canonical_url: "https://riserealbali.com/guides/bali-completed-property-for-sale-data/"
-language: en
-topics: ["Bali villas for sale", "research", "completed property", "ready villas", "prices"]
-areas: ["canggu", "ubud", "uluwatu", "nusa-dua"]
-last_updated: "2026-10-22"
-author: "Dmitrii Rogov"
----
-
 # Buy a Finished Villa in Bali: Prices and Areas of 245 Unit Types in Completed Projects
 
 > **Short answer**
 >
 > A finished villa in Bali costs a median Rp 5.66 bn and a finished apartment Rp 2.82 bn, based on 245 unit types in completed projects in the Rise Real Bali database as of 22 October 2026. Canggu and Ubud have the most. Finished villas carry shorter leases: 25.4 years at the median.
 
-[Read the full guide](https://riserealbali.com/guides/bali-completed-property-for-sale-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-completed-property-for-sale-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Completed Apartments for Sale in Bali: Prices by Area](bali-completed-apartments-for-sale.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

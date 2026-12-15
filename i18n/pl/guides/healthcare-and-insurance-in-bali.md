@@ -1,21 +1,10 @@
----
-title: "Opieka medyczna i ubezpieczenie zdrowotne na Bali dla mieszkańców"
-description: "Ubezpieczenie zdrowotne na Bali dla obcokrajowców: szpitale, koszt wizyty, BPJS, polisy międzynarodowe oraz klauzule skuterowa i porodowa."
-canonical_url: "https://riserealbali.com/pl/guides/healthcare-and-insurance-in-bali/"
-language: pl
-topics: ["opieka medyczna", "ubezpieczenie", "szpitale", "BPJS", "poród"]
-areas: ["sanur", "nusa-dua", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Opieka medyczna i ubezpieczenie zdrowotne na Bali: szpitale, koszty i klauzule, które decydują o wypłacie
 
 > **W skrócie**
 >
 > Na Bali działają prywatne szpitale z anglojęzycznymi lekarzami, a wizyta u lekarza pierwszego kontaktu w dużym z nich kosztuje ok. Rp 350 000 w godzinach pracy. Ubezpieczenie nie jest wymagane przy wjeździe, ale państwo nie pokrywa ewakuacji. Większość obcokrajowców łączy polisę międzynarodową z państwowym BPJS, które kosztuje Rp 150 000 miesięcznie za pierwszą klasę w 2026 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/healthcare-and-insurance-in-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ubezpieczenie-zdrowotne-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tylko jeśli miałeś ważne prawo jazdy na dany pojazd i nosiłeś kask. Gości
 ### Ile kosztuje poród na Bali?
 
 Około Rp 15–30 mln za poród naturalny i Rp 40–80 mln za cesarskie cięcie w prywatnym szpitalu, według szacunków z 2026 r. Większość polis dla obcokrajowców pokrywa poród dopiero po okresie karencji 10–12 miesięcy.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

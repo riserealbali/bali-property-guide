@@ -1,21 +1,10 @@
----
-title: "بالي أم تركيا للاستثمار العقاري: الملكية والعائد والجنسية"
-description: "مقارنة بالي وتركيا في سعر المتر، العائد الصافي، حقوق التملك، وحد الجنسية عبر الاستثمار في تركيا، بالمصادر والتواريخ."
-canonical_url: "https://riserealbali.com/ar/guides/bali-vs-turkey-property/"
-language: ar
-topics: ["تركيا", "مقارنة", "العائد الصافي", "الجنسية", "تملك حر"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # بالي أم تركيا للاستثمار العقاري: الملكية والعائد والجنسية
 
 > **باختصار**
 >
 > يشتري 4 مليار روبية فيلا بغرفتي نوم في كانجو أو نحو 190 م² في إسطنبول بالمتوسط العام للمدينة. الفلل في بالي تحقق عائداً صافياً 6–10%؛ إسطنبول أقرب إلى 5%.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-vs-turkey-property/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-vs-turkey-property/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### ما العائد الإيجاري في إسطنبول مقارنة ببالي؟
 
 تحقق إسطنبول نحو 5.2% صافياً بعد رسوم المبنى والتأمين وضريبة العقار، مقابل رقم إجمالي أقرب إلى 7%. نحن نعلن عوائد فلل بالي صافية منذ البداية، 6–10% عبر الجزيرة و8–12% في أقوى مناطق التأجير القصير.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

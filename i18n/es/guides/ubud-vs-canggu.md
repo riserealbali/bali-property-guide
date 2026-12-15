@@ -1,21 +1,10 @@
----
-title: "Ubud o Canggu: dónde vivir y qué rentabilidad da cada una"
-description: "¿Ubud o Canggu? Compara tarifas por noche, ocupación, precios de villas, alquiler, suelo, clima y riesgos de zonificación, todo en rupias."
-canonical_url: "https://riserealbali.com/es/guides/ubud-vs-canggu/"
-language: es
-topics: ["Ubud", "Canggu", "comparativa de zonas", "ingresos por alquiler", "alquiler de larga duración"]
-areas: ["ubud", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ubud o Canggu: selva y noches frescas frente a un pueblo de playa, y lo que cuesta cada uno
 
 > **En resumen**
 >
 > Canggu, si quieres playa, el mayor número de compradores y una salida fácil; Ubud, si prefieres vistas de selva, noches frescas y suelo más barato. En los 12 meses hasta julio de 2026, el anuncio medio de Canggu cobró Rp 3,79 millones por noche y el de Ubud Rp 2,00 millones, con una ocupación casi idéntica, del 36 % (AirROI).
 
-[Leer más](https://riserealbali.com/es/guides/ubud-vs-canggu/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/ubud-o-canggu/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, si puedes prescindir del mar. Las noches se quedan en 21–24 °C, y el pue
 ### ¿Se puede construir o alquilar una villa en los arrozales de Ubud?
 
 Muchas veces no. Las terrazas del subak están protegidas, y la zonificación local protege mucha más tierra de cultivo que el límite del patrimonio. Comprueba la parcela en BHUMI y en el RDTR de Gianyar antes de cualquier depósito. El alquiler por noches exige además la licencia de alquiler turístico (NIB), el PBG (licencia de obra) y el SLF (certificado de habitabilidad).
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

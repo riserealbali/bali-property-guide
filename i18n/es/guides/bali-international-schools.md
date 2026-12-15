@@ -1,21 +1,10 @@
----
-title: "Colegios internacionales en Bali: precios, currículos y listas de espera"
-description: "Cuotas de colegios internacionales en Bali 2026–27, en rupias: Canggu Community School, Bali Island School, Green School, entrada, visados y listas de espera."
-canonical_url: "https://riserealbali.com/es/guides/bali-international-schools/"
-language: es
-topics: ["colegios", "familias", "cuotas escolares", "visados", "mudanza"]
-areas: ["canggu", "umalas", "sanur", "ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Colegios internacionales en Bali: lo que cuesta un curso y cómo conseguir plaza
 
 > **En resumen**
 >
 > Un curso en un colegio internacional de Bali cuesta unos Rp 53–329 millones en 2026–27, antes de cuotas puntuales. Canggu Community School cobra Rp 117–272 millones, Bali Island School Rp 54,6–301,7 millones más una tasa anual de capital, y Green School Rp 185–329 millones. Se solicita plaza con 6 a 12 meses de antelación.
 
-[Leer más](https://riserealbali.com/es/guides/bali-international-schools/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/colegios-internacionales-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ El niño en edad escolar suele tener un visado de estudiante E30A, que cubre pri
 ### ¿Qué zonas de Bali están más cerca de los colegios?
 
 En nuestro catálogo, la distancia mediana al colegio o guardería más cercano fue de 278 m en Seminyak, 695 m en Canggu y 769 m en Umalas. Fue de 1,3 km en Ungasan y 2,4 km en Uluwatu.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

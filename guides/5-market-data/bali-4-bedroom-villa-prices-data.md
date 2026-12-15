@@ -1,21 +1,10 @@
----
-title: "Four or Five Bedrooms: What a Family Home Costs"
-description: "A 4-bedroom villa in Bali has a median price of Rp 13.06 bn, a 5-bedroom villa Rp 22.75 bn. 55 villas: areas, sizes, and build stages."
-canonical_url: "https://riserealbali.com/guides/bali-4-bedroom-villa-prices-data/"
-language: en
-topics: ["4 bedrooms", "5 bedrooms", "family home", "villas", "research"]
-areas: ["pererenan", "ubud", "canggu", "uluwatu"]
-last_updated: "2026-11-09"
-author: "Dmitrii Rogov"
----
-
 # Four or Five Bedrooms: 55 Family Homes in Our Catalog
 
 > **Short answer**
 >
 > A 4-bedroom villa in Bali has a median asking price of Rp 13.06 bn across 44 villas. Five-bedroom villas have a median of Rp 22.75 bn across 11 villas. The figures come from the Rise Real Bali snapshot of 24 October 2026. The median house size is 288.6 m².
 
-[Read the full guide](https://riserealbali.com/guides/bali-4-bedroom-villa-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-4-bedroom-villa-prices-data/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: t
 - [Bali House for Sale: Prices of 2–4 Bedroom Villas by Area](bali-house-for-sale-prices.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Bali Villa for Rental Income: What to Buy and What Developers Claim](bali-villa-for-rental-income.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Estimer la valeur d'une villa à Bali : méthode et exemple chiffré"
-description: "Estimer la valeur d’une villa à Bali : comparables, loyers et coût de construction, exemple en roupies, NJOP expliquée, quand recourir à un expert agréé."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-valuation/"
-language: fr
-topics: ["évaluation", "prix au m²", "NJOP", "leasehold", "expertise"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Évaluation immobilière à Bali : comment tester ce que vaut une villa
 
 > **En bref**
 >
 > L'évaluation d'une villa à Bali repose sur trois approches : les annonces comparables, le revenu locatif et le coût de remplacement. Notre exemple, une villa de deux chambres en leasehold, est proposé à Rp 5,4 Md. Les comparables indiquent Rp 4,7 Md, la reconstruction Rp 3,75 Md et le loyer seul Rp 3,1 Md. Donnez le plus de poids aux comparables, ajustés des années de bail restantes.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-valuation/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/estimation-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En général, non. Un expert d'un KJPP devient utile quand une banque ou l'admin
 ### Comment la durée de bail restante modifie-t-elle la valeur d'une villa ?
 
 En ligne droite, la valeur suit les années restantes : une villa avec 20 ans de bail vaut les quatre cinquièmes de la même villa avec 25 ans. Les acheteurs décotent plus fortement les baux courts, surtout sous 20 ans environ (Propertia, mars 2026). Une prolongation écrite à prix fixe atténue la baisse.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

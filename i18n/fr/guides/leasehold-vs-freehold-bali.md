@@ -1,21 +1,10 @@
----
-title: "Leasehold ou freehold à Bali : ce que vous possédez et ce que cela coûte"
-description: "Leasehold ou freehold à Bali : prix d’entrée, seuils du Hak Pakai, pourquoi le leasehold semble plus rentable, et pourquoi un bail court se revend moins cher."
-canonical_url: "https://riserealbali.com/fr/guides/leasehold-vs-freehold-bali/"
-language: fr
-topics: ["leasehold", "freehold", "Hak Pakai", "rendement locatif", "immobilier Bali"]
-areas: ["ungasan", "bingin", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Leasehold ou freehold à Bali : ce que vous possédez vraiment et ce que cela coûte
 
 > **En bref**
 >
 > Le leasehold coûte moins cher à l'entrée parce que vous achetez un nombre d'années, pas le terrain. Son rendement paraît donc plus élevé, mais une partie du revenu est votre capital qui s'érode jusqu'à zéro. Le Hak Pakai ou le HGB via une PT PMA coûtent plus cher à l'entrée et durent jusqu'à 80 ans. Pour une détention inférieure à 15 ans environ, le leasehold l'emporte en général.
 
-[En savoir plus](https://riserealbali.com/fr/guides/leasehold-vs-freehold-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/leasehold-ou-pleine-propriete-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Cela dépend de la durée et de l'emplacement : nous ne citons donc pas une dé
 ### Un bail de 20 ans est-il un mauvais achat ?
 
 Pas en soi. Il doit coûter nettement moins cher qu'un bail de 30 ans sur une villa comparable, et vous ne devez modéliser le revenu que sur les 20 ans. Le risque est de payer un prix de 30 ans pour 20 ans.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

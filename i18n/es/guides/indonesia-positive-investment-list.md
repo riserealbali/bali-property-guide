@@ -1,21 +1,10 @@
----
-title: "Lista positiva de inversión de Indonesia: sectores abiertos"
-description: "Sectores que Indonesia veta a inversores extranjeros, capital de la PT PMA, códigos KBLI y los 18 códigos que Bali cerró en 2026 a sociedades extranjeras."
-canonical_url: "https://riserealbali.com/es/guides/indonesia-positive-investment-list/"
-language: es
-topics: ["Lista positiva", "PT PMA", "KBLI", "Inversión extranjera", "Bali"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # La lista positiva de inversión de Indonesia: sectores abiertos, sectores cerrados y el caso de Bali
 
 > **En resumen**
 >
 > Seis sectores están cerrados en la lista positiva de Indonesia (Perpres 10/2021, modificada por la 49/2021); el resto están abiertos, muchos a la propiedad extranjera total. Una PT PMA exige Rp 2.500 millones desembolsados e inversión prevista superior a Rp 10.000 millones por código y emplazamiento. Bali bloquea desde mayo de 2026 las sociedades extranjeras nuevas en 18 códigos.
 
-[Leer más](https://riserealbali.com/es/guides/indonesia-positive-investment-list/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/lista-positiva-inversion-indonesia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No como PT PMA nueva con domicilio en Bali en los códigos cerrados. El sector i
 ### ¿Qué es un código KBLI?
 
 Es el código de cinco dígitos de la clasificación de actividades de Indonesia que dice a OSS a qué se dedica una sociedad. Cada código tiene un nivel de riesgo y unas condiciones, y la lista positiva funciona por códigos. La KBLI 2025 sustituyó a la versión de 2020 con el Reglamento BPS 7/2025, y las sociedades tenían hasta el 18 de junio de 2026 para actualizarse.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

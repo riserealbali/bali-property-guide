@@ -1,21 +1,10 @@
----
-title: "Ubud vs Canggu: Rents, Yields and Who Each Suits"
-description: "Ubud or Canggu? Compare nightly rates, occupancy, what villas cost, rent, land prices, climate and zoning risks, all in rupiah."
-canonical_url: "https://riserealbali.com/guides/ubud-vs-canggu/"
-language: en
-topics: ["Ubud", "Canggu", "area comparison", "rental income", "long-term rent"]
-areas: ["ubud", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Ubud or Canggu: jungle and cool nights against a beach town, and what each costs
 
 > **Short answer**
 >
 > Pick Canggu for the beach, the biggest pool of buyers and an easy exit. Pick Ubud for jungle views, cooler nights and cheaper land. In the 12 months to July 2026, the average Canggu listing charged Rp 3.79 million a night and Ubud's Rp 2.00 million, at almost the same occupancy of 36% (AirROI).
 
-[Read the full guide](https://riserealbali.com/guides/ubud-vs-canggu/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ubud-vs-canggu/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Rental figures are AirROI's twelve-month averages for August 2025 through July 2
 - [Uluwatu vs Canggu: Rent, Prices and Daily Life](uluwatu-vs-canggu.md)
 - [Seminyak vs Canggu: Where to Live, Stay and Invest](seminyak-vs-canggu.md)
 - [Canggu Apartments and Studios for Sale: Prices](../5-market-data/canggu-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

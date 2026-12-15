@@ -1,21 +1,10 @@
----
-title: "Fractional Villa Ownership in Bali: How the Law Treats It"
-description: "How fractional villa ownership works in Bali for foreigners: PT PMA shares, joint leasehold, nights contracts and tokens, capital rules, costs and sale tax."
-canonical_url: "https://riserealbali.com/guides/fractional-ownership-bali/"
-language: en
-topics: ["Fractional ownership", "PT PMA", "Co-ownership", "Tokenization", "Share sale tax"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Fractional ownership in Bali: what a share of a villa actually gives you
 
 > **Short answer**
 >
 > Fractional ownership isn't a legal category in Bali. A foreigner holds a share through PT PMA company shares, a co-signed leasehold or a contract with an operator, never the land itself. A PT PMA must hold Rp 2.5 billion in paid-up cash. A non-resident who sells shares of a private company pays a final 5% of the price.
 
-[Read the full guide](https://riserealbali.com/guides/fractional-ownership-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/fractional-ownership-bali/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Capital rules come from BKPM Regulation 5/2025, read through four law-firm summa
 - [Bali Freehold Property: What's for Sale and Prices](../5-market-data/bali-freehold-property-data.md)
 - [Boutique Hotel Investment in Bali: Cost and Licensing](../6-rental-yields/boutique-hotel-investment-bali.md)
 - [Business in Indonesia for Foreigners: Where They Invest Beyond Villas](../5-market-data/business-in-indonesia-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

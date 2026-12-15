@@ -1,21 +1,10 @@
----
-title: "Prendre sa retraite à Bali : visa, budget et où vivre"
-description: "Prendre sa retraite à Bali : permis E33F et E33E, budget mensuel en roupies, santé, impôts et ce qu'un retraité peut acheter. Seuils vérifiés en 2026."
-canonical_url: "https://riserealbali.com/fr/guides/retire-in-bali/"
-language: fr
-topics: ["Retraite", "Visa retraité", "E33E", "E33F", "Coût de la vie"]
-areas: ["sanur", "ubud", "nusa-dua"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Prendre sa retraite à Bali : le permis de séjour, le budget mensuel et ce que vous pouvez acheter
 
 > **En bref**
 >
 > Pour prendre sa retraite à Bali, il faut un permis de séjour retraité, ouvert dès 55 ans. L'E33F, d'un an, passe par un sponsor. L'E33E, de cinq ans, se passe de sponsor mais exige environ Rp 895 M déposés dans une banque d'État. Un couple a besoin d'environ Rp 11,8 M par mois hors loyer (notre calcul).
 
-[En savoir plus](https://riserealbali.com/fr/guides/retire-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/retraite-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Non. Les deux permis interdisent un emploi salarié chez un employeur local et l
 ### Est-ce moins cher de prendre sa retraite à Bali que chez soi ?
 
 Au quotidien, souvent oui. Vivre seul coûte près de Rp 5,2 M par mois hors loyer, et une consultation chez un généraliste privé coûte Rp 350 000 à BIMC. L'assurance réduit l'écart, car la couverture internationale pour les âges avancés se tarife selon l'âge et les antécédents. Demandez d'abord un devis, puis comparez le total mensuel complet.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

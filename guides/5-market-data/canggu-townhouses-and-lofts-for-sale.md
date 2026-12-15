@@ -1,21 +1,10 @@
----
-title: "Canggu Townhouses and Lofts for Sale: Prices"
-description: "Townhouses and lofts for sale in Canggu, Bali: 15 units from Rp 2.12 bn. Prices by type, bedrooms, build stage, and lease term."
-canonical_url: "https://riserealbali.com/guides/canggu-townhouses-and-lofts-for-sale/"
-language: en
-topics: ["Canggu townhouses for sale", "Canggu lofts", "Canggu", "townhouses", "research"]
-areas: ["canggu", "berawa", "pererenan"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # Townhouses and Lofts for Sale in Canggu: 15 Listings
 
 > **Short answer**
 >
 > Townhouses and lofts in Canggu, Bali, cost Rp 2.12 bn to Rp 8.97 bn across 15 units in 12 projects. Townhouses cost Rp 3.01–8.97 bn, and lofts Rp 2.12–5.27 bn. Of these, 8 units are completed. The figures come from the Rise Real Bali snapshot of 18 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-townhouses-and-lofts-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-townhouses-and-lofts-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 18 November 2026. Main sample: 
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Canggu Villas for Sale: Prices, Bedrooms and Lease Terms](canggu-villas-for-sale.md)
 - [Canggu vs Pererenan: Prices, Rents and Who Each Suits](../1-area/canggu-vs-pererenan.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

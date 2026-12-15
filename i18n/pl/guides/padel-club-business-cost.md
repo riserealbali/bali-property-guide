@@ -1,21 +1,10 @@
----
-title: "Ile kosztuje klub padlowy w Indonezji: korty, franczyza czy udział"
-description: "Zestaw kortu do padla kosztuje w Indonezji Rp 450–800 mln, klub z trzema kortami Rp 6–12 mld+. Ile zarabiają korty na Bali, kiedy klub się zwraca."
-canonical_url: "https://riserealbali.com/pl/guides/padel-club-business-cost/"
-language: pl
-topics: ["Padel", "Biznes", "Kort do padla", "Franczyza", "Indonezja"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Klub padlowy w Indonezji: ile kosztują korty, kiedy klub się zwraca i kiedy lepszy jest udział
 
 > **W skrócie**
 >
 > Licz Rp 450–800 mln za zestaw jednego kortu i Rp 6–12 mld lub więcej za komercyjny klub z trzema kortami w Dżakarcie, według analizy opartej na danych dostawców, opublikowanej przez Neverlater w sierpniu 2026 r. Zwrot mieści się w przedziale od około 15 miesięcy do nigdy, zależnie od obłożenia. Bali ma najwyższą stawkę za kort w Indonezji – średnio Rp 430 875 za godzinę w 2025 r.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/padel-club-business-cost/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ile-kosztuje-klub-padlowy/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tak, przez PT PMA z co najmniej Rp 2,5 mld wpłaconego kapitału. Padel podpada 
 ### Czy franczyza padlowa jest lepsza niż udział w klubie?
 
 Franczyza pasuje, jeśli masz grunt, zespół i czas na prowadzenie klubu. Udział pasuje, jeśli chcesz dochodu z kortów, które już działają, bez ich prowadzenia. W sieci Jungle Padel pakiet 0,5% kosztował Rp 1,37 mld.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

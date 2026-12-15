@@ -1,21 +1,10 @@
----
-title: "Immobilier à Nusa Lembongan : accès, terrains et risques"
-description: "Immobilier à Nusa Lembongan : bateau depuis Sanur, comment un étranger détient un terrain, lacunes de zonage, eau, électricité, vérifications avant l’acompte."
-canonical_url: "https://riserealbali.com/fr/guides/nusa-lembongan-property/"
-language: fr
-topics: ["Nusa Lembongan", "îles", "Klungkung", "leasehold", "zonage"]
-areas: ["sanur"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Immobilier à Nusa Lembongan : ce que l'île offre et ce qu'il faut vérifier avant d'acheter
 
 > **En bref**
 >
 > À Nusa Lembongan, île de 8,7 km² et d'environ 5 000 habitants, les étrangers louent le terrain au lieu de le posséder. Le bateau rapide depuis Sanur met 30 à 45 minutes et coûte Rp 175 000–450 000 l'aller simple. En février 2026, les plans de zonage détaillés de Klungkung couvraient 0 % du kabupaten : vérifiez donc chaque parcelle vous-même.
 
-[En savoir plus](https://riserealbali.com/fr/guides/nusa-lembongan-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/acheter-nusa-lembongan/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Dans le kabupaten de Klungkung, district de Nusa Penida, et non à Badung comme 
 ### Peut-on conduire une voiture à Nusa Lembongan ?
 
 Les voitures ne peuvent pas franchir le Yellow Bridge vers Nusa Ceningan, qui n'admet que les motos et les piétons. Un nouveau pont pour les véhicules à quatre roues était budgété à Rp 112 Md et prévu pour 2026, mais nous n'avons trouvé aucun article indiquant que les travaux ont commencé. Prévoyez des déplacements à moto et à pied.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

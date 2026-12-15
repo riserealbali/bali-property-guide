@@ -1,21 +1,10 @@
----
-title: "Moving to Bali: A Step-by-Step Plan for Buyers"
-description: "Moving to Bali step by step: the right visa, a scouting month, a short lease, phone and bank setup, the pet ban, and when it makes sense to buy."
-canonical_url: "https://riserealbali.com/guides/moving-to-bali/"
-language: en
-topics: ["moving to Bali", "KITAS", "visa on arrival", "pets", "renting"]
-areas: ["pererenan", "umalas"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Moving to Bali: a step-by-step plan, from the first visa to buying a home
 
 > **Short answer**
 >
 > Moving to Bali works best in a set order: choose a visa, scout for 30 to 60 days on a visa on arrival (Rp 500,000, extendable once), rent short term, set up a phone and money, get a KITAS, then buy. Dogs and cats can't come with you: Bali has banned bringing them in since 2008.
 
-[Read the full guide](https://riserealbali.com/guides/moving-to-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/moving-to-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ The order of steps comes from our team's practice and from clients who moved to 
 - [Indonesia Golden Visa: Investment Thresholds and Who It Suits](../3-closing/indonesia-golden-visa.md)
 - [KITAS and Long-Stay Visas in Indonesia for Property Owners](../3-closing/indonesia-long-stay-visas.md)
 - [Seminyak vs Canggu: Where to Live, Stay and Invest](seminyak-vs-canggu.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

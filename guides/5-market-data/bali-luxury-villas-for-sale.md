@@ -1,21 +1,10 @@
----
-title: "Luxury Villas for Sale in Bali: Prices and Areas"
-description: "Luxury villas in Bali cost a median Rp 26.20 bn across 31 villas from Rp 17.7 bn. Areas, house and plot sizes, bedrooms, and build stages."
-canonical_url: "https://riserealbali.com/guides/bali-luxury-villas-for-sale/"
-language: en
-topics: ["luxury villas Bali", "Bali luxury real estate", "villas", "research", "prices"]
-areas: ["ungasan", "nuanu", "ubud", "pererenan"]
-last_updated: "2026-11-09"
-author: "Dmitrii Rogov"
----
-
 # Luxury Villas for Sale in Bali: 31 Villas from Rp 17.7 bn
 
 > **Short answer**
 >
 > A luxury villa in Bali has a median asking price of Rp 26.20 bn across 31 villas priced from Rp 17.7 bn. The figures come from the Rise Real Bali snapshot of 24 October 2026. The median house is 445 m² on a 489.5 m² plot. Ungasan and Nuanu have the most villas in this segment.
 
-[Read the full guide](https://riserealbali.com/guides/bali-luxury-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-luxury-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: t
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Bali Ready Villas From Owners: Prices and Areas](bali-ready-villas-from-owners.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Wycena nieruchomości na Bali: jak policzyć wartość willi"
-description: "Wycena nieruchomości na Bali na przykładzie willi w Canggu: porównania cen, czynsz, koszt budowy w rupiach, NJOP i kiedy potrzebny jest rzeczoznawca."
-canonical_url: "https://riserealbali.com/pl/guides/bali-property-valuation/"
-language: pl
-topics: ["wycena nieruchomości", "cena za m²", "NJOP", "leasehold", "rzeczoznawca"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Wycena nieruchomości na Bali: jak sprawdzić, ile warta jest willa
 
 > **W skrócie**
 >
 > Wycenę nieruchomości na Bali opiera się na trzech podejściach: porównawczym, dochodowym i kosztowym. Nasza przykładowa dwusypialniana willa na leasehold ma cenę ofertową Rp 5,4 mld. Porównanie z podobnymi ofertami daje Rp 4,7 mld, koszt odbudowy Rp 3,75 mld, a sam czynsz Rp 3,1 mld. Największą wagę daj porównaniom, skorygowanym o pozostałe lata leasehold.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-property-valuation/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wycena-nieruchomosci-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zwykle nie. Rzeczoznawca z KJPP przydaje się, gdy na Twojej liczbie musi oprze�
 ### Jak pozostały okres leasehold wpływa na wartość willi?
 
 Na linii prostej wartość idzie za latami: willa z 20 latami jest warta cztery piąte tej samej willi z 25 latami. Kupujący mocniej obniżają cenę krótkich umów, zwłaszcza poniżej około 20 lat (Propertia, marzec 2026 r.). Zapisane przedłużenie po stałej cenie łagodzi spadek.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

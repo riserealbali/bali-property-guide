@@ -1,21 +1,10 @@
----
-title: "Bali Building Height Limit: The 15 Meter Rule Explained"
-description: "Bali caps buildings at 15 meters under Perda 2/2023, Article 100. How height is measured, who is exempt and what the 2026 45 meter idea means."
-canonical_url: "https://riserealbali.com/guides/bali-building-height-limit/"
-language: en
-topics: ["Height limit", "15 meter rule", "Zoning", "Perda 2/2023", "Villa buying"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # The 15 meter rule: how high you can build in Bali, who's exempt and whether it's changing
 
 > **Short answer**
 >
 > Bali's building height limit is 15 meters above ground (Perda 2/2023, Article 100), measured to where the wall meets the sloping roof. Telecom towers, temples, hospitals and a few other categories may go higher. Villas and apartments may not. A 2026 proposal for 45 meters in some coastal zones has no decision.
 
-[Read the full guide](https://riserealbali.com/guides/bali-building-height-limit/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-building-height-limit/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ The 15 meter limit, its measuring rule and the exemptions come from Article 100 
 - [Bali Property Market Report 2026: Demand, Rents and Zoning](../1-area/bali-property-market-report-2026.md)
 - [Bali New-Build Zoning: Data From 486 Projects](../5-market-data/bali-zoning-permits-data.md)
 - [Bali Zoning (RDTR): How to Read It and Why It Decides Everything](../2-checks/bali-zoning-rdtr.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

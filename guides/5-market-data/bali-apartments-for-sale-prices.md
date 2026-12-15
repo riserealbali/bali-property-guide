@@ -1,21 +1,10 @@
----
-title: "Bali Apartments for Sale: Prices, Areas and How to Buy"
-description: "Bali apartments for sale: median Rp 2.65 bn for 44 m² across 315 new builds. Prices by area and bedrooms, finished units, buying steps."
-canonical_url: "https://riserealbali.com/guides/bali-apartments-for-sale-prices/"
-language: en
-topics: ["Bali apartments for sale", "research", "apartments", "new builds", "prices"]
-areas: ["uluwatu", "nusa-dua", "ungasan", "ubud"]
-last_updated: "2026-10-22"
-author: "Dmitrii Rogov"
----
-
 # Bali Apartments for Sale: Prices of 315 New-Build Apartments, Areas and the Buying Process
 
 > **Short answer**
 >
 > A new-build apartment in Bali costs a median Rp 2.65 bn, based on 315 apartments in the Rise Real Bali database as of 22 October 2026. The median size is 44 m², usually one bedroom. 158 of 315 cost Rp 2.65 bn or less. Uluwatu and Nusa Dua have the most supply. Foreigners buy on leasehold; the median lease is 30 years.
 
-[Read the full guide](https://riserealbali.com/guides/bali-apartments-for-sale-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-apartments-for-sale-prices/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Property for Sale: Prices by Type and Area](bali-property-for-sale-prices.md)
 - [Bali Studio Apartment Prices: 100 Studios in Data](bali-studio-apartment-prices-data.md)
 - [Nusa Dua Apartments for Sale: Prices, Sizes and Build Stages](nusa-dua-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

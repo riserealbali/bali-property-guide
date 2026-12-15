@@ -1,21 +1,10 @@
----
-title: "Bedugul Highlands: Climate, Roads and Lake Beratan Land"
-description: "Bedugul and Lake Beratan: Candikuning climate, drives from Canggu and Ubud, land from Rp 36 mn per are in one listing, and zoning checks."
-canonical_url: "https://riserealbali.com/guides/bedugul-highlands-guide/"
-language: en
-topics: ["Bedugul", "Tabanan highlands", "Lake Beratan", "Bali land", "research"]
-areas: []
-last_updated: "2026-10-30"
-author: "Dmitrii Rogov"
----
-
 # Bedugul and the Tabanan Highlands: Climate, Roads and Lake Beratan Land
 
 > **Short answer**
 >
 > An undated Brighton overview offers Bedugul villa plots at Rp 150 mn to Rp 300 mn per are. These are asking prices rather than completed sales. Individual listings in Candikuning range from Rp 135 mn to Rp 260 mn per are, and Climate-Data.org puts the annual average temperature at 21.4 °C. The drive from Canggu takes 1.5–2 hours.
 
-[Read the full guide](https://riserealbali.com/guides/bedugul-highlands-guide/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bedugul-highlands-guide/
 
 ## Key figures
 
@@ -86,3 +75,5 @@ Land figures come from overviews and listings published in 2025–2026 or undate
 - [Gianyar Coast: Keramas, Saba and Lebih Land Prices](gianyar-coast-keramas-saba-guide.md)
 - [Tanah Lot and Kaba-Kaba: Land and Roads Near Nuanu](tanah-lot-kaba-kaba-area-guide.md)
 - [Bali Land Size per Villa: 1–4 Bedrooms and a Pool](bali-land-size-per-villa.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Bali vs Turkey Property: Ownership, Yield, Citizenship"
-description: "Bali and Turkey compared on price per m², net yield, ownership rights and Turkey's citizenship-by-investment threshold, with sources and dates."
-canonical_url: "https://riserealbali.com/guides/bali-vs-turkey-property/"
-language: en
-topics: ["Turkey", "comparison", "net yield", "citizenship", "freehold"]
-areas: ["canggu", "pererenan", "umalas"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Bali vs Turkey property investment: ownership, yield and citizenship
 
 > **Short answer**
 >
 > Rp 4 billion buys a two-bedroom Canggu villa or roughly 190 m² in Istanbul at the citywide average. Bali villas net 6–10%; Istanbul nets closer to 5%.
 
-[Read the full guide](https://riserealbali.com/guides/bali-vs-turkey-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-vs-turkey-property/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Bali figures come from Rise Real Bali's own catalog and yield reporting, Septemb
 - [Bali vs Phuket: Where Property Nets More](../1-area/bali-vs-phuket-property.md)
 - [Bali Villa Strategy by Goal: Live, Rent Out or Preserve Capital](bali-villa-strategy-by-goal.md)
 - [Bali Leasehold Cost per Year: Area Ranking](bali-leasehold-cost-per-year-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

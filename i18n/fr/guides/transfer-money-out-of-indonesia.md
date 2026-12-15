@@ -1,21 +1,10 @@
----
-title: "Transférer de l'argent hors d'Indonésie : seuils, impôts et justificatifs"
-description: "Sortir de l’argent d’Indonésie : pas de plafond, mais justificatifs exigés par les banques dès environ Rp 448 M. Seuils, impôt sur loyers et ventes, coûts."
-canonical_url: "https://riserealbali.com/fr/guides/transfer-money-out-of-indonesia/"
-language: fr
-topics: ["transfert d'argent", "rapatriement", "Bank Indonesia", "retenue à la source", "vente d'une villa"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Comment sortir votre argent d'Indonésie : loyers, produit de vente et justificatifs demandés par les banques
 
 > **En bref**
 >
 > L'Indonésie ne plafonne pas les sorties d'argent. Depuis le 1er juillet 2026, toutefois, votre banque doit voir la preuve de l'opération derrière tout virement en devises supérieur à environ Rp 448 M, et derrière les achats de devises supérieurs à environ Rp 179 M par mois (Bank Indonesia, PADG 13 et 15/2026). Gardez votre bail, vos attestations de retenue ou votre acte de vente sous la main.
 
-[En savoir plus](https://riserealbali.com/fr/guides/transfer-money-out-of-indonesia/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/rapatrier-argent-indonesie/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Le virement lui-même prend du jour même à trois jours ouvrés. Les gros virem
 ### Une convention fiscale peut-elle réduire l'impôt de 20 % sur les loyers ?
 
 Rarement. Les réductions conventionnelles concernent surtout les dividendes, les intérêts et les redevances, et les revenus immobiliers relèvent de l'article 6, qui laisse l'Indonésie les taxer à ses taux internes. Une décision de la Cour fiscale de mai 2026 a appliqué 10 % dans un cas : demandez conseil à un spécialiste.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

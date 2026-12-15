@@ -1,21 +1,10 @@
----
-title: "Business in Indonesia for Foreigners: Where They Invest Beyond Villas"
-description: "How foreigners do business in Indonesia: PT PMA with Rp 2.5 bn capital, which sectors are open, 2025 investment data and where Bali demand sits beyond villas."
-canonical_url: "https://riserealbali.com/guides/business-in-indonesia-for-foreigners/"
-language: en
-topics: ["Business", "PT PMA", "Investment", "Padel", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Business in Indonesia for foreigners: how the company route works and where they invest beyond villas
 
 > **Short answer**
 >
 > Foreigners do business in Indonesia through a PT PMA, a foreign-owned company registered in OSS with at least Rp 2.5 bn paid in under rules in force since October 2025. Most sectors allow 100% foreign ownership. On Bali, private money beyond villas goes into hospitality, services and sport. Nationwide, padel courts nearly quadrupled in 2025.
 
-[Read the full guide](https://riserealbali.com/guides/business-in-indonesia-for-foreigners/)
+Source: Rise Real Bali, https://riserealbali.com/guides/business-in-indonesia-for-foreigners/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Investment totals come from the Ministry of Investment's releases for 2024, 2025
 - [Can Foreigners Buy Property in Bali? What the Law Allows](../2-checks/can-foreigners-buy-property-in-bali.md)
 - [Bali Freehold Property: What's for Sale and Prices](bali-freehold-property-data.md)
 - [Boutique Hotel Investment in Bali: Cost and Licensing](../6-rental-yields/boutique-hotel-investment-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

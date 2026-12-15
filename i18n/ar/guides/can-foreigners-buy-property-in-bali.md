@@ -1,21 +1,10 @@
----
-title: "هل يمكن للأجنبي شراء عقار في بالي؟ ما يسمح به القانون"
-description: "هل يمكن للأجنبي شراء عقار في بالي؟ نعم، لكن ليس بتملك حر. مقارنة الإيجار الطويل وHak Pakai وشركة PT PMA: الشروط والحد الأدنى للسعر والمدة والتأشيرة."
-canonical_url: "https://riserealbali.com/ar/guides/can-foreigners-buy-property-in-bali/"
-language: ar
-topics: ["المشتري الأجنبي", "Hak Pakai", "الإيجار الطويل", "PT PMA", "قانون الأراضي في بالي"]
-areas: ["kedungu", "canggu", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # هل يمكن للأجنبي شراء عقار في بالي؟ نعم، عبر ثلاثة مسارات قانونية
 
 > **باختصار**
 >
 > نعم، لكن ليس بتملك حر. قانون الأراضي الأساسي الإندونيسي (5/1960) يقصر التملك الحر، Hak Milik، على المواطنين. يشتري الأجنبي عبر عقد إيجار طويل الأمد، أو حق انتفاع مسجل باسمه (Hak Pakai) للمقيمين بحد أقصى 80 سنة، أو عبر شركته PT PMA التي تحوز حق المساطحة (HGB). نحو تسعة من كل عشرة إعلانات في كتالوجنا مبيعة بالإيجار الطويل.
 
-[المزيد](https://riserealbali.com/ar/guides/can-foreigners-buy-property-in-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/can-foreigners-buy-property-in-bali/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن بيع إيجار طويل قبل انتهائه؟
 
 نعم، إذا سمح العقد بالتنازل. يدفع المشتري ثمن السنوات المتبقية، فينخفض السعر كلما قصرت المدة المتبقية.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

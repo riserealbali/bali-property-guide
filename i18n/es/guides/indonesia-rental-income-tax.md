@@ -1,21 +1,10 @@
----
-title: "Impuestos por alquilar tu villa en Indonesia: PPh 26, PBJT y NPWP"
-description: "No residentes pagan 20 % de PPh 26 sobre el alquiler bruto en Bali, residentes 10 % en arrendamientos largos y el huésped 10 % de PBJT. NPWP y los 183 días."
-canonical_url: "https://riserealbali.com/es/guides/indonesia-rental-income-tax/"
-language: es
-topics: ["PPh 26", "impuesto sobre el alquiler", "PBJT", "NPWP", "retención"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Impuestos por alquilar tu villa en Indonesia: PPh 26, PBJT, NPWP y quién paga cada uno
 
 > **En resumen**
 >
 > Un propietario no residente fiscal paga una retención del 20 % (PPh 26) sobre el alquiler bruto de una propiedad en Bali, sin deducciones y sin alivio por convenio. Un residente fiscal indonesio que arrienda a largo plazo paga un 10 % final bajo el PP 34/2017. Los alquileres por noches llevan además un 10 % de impuesto regional (PBJT, antes PHR) que paga el huésped. Te conviertes en residente fiscal indonesio al superar 183 días aquí en cualquier ventana de 12 meses.
 
-[Leer más](https://riserealbali.com/es/guides/indonesia-rental-income-tax/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/impuestos-alquiler-indonesia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Más de 183 días en cualquier ventana de 12 meses, sumados y no necesariamente 
 ### ¿Paga Airbnb el impuesto por los anfitriones en Indonesia?
 
 No. El anfitrión se da de alta con un número fiscal regional y paga el PBJT cada mes, y también se ocupa del impuesto sobre la renta. Airbnb solo cobra IVA sobre su propia comisión de servicio.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

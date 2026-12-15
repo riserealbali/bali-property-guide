@@ -1,21 +1,10 @@
----
-title: "Bali Penthouses for Sale: Prices by Area"
-description: "Penthouses for sale in Bali: 30 top-floor homes in 21 projects, median Rp 4.58 bn. Prices by area, bedrooms, and build stage."
-canonical_url: "https://riserealbali.com/guides/bali-penthouses-for-sale/"
-language: en
-topics: ["Bali penthouses for sale", "penthouses", "apartments", "research"]
-areas: ["ungasan", "uluwatu"]
-last_updated: "2026-11-21"
-author: "Dmitrii Rogov"
----
-
 # Penthouses for Sale in Bali: 30 Top-Floor Homes in 10 Areas
 
 > **Short answer**
 >
 > Penthouses for sale in Bali range from Rp 1.59 bn to Rp 37.17 bn across 30 units in 21 projects. The median asking price is Rp 4.58 bn. The middle half costs Rp 2.94–7.43 bn. Nuanu and the Bukit list the most penthouses, six each. The figures come from the Rise Real Bali snapshot of 21 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-penthouses-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-penthouses-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 21 November 2026. Main sample: 
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Bali Townhouse and Penthouse Prices in Data](bali-townhouse-penthouse-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

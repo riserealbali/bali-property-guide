@@ -1,21 +1,10 @@
----
-title: "Apartments for sale near Pandawa: prices, layouts and stages"
-description: "Compare current asking prices in Pandawa. Find the layouts and stages worth checking before a viewing. Rp 1.75 bn – Rp 3.7 bn."
-canonical_url: "https://riserealbali.com/guides/pandawa-apartments-for-sale/"
-language: en
-topics: ["Pandawa"]
-areas: ["pandawa"]
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Apartments for sale near Pandawa: prices, layouts and stages
 
 > **Short answer**
 >
 > The Rise Real Bali catalog snapshot for Pandawa contains 8 priced listings across 3 listed developments. Where sizes are recorded, floor areas run from 32 to 70 m². The tables show the asking prices by layout and construction stage so you can select comparable units before arranging a viewing.
 
-[Read the full guide](https://riserealbali.com/guides/pandawa-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pandawa-apartments-for-sale/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ Rise Real Bali Airtable Units snapshot, December 9, 2026. Includes listings mark
 - [Bukit Apartments for Sale: Prices and Penthouses](bukit-apartments-for-sale.md)
 - [Two-Bedroom Units in Bali: Price per m² and Areas](bali-2-bedroom-apartments-for-sale.md)
 - [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

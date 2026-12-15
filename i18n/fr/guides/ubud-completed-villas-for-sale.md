@@ -1,21 +1,10 @@
----
-title: "Villas prêtes à habiter à Ubud : prix et agencements"
-description: "Villas prêtes à habiter à Ubud · fourchette de prix Rp 2,66 Md – Rp 31,86 Md. Annonces · 29."
-canonical_url: "https://riserealbali.com/fr/guides/ubud-completed-villas-for-sale/"
-language: fr
-topics: ["Villas prêtes à habiter à Ubud"]
-areas: ["ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # Villas prêtes à habiter à Ubud : prix et agencements
 
 > **En bref**
 >
 > Le catalogue compte 29 annonces en vente dans 24 projets, de Rp 2,66 Md à Rp 31,86 Md. Les chiffres viennent du relevé Airtable du 4 décembre 2026. Utilisez cette fourchette pour choisir des biens à visiter avant de comparer les contrats.
 
-[En savoir plus](https://riserealbali.com/fr/guides/ubud-completed-villas-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/villas-achevees-ubud/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Convenez d’un accès avec le vendeur et visitez le lot exact avant de réserve
 ### Ces prix peuvent-ils servir à estimer une revente ?
 
 Pour estimer une revente, comparez des transactions récentes et ajustez selon l’état, la durée du contrat et l’emplacement.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

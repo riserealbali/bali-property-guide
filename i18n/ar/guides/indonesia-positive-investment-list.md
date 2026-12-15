@@ -1,21 +1,10 @@
----
-title: "القائمة الإيجابية للاستثمار في إندونيسيا: المفتوح والمغلق"
-description: "القطاعات التي تغلقها إندونيسيا أمام المستثمرين الأجانب، وقواعد رأس مال PT PMA، ورموز KBLI، والرموز الـ18 التي أغلقتها بالي أمام الشركات الأجنبية في 2026."
-canonical_url: "https://riserealbali.com/ar/guides/indonesia-positive-investment-list/"
-language: ar
-topics: ["القائمة الإيجابية", "PT PMA", "KBLI", "الاستثمار الأجنبي", "بالي"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # القائمة الإيجابية للاستثمار في إندونيسيا: القطاعات المفتوحة والمغلقة واستثناء بالي
 
 > **باختصار**
 >
 > ستة قطاعات مغلقة تماماً بموجب القائمة الإيجابية (Perpres 10/2021 المعدّلة بـPerpres 49/2021)، وبقية القطاعات مفتوحة، كثير منها للتملك الأجنبي الكامل. وتحتاج PT PMA رأس مال مدفوعاً 2.5 مليار روبية واستثماراً مخططاً يتجاوز 10 مليار روبية لكل رمز نشاط وموقع. وتمنع بالي الشركات الأجنبية الجديدة في 18 رمزاً منذ مايو 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/indonesia-positive-investment-list/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/indonesia-positive-investment-list/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### ما رمز KBLI؟
 
 هو الرمز المكوّن من خمس خانات في تصنيف الأعمال الإندونيسي، ويخبر OSS بما تفعله الشركة. لكل رمز مستوى مخاطر وشروط، والقائمة الإيجابية تعمل بالرمز. وحلّ KBLI 2025 محل نسخة 2020 بموجب لائحة BPS 7/2025، مع مهلة 18 يونيو 2026 لتحديث الشركات.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Bali Land Prices by Area: Per-Are Rates and Trends"
-description: "Bali land prices per are: Canggu Rp 1.2–2.5 bn, Uluwatu Rp 0.5–1.5 bn, Ubud Rp 0.4–1.2 bn. Leasehold rents, freehold premium and the price trend."
-canonical_url: "https://riserealbali.com/guides/bali-land-prices/"
-language: en
-topics: ["land prices", "per are", "leasehold", "freehold", "price trend"]
-areas: ["canggu", "uluwatu", "ubud", "seseh", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali land prices by area: per-are rates, leasehold rents and the trend
 
 > **Short answer**
 >
 > Freehold land in central Canggu lists at Rp 1.2–2.5 billion per are, Uluwatu at Rp 0.5–1.5 billion and Ubud at Rp 0.4–1.2 billion (Magnum Estate, May 2026). Leasing a Canggu are costs Rp 25–45 million a year. Prices rose roughly 15–30% over 2024–2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-land-prices/
 
 ## Key figures
 
@@ -77,3 +66,5 @@ Per-are prices come from five independent reviews published between February and
 - [Ubud Land Prices per Are by Micro-Area](../5-market-data/ubud-land-prices.md)
 - [Bukit and Uluwatu Land Prices per Are, Ocean Views and Water](../5-market-data/bukit-uluwatu-land-prices.md)
 - [Bali vs Dubai Property: Net Yield, Costs and Exit](bali-vs-dubai-property.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

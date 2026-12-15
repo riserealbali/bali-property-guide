@@ -1,21 +1,10 @@
----
-title: "PBG وSLF: رخصة البناء وشهادة صلاحية الاستخدام في بالي"
-description: "PBG مقابل IMB، وماذا تثبته شهادة SLF، وكم تسري (20 أو 5 سنوات)، ولماذا تفتقدها بعض فلل بالي المكتملة، وماذا تسأل قبل دفعة الحجز."
-canonical_url: "https://riserealbali.com/ar/guides/pbg-slf-building-permits-bali/"
-language: ar
-topics: ["PBG", "SLF", "IMB", "رخص البناء", "شهادة صلاحية الاستخدام"]
-areas: ["seseh", "cemagi"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PBG وSLF في بالي: رخصة البناء وشهادة صلاحية الاستخدام
 
 > **باختصار**
 >
 > PBG هي رخصة البناء في إندونيسيا، حلت محل IMB بموجب PP 16/2021، ويجب أن تكون جاهزة قبل الإنشاء. أما SLF، شهادة صلاحية الاستخدام، فتصدر بعد معاينة المبنى المكتمل. بموجب PP 16/2021 تسري SLF 20 سنة للمنزل المستقل و5 سنوات لبقية المباني، ثم تحتاج تجديداً.
 
-[المزيد](https://riserealbali.com/ar/guides/pbg-slf-building-permits-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/pbg-slf-building-permits-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ PBG تعتمد تصميم المبنى قبل الإنشاء. وتصدر الم�
 ### من يصدر PBG وSLF في بالي؟
 
 حكومة المنطقة الإدارية، عبر نظام SIMBG الإلكتروني. تحدد كل منطقة رسم PBG الخاص بها، وتختلف مدد المعالجة بين المناطق.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

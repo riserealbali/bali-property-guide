@@ -1,21 +1,10 @@
----
-title: "Bali Property Under Rp 2.65 bn: 321 New-Build Units"
-description: "What Rp 2.65 bn buys in Bali new builds: 321 unit types, median Rp 2.14 bn for 36 m². Areas, stages, leases. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-property-under-150k-data/"
-language: en
-topics: ["Bali property prices", "research", "budget", "new builds", "apartments"]
-areas: ["uluwatu", "nusa-dua", "ubud", "canggu"]
-last_updated: "2026-10-16"
-author: "Dmitrii Rogov"
----
-
 # What Can You Buy in Bali for Rp 2.65 bn? Prices, Sizes and Leases of 321 Unit Types
 
 > **Short answer**
 >
 > 321 of 1,111 new-build unit types in the Rise Real Bali database cost Rp 2.65 bn or less, as of 16 October 2026. The median price is Rp 2.14 bn for 36 m². Nearly half are apartments; villas and studios count 69 each. The median lease is 30 years.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-under-150k-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-under-150k-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

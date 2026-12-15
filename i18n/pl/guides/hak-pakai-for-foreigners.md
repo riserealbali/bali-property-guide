@@ -1,21 +1,10 @@
----
-title: "Hak Pakai: prawo użytkowania dla cudzoziemca, HGB i Hak Milik"
-description: "Hak Pakai dla cudzoziemców: kto się kwalifikuje, próg Rp 5 mld na Bali, dlaczego okres wynosi 80 albo 30 lat, i jak to wypada wobec HGB i Hak Milik."
-canonical_url: "https://riserealbali.com/pl/guides/hak-pakai-for-foreigners/"
-language: pl
-topics: ["Hak Pakai", "freehold", "Hak Milik", "prawa do gruntu", "kupujący z zagranicy"]
-areas: ["nyanyi", "bingin"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Hak Pakai dla cudzoziemców: jak prawo użytkowania działa obok HGB i Hak Milik
 
 > **W skrócie**
 >
 > Hak Pakai to prawo użytkowania wpisane na nazwisko cudzoziemca-rezydenta w indonezyjskim rejestrze gruntów. Na gruncie państwowym może trwać do 80 lat w trzech etapach (PP 18/2021). Na Bali obejmuje wyłącznie domy od Rp 5 mld i apartamenty od Rp 2 mld (dekret ministerialny 1241/2022).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/hak-pakai-for-foreigners/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/hak-pakai/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Dla jednego domu, w którym będziesz mieszkać, Hak Pakai jest prostsze i nie w
 ### Jak samemu sprawdzić certyfikat gruntu na Bali?
 
 Użyj aplikacji Sentuh Tanahku z numerem certyfikatu albo mapy bhumi.atrbpn.go.id. Obie pokazują posiadacza, powierzchnię, współrzędne i obciążenia, bezpłatnie.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

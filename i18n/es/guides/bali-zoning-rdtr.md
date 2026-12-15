@@ -1,21 +1,10 @@
----
-title: "Zonificación en Bali (RDTR): cómo leerla y por qué lo decide todo"
-description: "Zonificación en Bali: el RDTR, los límites del 50 % y 15 m, KDB y KDH, la zona verde, la moratoria de 2025 y cómo comprobar una parcela antes de la reserva."
-canonical_url: "https://riserealbali.com/es/guides/bali-zoning-rdtr/"
-language: es
-topics: ["zonificación", "RDTR", "KKPR", "zona verde", "moratoria"]
-areas: ["kedungu", "pererenan"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Zonificación en Bali (RDTR): cómo leer el plan de tu parcela
 
 > **En resumen**
 >
 > Lo que se puede construir en una parcela de Bali lo decide el plan urbanístico detallado de cada regencia, el RDTR, no el certificado del suelo. La norma provincial 2/2023 limita en zona turística la ocupación al 50 % de la parcela y la altura a 15 metros. El 12 de febrero de 2026 los planes detallados cubrían el 31,49 % de Bali; Badung, Gianyar y Denpasar, al completo.
 
-[Leer más](https://riserealbali.com/es/guides/bali-zoning-rdtr/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/zonificacion-bali-rdtr/
 
 ## Datos
 
@@ -45,3 +34,5 @@ El artículo 100 de la Perda Bali 2/2023 limita los edificios a 15 metros desde 
 ### ¿Qué es el KKPR y lo necesito?
 
 El KKPR confirma que una actividad encaja con el plan urbanístico, y toda licencia de obra lo exige primero. Donde OSS tiene el RDTR cargado, la conformidad llega sola. En el resto va por PKKPR, hasta 20 días hábiles.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

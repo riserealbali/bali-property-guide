@@ -1,21 +1,10 @@
----
-title: "Uluwatu czy Canggu: dochód, ceny i codzienne życie"
-description: "Uluwatu czy Canggu? Porównanie: ile willa zarabia za noc, ile kosztuje zakup i najem, plan zagospodarowania i codzienność. W rupiach, z naszymi stopami netto."
-canonical_url: "https://riserealbali.com/pl/guides/uluwatu-vs-canggu/"
-language: pl
-topics: ["Uluwatu", "Canggu", "porównanie lokalizacji", "dochód z najmu", "gdzie mieszkać"]
-areas: ["uluwatu", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu czy Canggu: gdzie kupić, wynająć albo zamieszkać na Bali?
 
 > **W skrócie**
 >
 > Uluwatu wybierz dla dochodu z najmu i oceanu, Canggu dla łatwej sprzedaży i wygody na co dzień. W 12 miesięcy do lipca 2026 r. Uluwatu miało średnio Rp 4,3 mln za noc przy obłożeniu 46%, a Canggu Rp 3,9 mln przy 37,5% (AirROI). Wille dwusypialniowe kosztują podobnie: mediana Rp 5,85 mld w Uluwatu i Rp 5,46 mld w Canggu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/uluwatu-vs-canggu/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/uluwatu-czy-canggu/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Może się nadawać, ale droga do szkoły jest dłuższa. Według ofert z katalo
 ### Czy cudzoziemiec może kupić willę w Uluwatu albo w Canggu?
 
 Tak, a zasady są w obu rejonach takie same. Cudzoziemiec bierze grunt w leasehold, ustanawia prawo użytkowania (Hak Pakai) przy zezwoleniu na pobyt albo kupuje przez spółkę PT PMA. Pełna własność na nazwisko nie jest dla niego dostępna. Niezależnie od drogi sprawdź strefę działki i licencję na najem, zanim wpłacisz rezerwację.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

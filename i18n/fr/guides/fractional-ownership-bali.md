@@ -1,21 +1,10 @@
----
-title: "Propriété fractionnée d'une villa à Bali : le cadre juridique"
-description: "Propriété fractionnée d’une villa à Bali pour étranger : actions de PT PMA, leasehold en commun, contrats de nuits, jetons, capital, coûts, impôt à la vente."
-canonical_url: "https://riserealbali.com/fr/guides/fractional-ownership-bali/"
-language: fr
-topics: ["Propriété fractionnée", "PT PMA", "Copropriété", "Tokenisation", "Impôt sur la vente d'actions"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Propriété fractionnée à Bali : ce que vous donne vraiment une part de villa
 
 > **En bref**
 >
 > La propriété fractionnée n'est pas une catégorie juridique à Bali. Un étranger détient une part par des actions de PT PMA, un leasehold cosigné ou un contrat avec un exploitant, jamais le terrain lui-même. Une PT PMA doit disposer de Rp 2,5 Md de capital libéré en numéraire. Un non-résident qui vend des actions d'une société non cotée paie 5 % du prix à titre libératoire.
 
-[En savoir plus](https://riserealbali.com/fr/guides/fractional-ownership-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/propriete-fractionnee-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Un non-résident qui vend des actions indonésiennes non cotées subit une reten
 ### Les villas tokenisées de Bali sont-elles une vraie propriété ?
 
 Non. Une étude de 2026 du Pagaruyuang Law Journal conclut qu'un jeton immobilier est une créance contractuelle sur son émetteur, pas un droit sur le terrain ni sur la villa. L'autorité OJK rédige encore les règles sur les jetons d'actifs réels. Demandez qui émet le jeton et ce qu'il advient de votre créance si l'émetteur fait défaut.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

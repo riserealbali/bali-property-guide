@@ -1,21 +1,10 @@
----
-title: "Bali Off-Plan Handover Dates by Area"
-description: "When Bali new builds will be handed over: 176 projects under construction, median 9 months. Dates by area, stages, price per m²."
-canonical_url: "https://riserealbali.com/guides/bali-handover-dates-by-area/"
-language: en
-topics: ["Bali off-plan handover dates", "research", "new builds", "construction", "areas"]
-areas: ["canggu", "seseh", "pandawa", "uluwatu"]
-last_updated: "2026-10-23"
-author: "Dmitrii Rogov"
----
-
 # When Will Bali New Builds Be Handed Over? Developer Dates for 176 Projects Under Construction
 
 > **Short answer**
 >
 > Bali projects under construction are due for handover in a median 9 months, according to developer dates in the Rise Real Bali database as of 23 October 2026. 113 of 176 projects state handover within a year. Canggu has the nearest dates and Ungasan the farthest. Fix the date and a stage-linked payment schedule in the contract.
 
-[Read the full guide](https://riserealbali.com/guides/bali-handover-dates-by-area/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-handover-dates-by-area/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [Best Area to Buy Property in Bali: Matching the Area to How You'll Use It](../1-area/best-area-to-buy-property-in-bali.md)
 - [Bali Off-Plan: Down Payment, Handover, Management](bali-off-plan-payments-handover-management.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "Nuanu City in Bali: What It Is and What's Being Built"
-description: "Nuanu Creative City in Bali: where it is, what's open, schools, festivals, what's being built and how buying property there works, in rupiah."
-canonical_url: "https://riserealbali.com/guides/nuanu-city-bali/"
-language: en
-topics: ["Nuanu", "Nyanyi", "Tabanan", "master-planned town", "schools"]
-areas: ["nyanyi", "seseh", "pererenan", "kedungu", "cemagi"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Nuanu City, Bali: what's open, what's coming and what it means for buyers
 
 > **Short answer**
 >
 > Nuanu Creative City is a 44-hectare planned town on the Nyanyi coast of Tabanan, 15–30 minutes from Canggu. It opened officially on August 30, 2025, after more than Rp 2.4 trillion of investment (SWA, 2026). Over 30 venues run inside, from an international school to a beach club, and a food quarter opens in late 2026.
 
-[Read the full guide](https://riserealbali.com/guides/nuanu-city-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/nuanu-city-bali/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Facts about Nuanu come from official and press sources with dates: the project's
 - [Nuanu Villas for Sale: Prices and Ownership Type](../5-market-data/nuanu-villas-for-sale.md)
 - [Tabanan and Kedungu Land Prices: Lower-Cost Entry Points](../5-market-data/tabanan-kedungu-land-prices.md)
 - [Property for Sale in Kedungu, Bali: Villas and Apartments](../5-market-data/kedungu-property-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

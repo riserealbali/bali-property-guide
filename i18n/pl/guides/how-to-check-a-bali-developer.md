@@ -1,21 +1,10 @@
----
-title: "Jak sprawdzić dewelopera na Bali przed wpłatą"
-description: "Sprawdź dewelopera na Bali w czterech bezpłatnych rejestrach (AHU, OSS, GISTARU, BPN), potwierdź KKPR, PBG i SLF oraz zasadę 20% z PPJB."
-canonical_url: "https://riserealbali.com/pl/guides/how-to-check-a-bali-developer/"
-language: pl
-topics: ["deweloperzy", "PPJB", "PBG", "OSS", "rachunek powierniczy"]
-areas: ["canggu", "nusa-dua"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Jak sprawdzić dewelopera na Bali przed pierwszą wpłatą
 
 > **W skrócie**
 >
 > Dewelopera na Bali sprawdzasz w czterech bezpłatnych rejestrach państwowych: AHU dla spółki, OSS dla licencji działalności (NIB), GISTARU dla strefy działki i ATR/BPN dla tytułu do gruntu. Potem potwierdź łańcuch pozwoleń: KKPR, PBG i SLF. Na mocy PP 12/2021 umowa przedwstępna (PPJB) wymaga, by 20% inwestycji było już zbudowane.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/how-to-check-a-bali-developer/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/jak-sprawdzic-dewelopera-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie jako uregulowany system dla domów. Płatności zwykle idą przez notariusza
 ### Gdzie znaleźć opinie o deweloperach na Bali?
 
 Sporo ich na forach ekspatów i w grupach na czacie, i są nierówne. Pewniejsze: odwiedź inwestycję, którą deweloper już oddał, zapytaj właścicieli o odbiór i sprawdź, czy ten budynek dostał SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

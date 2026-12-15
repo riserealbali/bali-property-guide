@@ -1,21 +1,10 @@
----
-title: "Golden visa de Indonesia: umbrales de inversión y a quién le compensa"
-description: "La golden visa de Bali en rupias: umbrales por índice, la tasa de Rp 13 millones, por qué una villa no da acceso, y permisos más baratos para propietarios."
-canonical_url: "https://riserealbali.com/es/guides/indonesia-golden-visa/"
-language: es
-topics: ["Golden Visa", "E28C", "residencia", "Second Home", "KITAS"]
-areas: ["uluwatu", "sanur"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # La Golden Visa de Indonesia: qué pide, qué cuesta y qué no te da
 
 > **En resumen**
 >
 > La Golden Visa de Indonesia concede cinco o diez años de residencia. La vía más barata, el índice E28C, pide unos Rp 6.260 millones en bonos del Estado indonesio, acciones cotizadas o fondos durante cinco años, o Rp 12.520 millones durante diez. Las tasas del Gobierno son Rp 13 millones o Rp 19,5 millones. No otorga ningún derecho sobre el suelo.
 
-[Leer más](https://riserealbali.com/es/guides/indonesia-golden-visa/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/golden-visa-indonesia/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No. Los solicitantes presentan directamente en evisa.imigrasi.go.id. Un patrocin
 ### ¿La Golden Visa me hace residente fiscal en Indonesia?
 
 Puede. La residencia fiscal llega al pasar más de 183 días en 12 meses o al demostrar intención de vivir aquí, y un permiso plurianual cuenta como una señal de esa intención. Los residentes indonesios tributan por la renta de cualquier país.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

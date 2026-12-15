@@ -1,21 +1,10 @@
----
-title: "1-Bedroom Villas for Sale in Bali: Prices by Area"
-description: "1-bedroom villas for sale in Bali: 129 villas, median Rp 2.99 bn. Prices by area and build stage, lease terms, and how to buy."
-canonical_url: "https://riserealbali.com/guides/bali-1-bedroom-villas-for-sale/"
-language: en
-topics: ["1-bedroom villas for sale Bali", "one-bedroom villa", "villas", "research"]
-areas: ["uluwatu", "nusa-dua", "ubud"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # 1-Bedroom Villas for Sale in Bali: 129 Villas by Area
 
 > **Short answer**
 >
 > One-bedroom villas for sale in Bali cost from Rp 1.01 bn to Rp 11.73 bn across 129 villas in 99 projects. The median asking price is Rp 2.99 bn, and the middle half sits between Rp 2.39 bn and Rp 3.89 bn. Uluwatu, Nusa Dua, and Ubud have the most listings. The figures come from the Rise Real Bali snapshot of 18 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-1-bedroom-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-1-bedroom-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 18 November 2026. Main sample: 
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

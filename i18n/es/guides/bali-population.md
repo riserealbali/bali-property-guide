@@ -1,21 +1,10 @@
----
-title: "Población de Bali en 2026: habitantes, densidad y religión"
-description: "¿Cuánta gente vive en Bali? Censo, registro y proyección del BPS, con densidad por regencia, reparto por religión y visitantes frente a residentes."
-canonical_url: "https://riserealbali.com/es/guides/bali-population/"
-language: es
-topics: ["Población de Bali", "densidad de población", "religión", "BPS", "regencias"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Población de Bali: cuánta gente vive en la isla, dónde y qué supone para quien compra
 
 > **En resumen**
 >
 > Bali tiene entre 4,3 y 4,5 millones de habitantes, según la fuente. El censo de 2020 contó 4.317.404, el registro de población dio 4,34 millones a mediados de 2024 y el BPS proyecta unos 4,46 millones para 2025. La densidad media era de 747 personas por km² en 2020. Cerca del 86,5 % de los habitantes son hindúes.
 
-[Leer más](https://riserealbali.com/es/guides/bali-population/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/poblacion-de-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Buleleng, con unas 820.500 personas en la proyección del BPS para 2025, por del
 ### ¿Cuántos turistas visitan Bali en comparación con sus habitantes?
 
 Bali registró 6.948.754 llegadas de extranjeros en 2025, unas 1,6 veces la población del registro, de 4,34 millones. Los visitantes se quedan poco tiempo, así que nunca están todos a la vez, y los turistas nacionales se cuentan aparte. Nuestra guía de estadísticas de turismo desglosa las llegadas por mes y por país.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

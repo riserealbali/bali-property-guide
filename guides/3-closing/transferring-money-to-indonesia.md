@@ -1,21 +1,10 @@
----
-title: "Transferring Money to Indonesia for Property and Bringing Rent Home"
-description: "Paying for Bali property: rupiah-only rule, wires stage by stage, Rp 100 million cash limit, Wise caps, bank accounts for foreigners and sending rent home."
-canonical_url: "https://riserealbali.com/guides/transferring-money-to-indonesia/"
-language: en
-topics: ["money transfer", "rupiah", "cash declaration", "repatriation", "bank account"]
-areas: ["berawa", "jimbaran"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Transferring money to Indonesia for a property, and bringing the rent home
 
 > **Short answer**
 >
 > Pay for Bali property by international bank transfer, in rupiah, to the Indonesian account named in the contract, one wire per stage. Allow one to five working days per wire. Every contract and payment inside Indonesia has to be in rupiah under Bank Indonesia rules. Carrying Rp 100 million or more in cash must be declared at customs.
 
-[Read the full guide](https://riserealbali.com/guides/transferring-money-to-indonesia/)
+Source: Rise Real Bali, https://riserealbali.com/guides/transferring-money-to-indonesia/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Rules on rupiah, cash and outflows come from the texts and official summaries of
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](bali-mortgage-for-foreigners.md)
 - [Bali Property Taxes for Foreigners: Buying, Owning, Selling](bali-property-taxes-for-foreigners.md)
 - [How to Buy Property in Bali, Step by Step (Including From Abroad)](how-to-buy-property-in-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

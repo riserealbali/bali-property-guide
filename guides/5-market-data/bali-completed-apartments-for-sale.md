@@ -1,21 +1,10 @@
----
-title: "Completed Apartments for Sale in Bali: Prices by Area"
-description: "Completed Apartments in Bali · asking range Rp 1.41 bn – Rp 58.41 bn. Listings · 66."
-canonical_url: "https://riserealbali.com/guides/bali-completed-apartments-for-sale/"
-language: en
-topics: ["Completed Apartments in Bali"]
-areas: ["uluwatu", "ungasan", "canggu", "ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # Completed Apartments for Sale in Bali: Prices by Area
 
 > **Short answer**
 >
 > Our catalog has 66 listings in 33 projects marked for sale, with asking prices of Rp 1.41 bn to Rp 58.41 bn. The figures come from the December 4, 2026 Airtable snapshot. Use the range to shortlist units before comparing the terms of a specific contract.
 
-[Read the full guide](https://riserealbali.com/guides/bali-completed-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-completed-apartments-for-sale/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Source: Rise Real Bali, Airtable Units, snapshot December 4, 2026. Filter: compl
 - [Completed Villas and Apartments for Sale in Bali: Price Data](bali-completed-property-for-sale-data.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](bali-off-plan-vs-completed-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

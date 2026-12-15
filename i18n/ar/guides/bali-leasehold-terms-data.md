@@ -1,21 +1,10 @@
----
-title: "الإيجار الطويل في بالي بالأرقام: شروط 254 مشروعًا"
-description: "مدد الإيجار الطويل في بالي: الوسيط 29 سنة، و82% من المشاريع 30 سنة أو أقل. شروط التجديد وكلفة سنة الإيجار حسب المنطقة. بحث Rise Real Bali."
-canonical_url: "https://riserealbali.com/ar/guides/bali-leasehold-terms-data/"
-language: ar
-topics: ["الإيجار الطويل", "أبحاث", "تمديد الإيجار", "الملكية", "كلفة السنة"]
-areas: ["uluwatu", "canggu", "ubud", "pererenan", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # الإيجار الطويل في بالي بالأرقام: كم تمتد العقود، وكم تكلّف سنة الملكية
 
 > **باختصار**
 >
 > يبلغ الوسيط لمدة الإيجار الطويل (leasehold) في مشاريع بالي الجديدة 29 سنة. الرقم مبني على 254 مشروعًا في قاعدة بيانات Rise Real Bali حتى 9 أكتوبر 2026. تعرض 82% من المشاريع 30 سنة أو أقل، و7% فقط تعرض 50 سنة أو أكثر. يجري التجديد عادةً بسعر السوق في حينه، و9 مشاريع فقط من 64 تثبّته مسبقًا. الوسيط لكلفة سنة الملكية 99.1 مليون روبية في أولواتو (Uluwatu)، و221 مليون روبية في بيريرينان (Pererenan).
 
-[المزيد](https://riserealbali.com/ar/guides/bali-leasehold-terms-data/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-leasehold-terms-data/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يستطيع الأجانب التملك الحر في بالي؟
 
 حق Hak Milik للمواطنين الإندونيسيين فقط. يمكن للأجنبي حيازة العقار عبر شركته PT PMA بحق Hak Guna Bangunan (30 + 20 + 30 سنة).
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

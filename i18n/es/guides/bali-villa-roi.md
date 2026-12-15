@@ -1,21 +1,10 @@
----
-title: "ROI de una villa en Bali: de dónde sale la rentabilidad"
-description: "ROI de una villa en Bali a diez años: alquiler, revalorización, contrato que caduca y gastos de salida en una villa de Rp 4.000 millones. TIR en rupias."
-canonical_url: "https://riserealbali.com/es/guides/bali-villa-roi/"
-language: es
-topics: ["ROI", "TIR", "leasehold", "modelo a 10 años", "años de tenencia"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # ROI de una villa en Bali a diez años: alquiler, revalorización, contrato que caduca y salida
 
 > **En resumen**
 >
 > Una villa en leasehold de Rp 4.000 millones devuelve en diez años unas 1,5 veces los Rp 4.400 millones invertidos, con una TIR cercana al 5,2 % (modelo nuestro). El alquiler aporta Rp 3.360 millones, pero un tercio del contrato caduca y se lleva Rp 1.330 millones. La revalorización del 2,5 % anual recupera Rp 750 millones.
 
-[Leer más](https://riserealbali.com/es/guides/bali-villa-roi/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/roi-villa-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Planea diez. Con una tenencia de tres años, nuestro modelo da una TIR de cerca 
 ### ¿Rinde más el inmueble en Bali que los bonos de Indonesia?
 
 No en el caso base. El bono del Estado a diez años rendía un 7,29 % el 30 de julio de 2026, frente a una TIR del 5,2 % de nuestra villa base. Solo la iguala con una revalorización cercana al 6 % anual y un 60 % de ocupación, o cercana al 4 % con un 70 %.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

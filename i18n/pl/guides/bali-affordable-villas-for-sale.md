@@ -1,21 +1,10 @@
----
-title: "Tanie wille na sprzedaż na Bali: ceny według lokalizacji"
-description: "Tanie wille na sprzedaż na Bali poniżej Rp 5,31 mld: mediana Rp 3,80 mld dla 244 willi. Ceny według sypialni i lokalizacji, etapy budowy, co sprawdzić."
-canonical_url: "https://riserealbali.com/pl/guides/bali-affordable-villas-for-sale/"
-language: pl
-topics: ["tanie wille na Bali", "tania willa na Bali", "wille", "analizy", "ceny"]
-areas: ["ubud", "uluwatu", "nusa-dua", "ungasan"]
-last_updated: "2026-11-26"
-author: "Dmitrii Rogov"
----
-
 # Tanie wille na Bali: 244 wille poniżej Rp 5,31 mld
 
 > **W skrócie**
 >
 > Tania willa na Bali, w cenie poniżej Rp 5,31 mld, ma medianę ceny ofertowej Rp 3,80 mld. To wynik dla 244 willi z bazy Rise Real Bali, stan na 24 października 2026 r. Prowadzą wille z dwiema sypialniami, ich mediana to Rp 4,25 mld. Najwięcej ofert jest w Ubud i Uluwatu.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-affordable-villas-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/tanie-wille-na-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tak, 60 gotowych willi, mediana Rp 4,42 mld.
 ### Czy tanie wille mają prywatne baseny?
 
 Prywatny basen jest podany dla 117 z 244 willi.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

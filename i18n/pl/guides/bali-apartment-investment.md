@@ -1,21 +1,10 @@
----
-title: "Apartament na Bali: ceny, własność, zwrot i wyjście"
-description: "Apartament na Bali na sprzedaż: strata title czy leasehold, próg Rp 2 mld dla cudzoziemców, zwrot studia i apartamentu z sypialnią, opłaty i sprzedaż."
-canonical_url: "https://riserealbali.com/pl/guides/bali-apartment-investment/"
-language: pl
-topics: ["inwestycja w apartament", "strata title", "leasehold", "studio czy apartament z sypialnią", "opłata eksploatacyjna"]
-areas: ["canggu", "seseh", "ungasan", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Apartament na Bali: co kupujesz, ile zarabia i jak z niego wyjść
 
 > **W skrócie**
 >
 > Apartament na Bali kosztuje mniej więcej połowę ceny willi: mediana w naszym katalogu w październiku 2026 r. to Rp 2,51 mld wobec Rp 5,46 mld. Prawie każdy lokal jest na leasehold, a własność lokalu (strata title) dla cudzoziemca zaczyna się od Rp 2 mld. W naszym modelu studio pod zarządzaniem daje 5–9% netto rocznie, zależnie od obłożenia.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-apartment-investment/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/ile-kosztuje-apartament-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ W naszym modelu stopy zwrotu netto nakładają się na siebie, mniej więcej w p
 ### Czy apartamenty na Bali z gwarancją najmu się opłacają?
 
 Gwarancja wypłaca właścicielowi co roku ustalony procent ceny zakupu, w znanych nam umowach przez dwa do pięciu lat. Prawdziwe obłożenie widać dopiero po jej końcu. Zapytaj, kto ją płaci i ile kosztowałby lokal bez niej.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

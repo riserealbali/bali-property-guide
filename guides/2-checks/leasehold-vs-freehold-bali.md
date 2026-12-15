@@ -1,21 +1,10 @@
----
-title: "Leasehold vs Freehold in Bali: What You Own and What It Costs"
-description: "Leasehold or freehold in Bali: entry prices, Hak Pakai thresholds, why leasehold yields look higher, and why a lease sells for less as the term runs down."
-canonical_url: "https://riserealbali.com/guides/leasehold-vs-freehold-bali/"
-language: en
-topics: ["leasehold", "freehold", "Hak Pakai", "rental yield", "Bali property"]
-areas: ["ungasan", "bingin", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Leasehold vs freehold in Bali: what you actually own and what it costs
 
 > **Short answer**
 >
 > Leasehold costs less upfront because you buy a set number of years, not the land. That makes its yield look higher, but part of the return is your capital running down to zero. Hak Pakai or HGB via a PT PMA cost more to enter and last up to 80 years. For holds under about 15 years, leasehold usually wins.
 
-[Read the full guide](https://riserealbali.com/guides/leasehold-vs-freehold-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/leasehold-vs-freehold-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ We took the thresholds from the 2022 price decree, PP 18/2021 and the 2025 BKPM 
 - [Can Foreigners Buy Property in Bali? What the Law Allows](can-foreigners-buy-property-in-bali.md)
 - [Hak Pakai for Foreigners: Right-to-Use Title, HGB and Hak Milik Compared](hak-pakai-for-foreigners.md)
 - [PT PMA for Property in Bali: When It Makes Sense and What It Costs](pt-pma-for-property-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

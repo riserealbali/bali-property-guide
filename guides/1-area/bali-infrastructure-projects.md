@@ -1,21 +1,10 @@
----
-title: "Bali Infrastructure: Toll Roads, Rail and the North Bali Airport"
-description: "Bali infrastructure, September 2026: the Gilimanuk–Mengwi toll road, the airport–Canggu tram that replaced the LRT, the North Bali airport and water."
-canonical_url: "https://riserealbali.com/guides/bali-infrastructure-projects/"
-language: en
-topics: ["infrastructure", "toll road", "Bali LRT", "North Bali airport", "Canggu"]
-areas: ["canggu", "umalas", "kedungu", "nyanyi", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali infrastructure: toll roads, rail and the North Bali airport
 
 > **Short answer**
 >
 > Two of Bali's major projects are under construction in September 2026: the Rp 74 billion Subak Sari–Umalas road in Canggu and a 7.6 km undersea water pipeline. The toll road, the airport–Canggu tram, a Canggu tunnel and the North Bali airport remain plans. The toll tender is due by late 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bali-infrastructure-projects/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-infrastructure-projects/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Each project's status comes from dated reports in Indonesian and English media, 
 - [Is Bali Property a Good Investment? A 10-Year Model](is-bali-property-a-good-investment.md)
 - [Rent or Buy in Bali: The Numbers Over Five Years](rent-or-buy-in-bali.md)
 - [Canggu and Pererenan Villa Yields: 2026 Calculation](canggu-pererenan-villa-yield-report.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

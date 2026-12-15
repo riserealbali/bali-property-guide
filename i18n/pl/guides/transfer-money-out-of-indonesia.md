@@ -1,21 +1,10 @@
----
-title: "Przelew z Indonezji: limity, podatek i dokumenty"
-description: "Wywóz pieniędzy z Indonezji nie ma limitu, ale banki żądają dowodów powyżej około Rp 448 mln. Limity, podatek od czynszu i sprzedaży, dokumenty i koszty."
-canonical_url: "https://riserealbali.com/pl/guides/transfer-money-out-of-indonesia/"
-language: pl
-topics: ["przelew z Indonezji", "wywóz pieniędzy", "Bank Indonesia", "podatek u źródła", "sprzedaż willi"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Jak wypłacić pieniądze z Indonezji: czynsz, wpływy ze sprzedaży i dokumenty, których chce bank
 
 > **W skrócie**
 >
 > Indonezja nie ogranicza kwot wychodzących z kraju. Od 1 lipca 2026 r. bank musi jednak zobaczyć dowód transakcji za każdym przelewem w walucie obcej powyżej około Rp 448 mln oraz za zakupami waluty powyżej około Rp 179 mln w miesiącu (Bank Indonesia, PADG 13 i 15/2026). Miej pod ręką umowę najmu, zaświadczenia o potrąceniu albo akt sprzedaży.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/transfer-money-out-of-indonesia/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/przelew-pieniedzy-z-indonezji/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Sam przelew trwa od tego samego dnia do trzech dni roboczych. Duże przelewy z d
 ### Czy umowa o unikaniu podwójnego opodatkowania obniży 20% podatku od czynszu?
 
 Rzadko. Obniżki z umów dotyczą głównie dywidend, odsetek i należności licencyjnych, a dochody z nieruchomości podlegają art. 6, który pozwala Indonezji opodatkować je według stawek krajowych. Decyzja sądu podatkowego z maja 2026 r. zastosowała w jednej sprawie 10%, więc zapytaj doradcę.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

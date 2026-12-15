@@ -1,21 +1,10 @@
----
-title: "Agente inmobiliario en Bali: licencia, comisión, cómo elegir"
-description: "Qué exige la ley a un agente inmobiliario en Bali, cómo comprobarlo en AHU y OSS, la comisión legal del 2–5 % y adónde debe ir tu dinero."
-canonical_url: "https://riserealbali.com/es/guides/bali-real-estate-agent/"
-language: es
-topics: ["agente inmobiliario", "comisión", "licencia de agente", "AREBI", "due diligence"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Agente inmobiliario en Bali: qué exige la ley y cuánto cobra
 
 > **En resumen**
 >
 > Un agente inmobiliario legal en Bali trabaja para una empresa con licencia de actividad (NIB) de intermediación, y sus agentes tienen certificado de la BNSP. La comisión legal es del 2–5 % en ventas y del 5–8 % en alquileres (Reglamento 33/2025), con contrato escrito. Tu dinero va al notario o a la promotora, nunca al agente.
 
-[Leer más](https://riserealbali.com/es/guides/bali-real-estate-agent/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/agente-inmobiliario-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ AREBI es la asociación indonesia de agentes inmobiliarios, con un código étic
 ### ¿Es seguro pagar un depósito a un agente en Bali?
 
 No. El depósito va a la cuenta del notario o de la promotora indicada en el contrato firmado. El agente cobra una comisión y no debería custodiar el dinero de tu compra. El Reglamento 33/2025 obliga además a los agentes a liquidar los pagos por el sistema nacional de pagos. Una cuenta personal es motivo para parar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

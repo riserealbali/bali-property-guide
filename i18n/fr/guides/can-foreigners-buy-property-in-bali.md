@@ -1,21 +1,10 @@
----
-title: "Peut-on acheter un bien à Bali en tant qu'étranger ? Ce que la loi permet"
-description: "Un étranger peut-il acheter à Bali ? Oui, mais pas en pleine propriété. Leasehold, Hak Pakai et PT PMA comparés : prix planchers, durées et règles de visa."
-canonical_url: "https://riserealbali.com/fr/guides/can-foreigners-buy-property-in-bali/"
-language: fr
-topics: ["acheteurs étrangers", "Hak Pakai", "leasehold", "PT PMA", "droit immobilier à Bali"]
-areas: ["kedungu", "canggu", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Un étranger peut-il acheter un bien à Bali ? Oui, par trois voies légales
 
 > **En bref**
 >
 > Oui, mais pas en pleine propriété. La loi agraire de base de l'Indonésie (5/1960) réserve la pleine propriété, le Hak Milik, aux citoyens. Un étranger achète par un contrat de leasehold (bail de longue durée), par un droit d'usage (Hak Pakai) réservé aux résidents et limité à 80 ans, ou par sa propre société PT PMA titulaire d'un droit de bâtir (HGB). Environ neuf annonces sur dix de notre catalogue sont en leasehold.
 
-[En savoir plus](https://riserealbali.com/fr/guides/can-foreigners-buy-property-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/acheter-a-bali-etranger/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ En général le leasehold. Il n'y a ni contrôle de permis ni prix minimal, seul
 ### Puis-je revendre un leasehold avant son terme ?
 
 Oui, tant que le contrat autorise la cession. L'acheteur paie les années qu'il vous reste, donc le prix baisse à mesure que le bail raccourcit.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

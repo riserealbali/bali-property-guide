@@ -1,21 +1,10 @@
----
-title: "Bali Townhouse and Penthouse Prices in Data"
-description: "Bali townhouse: median Rp 4.99 bn for 104 m². Penthouse: Rp 5.04 bn for 98 m². Areas, stages, pools. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-townhouse-penthouse-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "townhouses", "penthouses", "new builds"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-10-20"
-author: "Dmitrii Rogov"
----
-
 # Townhouse or Penthouse in Bali? Prices and Sizes of 45 Townhouses and 36 Penthouses
 
 > **Short answer**
 >
 > A new-build townhouse in Bali costs a median Rp 4.99 bn and a penthouse Rp 5.04 bn, per the Rise Real Bali database as of 20 October 2026. The townhouse is larger, 104 m² against 98 m², so its square meter is cheaper: Rp 45.8 mn against Rp 56.9 mn. Townhouses cluster in Canggu, penthouses in Uluwatu.
 
-[Read the full guide](https://riserealbali.com/guides/bali-townhouse-penthouse-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-townhouse-penthouse-prices-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
 - [Uluwatu Property Prices: Data From 79 Projects](uluwatu-property-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

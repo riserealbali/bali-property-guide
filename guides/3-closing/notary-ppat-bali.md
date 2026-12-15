@@ -1,21 +1,10 @@
----
-title: "Notary and PPAT in Bali: What They Do and What They Charge"
-description: "What a Bali notary and a PPAT each sign, the legal fee caps (1% down to 0.25%), the 2.5% and 5% transfer taxes, BPN timing and how to check an appointment."
-canonical_url: "https://riserealbali.com/guides/notary-ppat-bali/"
-language: en
-topics: ["notary", "PPAT", "fees", "BPHTB", "land registration"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Notary and PPAT in Bali: who signs what, and the legal fee caps
 
 > **Short answer**
 >
 > A notary (Notaris) drafts contracts, powers of attorney, company deeds and lease agreements under Law 30/2004. A PPAT signs only deeds that change the land register, such as a sale or a grant of Hak Pakai, under PP 24/2016. A PPAT may charge no more than 1% of the price in the deed, and less on larger deals.
 
-[Read the full guide](https://riserealbali.com/guides/notary-ppat-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/notary-ppat-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Fee caps and procedures come from the texts of Law 30/2004 (Article 36), PP 24/2
 - [How to Buy Property in Bali, Step by Step (Including From Abroad)](how-to-buy-property-in-bali.md)
 - [Bali Total Cost of Buying: Villa and Apartment Entry Budgets](../5-market-data/bali-total-cost-of-buying.md)
 - [KITAS and Long-Stay Visas in Indonesia for Property Owners](indonesia-long-stay-visas.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

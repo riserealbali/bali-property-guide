@@ -1,21 +1,10 @@
----
-title: "Ouvrir un club de padel en Indonésie : coût des courts, franchise ou participation"
-description: "Un court de padel en kit coûte Rp 450–800 M en Indonésie, un club de trois courts Rp 6–12 Md+. Revenus à Bali, amortissement, franchise ou participation."
-canonical_url: "https://riserealbali.com/fr/guides/padel-club-business-cost/"
-language: fr
-topics: ["Padel", "Entreprise", "court de padel", "Franchise", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Ouvrir un club de padel en Indonésie : ce que coûtent les courts, quand un club s'amortit, et quand une participation a plus de sens
 
 > **En bref**
 >
 > Comptez Rp 450–800 M par court en kit, et Rp 6–12 Md ou plus pour un club commercial de trois courts à Jakarta, selon une analyse fondée sur des fournisseurs publiée par Neverlater en août 2026. L'amortissement va d'environ 15 mois à jamais, selon le taux d'occupation. Bali a le tarif de court le plus élevé d'Indonésie, avec une moyenne de Rp 430 875 l'heure en 2025.
 
-[En savoir plus](https://riserealbali.com/fr/guides/padel-club-business-cost/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/cout-ouvrir-club-padel/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Oui, via une PT PMA dotée d'au moins Rp 2,5 Md de capital libéré. Le padel 
 ### Une franchise de padel vaut-elle mieux qu'une participation dans un club ?
 
 Une franchise convient si vous avez un terrain, une équipe et le temps de gérer le club. Une participation convient si vous voulez un revenu de courts déjà ouverts, sans les exploiter. Dans le réseau Jungle Padel, 0,5 % coûtait Rp 1,37 Md.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

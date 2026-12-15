@@ -1,21 +1,10 @@
----
-title: "فلل للبيع في بالي بإطلالة على المحيط: الأسعار حسب المنطقة"
-description: "فلل بإطلالة على المحيط في بالي · نطاق الأسعار 3.23 مليار روبية – 16.28 مليار روبية. العروض · 27."
-canonical_url: "https://riserealbali.com/ar/guides/bali-ocean-view-villas-for-sale/"
-language: ar
-topics: ["فلل بإطلالة على المحيط في بالي"]
-areas: ["uluwatu", "ungasan", "nusa-dua", "sanur"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # فلل للبيع في بالي بإطلالة على المحيط: الأسعار حسب المنطقة
 
 > **باختصار**
 >
 > يضم الكتالوج 27 عرضاً للبيع في 17 مشاريع، من 3.23 مليار روبية إلى 16.28 مليار روبية. الأرقام من لقطة Airtable في 3 ديسمبر 2026. يساعدك النطاق على اختيار وحدات للمعاينة قبل المقارنة بين العقود.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-ocean-view-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-ocean-view-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُستخدم هذه الأسعار لتقييم إعادة البيع؟
 
 لتقييم إعادة البيع، قارن الصفقات الحديثة مع مراعاة حالة العقار ومدة العقد والموقع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

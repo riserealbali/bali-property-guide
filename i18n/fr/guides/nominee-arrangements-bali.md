@@ -1,21 +1,10 @@
----
-title: "Prête-nom (nominee) à Bali : ce que dit la loi"
-description: "Un accord de prête-nom est nul en Indonésie. Ce qu’il implique pour les terrains de Bali, ce qu’ajoute le règlement 4/2026, signaux d’alerte, voies légales."
-canonical_url: "https://riserealbali.com/fr/guides/nominee-arrangements-bali/"
-language: fr
-topics: ["nominee", "Hak Milik", "droit immobilier à Bali", "acheteurs étrangers"]
-areas: ["berawa", "ungasan", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Le montage par prête-nom (nominee) à Bali : ce que dit la loi et ce que vous posséderiez réellement
 
 > **En bref**
 >
 > Un accord de prête-nom est nul en Indonésie. L'article 26(2) de la loi agraire fondamentale (5/1960) annule toute opération qui transfère la pleine propriété à un étranger, directement ou indirectement, et les sommes versées ne peuvent pas être récupérées. La loi 25/2007 annule les détentions d'actions par prête-nom dans les sociétés. Le règlement 4/2026 de Bali y ajoute une interdiction provinciale assortie de sanctions administratives.
 
-[En savoir plus](https://riserealbali.com/fr/guides/nominee-arrangements-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/prete-nom-nominee-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Un règlement provincial adopté en 2026 sur le contrôle de la conversion des t
 ### Que faire à la place d'un prête-nom ?
 
 Un leasehold (bail de longue durée) notarié, ou un Hak Pakai si vous vivez ici avec un KITAS ou un KITAP, ou un HGB détenu par une société qui vous appartient. Un tribunal fait respecter chacune de ces trois solutions, et chacune peut être revendue.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

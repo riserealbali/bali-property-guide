@@ -1,21 +1,10 @@
----
-title: "شقق للبيع في Karangasem: نظرة على الأسعار في شرق بالي"
-description: "قارن أسعار العروض في Karangasem وأنواع الوحدات ومراحل البناء قبل تحديد موعد المعاينة. 5.04 مليار روبية – 11.15 مليار روبية."
-canonical_url: "https://riserealbali.com/ar/guides/karangasem-apartments-for-sale/"
-language: ar
-topics: ["Karangasem"]
-areas: []
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # شقق للبيع في Karangasem: نظرة على الأسعار في شرق بالي
 
 > **باختصار**
 >
 > تتضمن عينة دليل Rise Real Bali في Karangasem نحو 7 عروض بأسعار محددة ضمن 1 مشاريع في السجل. تتراوح المساحات المذكورة بين 47.49 و105.4 م². تساعدك الجداول على مقارنة الأسعار المطلوبة وأنواع الوحدات ومراحل البناء قبل ترتيب معاينة. تعود جميع عروض العينة إلى مشروع واحد. يصف نطاق الأسعار هذا المشروع تحديداً.
 
-[المزيد](https://riserealbali.com/ar/guides/karangasem-apartments-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/karangasem-apartments-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### كيف أحدد ميزانية المعاينة؟
 
 وقارن داخل المشروع الواحد بين الطابق والاتجاه والمساحة الداخلية. عند الشراء قبل التسليم، اطلب جدول الدفعات ووصفاً مكتوباً للتشطيبات.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

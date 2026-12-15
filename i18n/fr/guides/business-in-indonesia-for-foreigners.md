@@ -1,21 +1,10 @@
----
-title: "Créer une entreprise en Indonésie : où les étrangers investissent, au-delà des villas"
-description: "Entreprendre en Indonésie : PT PMA à Rp 2,5 Md de capital, secteurs ouverts, investissements 2025 et demande à Bali au-delà des villas."
-canonical_url: "https://riserealbali.com/fr/guides/business-in-indonesia-for-foreigners/"
-language: fr
-topics: ["Entreprise", "PT PMA", "Investissement", "Padel", "Indonesia"]
-areas: []
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Créer une entreprise en Indonésie quand on est étranger : comment fonctionne la voie de la société et où l'on investit au-delà des villas
 
 > **En bref**
 >
 > Un étranger fait des affaires en Indonésie par une PT PMA (société indonésienne à capitaux étrangers) enregistrée dans l'OSS, avec au moins Rp 2,5 Md de capital libéré selon les règles en vigueur depuis octobre 2025. La plupart des secteurs autorisent une détention étrangère à 100 %. À Bali, l'argent des particuliers qui ne va pas aux villas se dirige vers l'hôtellerie, les services et le sport. À l'échelle nationale, le nombre de courts de padel a presque quadruplé en 2025.
 
-[En savoir plus](https://riserealbali.com/fr/guides/business-in-indonesia-for-foreigners/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/creer-entreprise-bali-etranger/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Les activités au service des visiteurs et des expatriés : hôtellerie, servic
 ### Puis-je investir dans une entreprise de Bali sans créer de société ?
 
 Oui, en achetant une participation dans une entreprise déjà en activité. Dans le réseau Jungle Padel, un lot de 0,5 % coûtait Rp 1,37 Md et couvrait tous les clubs. Vérifiez la structure de la société, les comptes audités et le mode de versement du bénéfice avant de signer.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

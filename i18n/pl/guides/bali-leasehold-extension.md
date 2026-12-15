@@ -1,21 +1,10 @@
----
-title: "Co się dzieje, gdy kończy się leasehold na Bali, i jak go przedłużyć"
-description: "Co się dzieje, gdy kończy się leasehold na Bali: brak automatycznego przedłużenia, sześć klauzul do sprawdzenia i co zrobić bez nich w umowie."
-canonical_url: "https://riserealbali.com/pl/guides/bali-leasehold-extension/"
-language: pl
-topics: ["przedłużenie leasehold", "Hak Sewa", "umowa leasehold", "nieruchomości na Bali"]
-areas: ["kedungu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Co się dzieje, gdy kończy się leasehold na Bali, i jak go przedłużyć
 
 > **W skrócie**
 >
 > Po zakończeniu leasehold na Bali (Hak Sewa) grunt i budynek wracają do właściciela gruntu. Indonezyjskie prawo nie przewiduje automatycznego przedłużenia. Prawo do przedłużenia istnieje tylko wtedy, gdy daje je umowa – z formułą ceny i terminem na powiadomienie. Około sześciu na dziesięć ofert leasehold w naszym katalogu je ma (wrzesień 2026).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-leasehold-extension/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/przedluzenie-leasehold-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tyle, ile mówi umowa – nie ma standardowej stawki. Bez stałej formuły licz 
 ### Co jeśli właściciel sprzeda grunt?
 
 Istniejący leasehold przetrwa sprzedaż na mocy artykułu 1576 Kodeksu cywilnego, chyba że umowa pozwala inaczej. Upewnij się, że klauzula o przedłużeniu wiąże też następców właściciela.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

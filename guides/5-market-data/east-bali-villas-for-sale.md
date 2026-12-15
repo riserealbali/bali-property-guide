@@ -1,21 +1,10 @@
----
-title: "East Bali Villas for Sale: Amed and Karangasem Prices"
-description: "East Bali villas for sale: 15 homes in Amed and Karangasem, villas from Rp 1.75 bn. Prices, build stages, and what to check."
-canonical_url: "https://riserealbali.com/guides/east-bali-villas-for-sale/"
-language: en
-topics: ["East Bali villas for sale", "Amed", "villas", "research", "prices"]
-areas: []
-last_updated: "2026-11-15"
-author: "Dmitrii Rogov"
----
-
 # East Bali Villas and Homes for Sale: 15 Listings in Amed and Karangasem
 
 > **Short answer**
 >
 > East Bali villas for sale list from Rp 1.75 bn to Rp 5.84 bn in Amed and Karangasem, across 8 villas. Apartments in a beach project add 7 listings. With 15 listings in total, we show ranges, not medians. The figures come from the Rise Real Bali snapshot of 15 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/east-bali-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/east-bali-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 15 November 2026. Main sample: 
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

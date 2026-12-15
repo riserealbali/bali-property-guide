@@ -1,21 +1,10 @@
----
-title: "Strefy nowych inwestycji na Bali: dane z 486 projektów"
-description: "63% nowych inwestycji na Bali leży w strefach turystycznych, 33% w mieszkaniowych; w Ungasan 54%. Status PBG i SLF według etapu. Badanie Rise Real Bali."
-canonical_url: "https://riserealbali.com/pl/guides/bali-zoning-permits-data/"
-language: pl
-topics: ["strefy zabudowy", "RDTR", "PBG", "SLF", "badanie"]
-areas: ["uluwatu", "canggu", "ubud", "ungasan", "pererenan"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Strefy i pozwolenia nowych inwestycji na Bali: gdzie działa najem krótkoterminowy i jak jest z PBG i SLF
 
 > **W skrócie**
 >
 > Według bazy Rise Real Bali, stan na 9 października 2026, 63% nowych inwestycji na Bali ze znaną strefą (308 z 486 projektów) leży w strefie turystycznej lub mieszanej, a 33% w mieszkaniowej. Udział strefy mieszkaniowej waha się od 14% w Seseh i 19% w Uluwatu do 54% w Ungasan. 61% projektów off-plan ma pozwolenie na budowę PBG, a kolejne 31% jest w trakcie jego uzyskiwania.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-zoning-permits-data/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/strefy-i-pozwolenia-bali-pbg-slf/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ PBG to pozwolenie na budowę (od 2021 roku zastępuje IMB). SLF to certyfikat do
 ### Czy projekty off-plan na Bali mają PBG?
 
 W naszej bazie 39 z 64 projektów off-plan ma PBG, a 20 jest w trakcie jego uzyskiwania.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

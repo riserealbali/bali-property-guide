@@ -1,21 +1,10 @@
----
-title: "Appartements à vendre près de Pandawa : prix, surfaces et avancement"
-description: "Comparez les prix affichés à Pandawa, la configuration des lots et l’avancement des travaux avant une visite. Rp 1,75 Md – Rp 3,7 Md."
-canonical_url: "https://riserealbali.com/fr/guides/pandawa-apartments-for-sale/"
-language: fr
-topics: ["Pandawa"]
-areas: ["pandawa"]
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Appartements à vendre près de Pandawa : prix, surfaces et avancement
 
 > **En bref**
 >
 > Le relevé du catalogue Rise Real Bali à Pandawa comprend 8 lots avec prix dans 3 programmes. Les surfaces renseignées sont comprises entre 32 et 70 m². Les tableaux permettent de comparer les prix affichés, les types de lots et l’avancement des travaux avant de préparer une visite.
 
-[En savoir plus](https://riserealbali.com/fr/guides/pandawa-apartments-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/appartements-a-vendre-pandawa/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Consultez les fiches du catalogue et demandez le plan à jour du lot qui vous in
 ### Comment préparer un budget de visite ?
 
 Comparez séparément la surface intérieure et la terrasse. Faites préciser par écrit les prestations comprises dans le prix affiché.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

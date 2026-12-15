@@ -1,21 +1,10 @@
----
-title: "ضرائب العقار في بالي للأجانب: عند الشراء والتملك والبيع"
-description: "ما يدفعه الأجنبي في بالي: BPHTB 5% عند التسجيل، 2.5% ضريبة البائع، 0.2–0.3% ضريبة PBB السنوية في بادونج، ضريبة الإيجار، ولماذا يتفادى الإيجار الطويل BPHTB."
-canonical_url: "https://riserealbali.com/ar/guides/bali-property-taxes-for-foreigners/"
-language: ar
-topics: ["BPHTB", "PBB-P2", "NJOP", "ضريبة العقار", "ضريبة القيمة المضافة"]
-areas: ["canggu", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # ضرائب عقار بالي للأجانب: ماذا تدفع عند الشراء والتملك والبيع
 
 > **باختصار**
 >
 > من يسجّل عقاراً باسمه في بالي يدفع ضريبة نقل الملكية BPHTB بنسبة 5% على السعر بعد خصم 80 مليون روبية. البائع يدفع ضريبة دخل نهائية 2.5%. الضريبة السنوية على الأرض والمباني (PBB-P2) في بادونج تتراوح بين 0.2% و0.3% من القيمة الرسمية. أما الإيجار الطويل النموذجي فلا يخضع لـ BPHTB إطلاقاً.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-property-taxes-for-foreigners/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-property-taxes-for-foreigners/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ PBB-P2 في بادونج 0.2% من القيمة الرسمية NJOP إن كان�
 ### هل تفرض إندونيسيا ضريبة ميراث؟
 
 لا. العقار الموروث لا يُحتسب دخلاً خاضعاً للضريبة. الوارث يدفع BPHTB على العقار المسجَّل، بخصم أكبر قدره 300 مليون روبية في بادونج، وتفرض دنباسار نسبة 0% على الورثة من الدرجة الأولى.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Inwestycja w hotel butikowy na Bali: licencje, koszty i zwrot"
-description: "Ile kosztuje budowa małego hotelu na Bali, jakiej licencji potrzebuje cudzoziemiec, realne obłożenie i model zwrotu na ośmiu pokojach."
-canonical_url: "https://riserealbali.com/pl/guides/boutique-hotel-investment-bali/"
-language: pl
-topics: ["Inwestycja hotelowa", "PT PMA", "KBLI", "Licencja", "Obłożenie"]
-areas: ["canggu", "uluwatu", "pererenan"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Hotel butikowy na Bali: licencja, koszt budowy i zwrot z inwestycji
 
 > **W skrócie**
 >
 > Tak, pod warunkiem właściwej licencji. Cudzoziemiec może mieć hotel butikowy na Bali w całości przez spółkę PT PMA z kodem hotelu klasyfikowanego albo willi serwisowanej – nie z licencją pondok wisata, o której piszą inne poradniki. Budowa obiektu na 8 pokoi i 500 m² kosztuje Rp 4,0–6,0 mld, a zwrot przychodzi po 3,4–5,5 roku, zależnie od obłożenia.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/boutique-hotel-investment-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/hotel-butikowy-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ W naszym modelu dla obiektu na 8 pokoi za Rp 4,95 mld zwrot wynosi od około 3,4
 ### Jaki podatek płaci hotel na Bali od przychodu z pokoi?
 
 Do 10% PBJT od przychodu brutto z pokoi, naliczane przed kosztami, plus 22% podatku dochodowego od osób prawnych od zysku spółki PT PMA i 20% podatku u źródła, jeśli zysk wyjeżdża z Indonezji jako dywidenda.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

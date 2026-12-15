@@ -1,21 +1,10 @@
----
-title: "Two-Bedroom Units in Bali: Price per m² and Areas"
-description: "Two-bedroom apartments in Bali cost a median Rp 5.56 bn across 33 listings in 22 projects. Compare price per m², areas, and build stages."
-canonical_url: "https://riserealbali.com/guides/bali-2-bedroom-apartments-for-sale/"
-language: en
-topics: ["two-bedroom unit Bali", "second bedroom", "price per m²", "research", "prices"]
-areas: []
-last_updated: "2026-10-31"
-author: "Dmitrii Rogov"
----
-
 # Two-Bedroom Units in Bali: 33 Listings, Price per m² and Areas
 
 > **Short answer**
 >
 > A two-bedroom apartment in Bali has a median asking price of Rp 5.56 bn across 33 listings in 22 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. That is 2.2 times the price of a one-bedroom unit. Yet each square meter costs less in the larger apartment.
 
-[Read the full guide](https://riserealbali.com/guides/bali-2-bedroom-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-2-bedroom-apartments-for-sale/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: t
 - [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

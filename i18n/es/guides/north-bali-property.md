@@ -1,21 +1,10 @@
----
-title: "Propiedades en el norte de Bali: Lovina, precios y riesgos"
-description: "Propiedades en el norte de Bali: suelo de Lovina un 80 % más barato que en Canggu, 2,5–3,5 h desde el aeropuerto, aeropuerto sin sitio y zonificación."
-canonical_url: "https://riserealbali.com/es/guides/north-bali-property/"
-language: es
-topics: ["norte de Bali", "Lovina", "Buleleng", "precios del suelo", "aeropuerto"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Propiedades en el norte de Bali: suelo barato, una carretera larga y un aeropuerto sin construir
 
 > **En resumen**
 >
 > El suelo del norte se anuncia un 80 % por debajo del de Canggu: Rp 2,59 millones por m² en Lovina y Singaraja frente a Rp 13 millones (OwnPropertyAbroad, mayo de 2026). Desde el aeropuerto hay de 2,5 a 3,5 horas de coche y ningún aeropuerto nuevo tiene sitio. Compra por el mercado del norte, no por el aeropuerto.
 
-[Leer más](https://riserealbali.com/es/guides/north-bali-property/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/propiedades-norte-de-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Las reglas son las del resto de Bali, sin excepciones para el norte. La plena pr
 ### ¿Da buena rentabilidad el norte de Bali?
 
 No hemos encontrado datos de ocupación fiables para Lovina, y las cifras del sur no valen aquí. Calcula con alquiler de larga duración o uso propio. Cuenta los ingresos por noche solo cuando la villa muestre sus propios 12 meses de reservas y tenga la licencia de alquiler turístico (NIB) en regla.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

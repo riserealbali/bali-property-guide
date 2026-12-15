@@ -1,21 +1,10 @@
----
-title: "التسجيل باسم وسيط في بالي: ما يقوله القانون"
-description: "اتفاق التسجيل باسم وسيط في إندونيسيا باطل. ماذا يعني ذلك لأرض بالي، وما تضيفه اللائحة 4/2026، وعلامات التحذير والمسارات القانونية البديلة."
-canonical_url: "https://riserealbali.com/ar/guides/nominee-arrangements-bali/"
-language: ar
-topics: ["التسجيل باسم وسيط", "Hak Milik", "قانون عقارات بالي", "المشتري الأجنبي"]
-areas: ["berawa", "ungasan", "ubud"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # التسجيل باسم وسيط في بالي: ما يقوله القانون وماذا ستملك فعلياً
 
 > **باختصار**
 >
 > اتفاق التسجيل باسم وسيط في إندونيسيا باطل. المادة 26(2) من قانون الأراضي الأساسي (5/1960) تُلغي أي صفقة تنقل التملك الحر إلى أجنبي، مباشرة أو بالوساطة، والمال المدفوع لا يمكن استرداده. القانون 25/2007 يُبطل حيازة الأسهم بالوساطة في الشركات. لائحة بالي 4/2026 تضيف حظراً إقليمياً بعقوبات إدارية.
 
-[المزيد](https://riserealbali.com/ar/guides/nominee-arrangements-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/nominee-arrangements-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### بماذا أستبدل ترتيب الوسيط؟
 
 استخدم إيجاراً طويلاً موثّقاً، أو Hak Pakai إن كنت مقيماً بتأشيرة KITAS أو KITAP، أو HGB تحوزه شركة تملكها. المحكمة تُنفّذ أياً من الثلاثة، ويمكنك بيع كل منها لاحقاً.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

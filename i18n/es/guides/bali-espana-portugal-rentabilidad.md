@@ -1,21 +1,10 @@
----
-title: "Bali, España o Portugal: dónde rinde más una vivienda turística en neto"
-description: "Bali, España y Portugal comparados: precio oficial de la vivienda, licencia de alquiler turístico, impuestos y por qué no hay dato oficial de rentabilidad neta."
-canonical_url: "https://riserealbali.com/es/guides/bali-espana-portugal-rentabilidad/"
-language: es
-topics: ["España", "Portugal", "comparación", "rentabilidad neta", "alquiler turístico"]
-areas: ["canggu"]
-last_updated: "2026-09-26"
-author: "Dmitrii Rogov"
----
-
 # Bali, España o Portugal: dónde rinde más una vivienda turística en neto
 
 > **En resumen**
 >
 > Ninguna estadística oficial española o portuguesa publica una rentabilidad neta del alquiler turístico, así que cualquier «10–15 % neto» que veas de esos mercados es un cálculo privado, no un dato de la INE. Lo que sí es oficial: en España el metro cuadrado subió un 12,2 % interanual en el segundo trimestre de 2026 (INE) y en Portugal un 17,8 % (INE-PT), mientras que en Bali una villa gestionada deja un 6–10 % neto (nuestro modelo) sobre un leasehold que se consume. Son dos apuestas distintas: revalorización en Europa, caja en Bali.
 
-[Leer más](https://riserealbali.com/es/guides/bali-espana-portugal-rentabilidad/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/bali-espana-portugal-rentabilidad/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Por defecto en la categoría F del IRS, a un tipo fijo del 28 % sobre el rendimi
 ### ¿Cómo se compara la rentabilidad de Bali con España o Portugal?
 
 No se puede comparar cifra contra cifra, porque España y Portugal no publican una rentabilidad neta oficial. Lo que sí podemos comparar es nuestro propio modelo de Bali, un 6–10 % neto al año en una villa gestionada, con el precio y el régimen fiscal de España y Portugal, que sí son datos oficiales.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

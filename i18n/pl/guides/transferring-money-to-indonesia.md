@@ -1,21 +1,10 @@
----
-title: "Jak przelać pieniądze z Polski do Indonezji na zakup i odbierać czynsz"
-description: "Płatność za willę na Bali: zasada rupii, przelewy etapami, limit Rp 100 mln gotówki, limity Wise, konto dla cudzoziemca i odbiór czynszu z powrotem."
-canonical_url: "https://riserealbali.com/pl/guides/transferring-money-to-indonesia/"
-language: pl
-topics: ["przelew pieniędzy", "rupia", "zgłoszenie gotówki", "transfer czynszu", "konto bankowe"]
-areas: ["berawa", "jimbaran"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Jak przelać pieniądze z Polski do Indonezji na zakup willi i odebrać czynsz
 
 > **W skrócie**
 >
 > Za nieruchomość na Bali płacisz przelewem zagranicznym, w rupiach, na indonezyjski rachunek wskazany w umowie – jeden przelew na każdą transzę. Licz się z jednym do pięciu dni roboczych na przelew. Każda umowa i płatność w Indonezji musi być w rupiach – tak nakazują przepisy Bank Indonesia. Rp 100 mln lub więcej w gotówce trzeba zgłosić na granicy.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/transferring-money-to-indonesia/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/przelew-do-indonezji/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Tylko z KITAS, KITAP albo Golden Visa. Konto online Bank Mandiri dla cudzoziemc�
 ### Czy mogę przelać dochód z najmu z Bali z powrotem do Polski?
 
 Tak. Indonezja nie ma limitu na wypływ pieniędzy. Od lipca 2026 r. bank prosi o dokumenty, takie jak umowa najmu czy potwierdzenia podatku, gdy przelew albo miesięczny zakup waluty przekroczy ustalone progi.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

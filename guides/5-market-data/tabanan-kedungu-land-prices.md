@@ -1,21 +1,10 @@
----
-title: "Tabanan and Kedungu Land Prices: Lower-Cost Entry Points"
-description: "Tabanan and Kedungu land prices: below Rp 300 mn per are and up to Rp 1.2 bn by the ocean. Nyanyi leasehold and villa catalog medians."
-canonical_url: "https://riserealbali.com/guides/tabanan-kedungu-land-prices/"
-language: en
-topics: ["Tabanan land prices", "Kedungu land", "Nyanyi", "price per are", "research"]
-areas: ["kedungu", "nyanyi", "cemagi"]
-last_updated: "2026-10-27"
-author: "Dmitrii Rogov"
----
-
 # Tabanan and Kedungu Land Prices per Are and Coastal Leasehold
 
 > **Short answer**
 >
 > Brighton's February 2026 review often places land in Tabanan, Nyanyi, and Seseh below Rp 300 mn per are. Magnum Estate puts growing coastal districts below Rp 442.5 mn in May 2026. Ocean-adjacent Kedungu ranges from Rp 0.7–1.2 bn, according to Bali Home Immo in July 2025. All figures come from asking prices rather than completed transactions.
 
-[Read the full guide](https://riserealbali.com/guides/tabanan-kedungu-land-prices/)
+Source: Rise Real Bali, https://riserealbali.com/guides/tabanan-kedungu-land-prices/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ All land figures are asking prices from Brighton, Magnum Estate, Bali Home Immo,
 - [Canggu and Pererenan Land Prices per Are and Annual Leasehold](canggu-pererenan-land-prices.md)
 - [East Bali Land Prices in Sidemen and Amed](east-bali-sidemen-amed-land-prices.md)
 - [Lovina and North Bali Land Prices per Are](lovina-north-bali-land-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

@@ -1,21 +1,10 @@
----
-title: "كيف تشتري عقاراً في بالي، خطوة بخطوة (حتى من الخارج)"
-description: "كيف يشتري الأجنبي عقاراً في بالي: اختيار الإيجار الطويل أو Hak Pakai أو PT PMA، ودفعة حجز 10% لدى كاتب العدل، ثم الإغلاق من الخارج بالأبوستيل."
-canonical_url: "https://riserealbali.com/ar/guides/how-to-buy-property-in-bali/"
-language: ar
-topics: ["إجراءات الشراء", "الإيجار الطويل", "Hak Pakai", "الأبوستيل", "كاتب العدل"]
-areas: ["uluwatu", "kedungu", "virgin-beach"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # كيف تشتري عقاراً في بالي، خطوة بخطوة، حتى من الخارج
 
 > **باختصار**
 >
 > يشتري الأجنبي عقاراً في بالي عبر أحد ثلاثة هياكل قانونية: الإيجار الطويل، أو Hak Pakai، أو شركة PT PMA. التسلسل: اختيار الهيكل، ثم الحجز بدفعة يحتفظ بها كاتب العدل، ثم الفحص القانوني، ثم التوقيع أمام كاتب عدل أو PPAT، ثم استلام المفاتيح. تُغلق صفقة نظيفة خلال أربعة إلى ثمانية أسابيع، بحسب دليل Excel Bali لعام 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/how-to-buy-property-in-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/how-to-buy-property-in-bali/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### أين يجب أن تذهب دفعة الحجز؟
 
 إلى كاتب العدل المتابع للصفقة، باستخدام بيانات الحساب المطبوعة في مذكرة التفاهم الموقّعة. دفعة الحجز التي يحتفظ بها كاتب العدل تبقى موجودة إن كشفت الفحوص مشكلة.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

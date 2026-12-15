@@ -1,21 +1,10 @@
----
-title: "Bali Ocean View Property: What the View Adds to Price"
-description: "An ocean view adds 8–16% per m² in Bali: Ungasan and Uluwatu, villas and apartments, 85 unit types. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-ocean-view-property-price-data/"
-language: en
-topics: ["Bali property prices", "research", "ocean view", "Ungasan", "Uluwatu"]
-areas: ["ungasan", "uluwatu"]
-last_updated: "2026-10-16"
-author: "Dmitrii Rogov"
----
-
 # How Much Does an Ocean View Cost in Bali? Data From 85 Unit Types
 
 > **Short answer**
 >
 > In the Rise Real Bali database on 16 October 2026, an ocean view adds 8–16% to the price per square meter. In Ungasan a meter with the view costs Rp 54.1 mn against Rp 46.5 mn without a view mark. In Uluwatu it is Rp 63.0 mn against Rp 58.4 mn. 85 unit types are marked ocean view.
 
-[Read the full guide](https://riserealbali.com/guides/bali-ocean-view-property-price-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-ocean-view-property-price-data/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Ocean-View Villas for Sale in Bali: Prices by Area](bali-ocean-view-villas-for-sale.md)
 - [Bali Rice-Field View Villas: Prices and Land Checks](bali-rice-field-view-villas-price.md)
 - [Bali Land Price Growth by Area: Three- to Ten-Year Series](bali-land-price-growth-by-area.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

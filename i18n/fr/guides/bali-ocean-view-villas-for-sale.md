@@ -1,21 +1,10 @@
----
-title: "Villas avec vue sur l’océan à vendre à Bali : prix par secteur"
-description: "Villas avec vue sur l’océan à Bali · fourchette de prix Rp 3,23 Md – Rp 16,28 Md. Annonces · 27."
-canonical_url: "https://riserealbali.com/fr/guides/bali-ocean-view-villas-for-sale/"
-language: fr
-topics: ["Villas avec vue sur l’océan à Bali"]
-areas: ["uluwatu", "ungasan", "nusa-dua", "sanur"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Villas avec vue sur l’océan à vendre à Bali : prix par secteur
 
 > **En bref**
 >
 > Le catalogue compte 27 annonces en vente dans 17 projets, de Rp 3,23 Md à Rp 16,28 Md. Les chiffres viennent du relevé Airtable du 3 décembre 2026. Utilisez cette fourchette pour choisir des biens à visiter avant de comparer les contrats.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-ocean-view-villas-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/villas-vue-ocean-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Le tableau indique les lots déclarés achevés. Confirmez que le lot choisi est
 ### Ces prix peuvent-ils servir à estimer une revente ?
 
 Pour estimer une revente, comparez des transactions récentes et ajustez selon l’état, la durée du contrat et l’emplacement.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "One Large Villa or Two Small Villas in Bali for the Same Money"
-description: "A large Bali villa costs Rp 14.16 bn; two two-bedroom villas cost Rp 9.98 bn. Bedroom and square-meter prices, budget fit, renting and management."
-canonical_url: "https://riserealbali.com/guides/one-large-villa-or-two-small-bali/"
-language: en
-topics: ["large Bali villa", "two villas", "price per bedroom", "property strategy", "research"]
-areas: ["canggu", "pererenan", "ubud", "uluwatu", "ungasan"]
-last_updated: "2026-10-25"
-author: "Dmitrii Rogov"
----
-
 # One Large Bali Villa or Two Small Ones for the Same Budget
 
 > **Short answer**
 >
 > Two median two-bedroom villas cost Rp 9.98 bn, compared with Rp 14.16 bn for one four-plus-bedroom villa. The calculation uses 406 villas in the Rise Real Bali database on 25 October 2026. The large-villa budget accommodates two two-bedroom villas or four one-bedroom villas. Two properties require separate management and two sale transactions at exit.
 
-[Read the full guide](https://riserealbali.com/guides/one-large-villa-or-two-small-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/one-large-villa-or-two-small-bali/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Source: Rise Real Bali project database (Airtable), built from developer price l
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

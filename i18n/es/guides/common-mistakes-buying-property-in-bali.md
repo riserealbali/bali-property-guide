@@ -1,21 +1,10 @@
----
-title: "Errores comunes al comprar una propiedad en Bali (y su coste)"
-description: "Nueve errores caros al comprar en Bali: testaferro, zonificación, PPJB, impuestos y ocupación, con la ley y el precio de cada uno."
-canonical_url: "https://riserealbali.com/es/guides/common-mistakes-buying-property-in-bali/"
-language: es
-topics: ["Revisión legal", "Errores del comprador", "Testaferro", "Zonificación", "PPJB"]
-areas: ["uluwatu", "canggu", "seminyak"]
-last_updated: "2026-09-29"
-author: "Dmitrii Rogov"
----
-
 # Errores comunes al comprar una propiedad en Bali, y lo que cuesta cada uno
 
 > **En resumen**
 >
 > Los errores más caros al comprar en Bali: un terreno con testaferro, saltarte la zonificación, una señal sin condiciones de salida. Un testaferro es nulo por la ley indonesia, así que el comprador pierde el terreno y el dinero. Echarte atrás con un PPJB firmado te cuesta al menos el 20 % de lo pagado. Una revisión legal cuesta Rp 8–30 millones, muy por debajo de cualquiera de estas pérdidas.
 
-[Leer más](https://riserealbali.com/es/guides/common-mistakes-buying-property-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/errores-comprar-propiedad-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No la de los hoteles. Los hoteles con estrellas de Bali tuvieron un 64,87 % en j
 ### ¿Cuánto cuesta la revisión legal antes de comprar en Bali?
 
 Los despachos suelen cotizar Rp 8–30 millones por un paquete completo, normalmente de una a tres semanas. Una comprobación exprés del terreno ronda los Rp 15 millones en cerca de una semana. Es una fracción de cualquiera de los errores que está pensada para detectar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

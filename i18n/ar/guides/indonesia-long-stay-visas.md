@@ -1,21 +1,10 @@
----
-title: "الإقامة في بالي: تأشيرة الإقامة الطويلة (KITAS) لمالكي العقارات"
-description: "أنواع KITAS في بالي: تأشيرة الوصول، E33G للعمل عن بُعد، E28A للمستثمر، Second Home والتقاعد، بالروبية وشروط الدخول لمواطن الإمارات."
-canonical_url: "https://riserealbali.com/ar/guides/indonesia-long-stay-visas/"
-language: ar
-topics: ["KITAS", "KITAP", "e-VOA", "تأشيرة Second Home", "E33G"]
-areas: ["ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # الإقامة في بالي: أي KITAS يناسب مالك العقار، ومتى تحتاجها فعلاً
 
 > **باختصار**
 >
 > أغلب الأجانب المقيمين في بالي يحملون KITAS، تصريح إقامة لسنة أو سنتين يُختار بحسب مصدر الدخل. من يعمل عن بُعد يأخذ E33G بدخل أجنبي نحو 1.07 مليار روبية سنوياً، ومن يستثمر عبر شركته يأخذ E28A برأسمال 10 مليار روبية. الزيارات القصيرة تُغطّى بتأشيرة عند الوصول بـ 500,000 روبية.
 
-[المزيد](https://riserealbali.com/ar/guides/indonesia-long-stay-visas/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/indonesia-long-stay-visas/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ KITAS تصريح محدود لسنة أو سنتين. KITAP النسخة الد�
 ### هل يحتاج مواطن الإمارات تأشيرة لدخول بالي؟
 
 نعم، لكنها e-VOA البسيطة: 500,000 روبية و30 يوماً قابلة لتمديد واحد، تُطلب إلكترونياً عبر evisa.imigrasi.go.id قبل السفر. المقيم في الإمارات من جنسية أخرى يتبع شروط جواز سفره هو.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

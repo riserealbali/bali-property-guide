@@ -1,21 +1,10 @@
----
-title: "Bali Leasehold in Numbers: Terms of 254 Projects"
-description: "Bali leasehold terms: median 29 years, 82% of projects at 30 or less. Renewal terms and cost per lease year by area. Rise Real Bali research."
-canonical_url: "https://riserealbali.com/guides/bali-leasehold-terms-data/"
-language: en
-topics: ["leasehold", "research", "lease extension", "ownership", "cost per year"]
-areas: ["uluwatu", "canggu", "ubud", "pererenan", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Bali Leasehold in Numbers: How Long Leases Run and What a Year of Ownership Costs
 
 > **Short answer**
 >
 > The median leasehold term in Bali new builds is 29 years, based on 254 projects in the Rise Real Bali database as of 9 October 2026. 82% of projects offer 30 years or less; only 7% offer 50 years or more. Renewal is usually at the market price of the day: only 9 of 64 projects fix it in advance. A year of ownership costs a median Rp 99.1 mn in Uluwatu and Rp 221 mn in Pererenan.
 
-[Read the full guide](https://riserealbali.com/guides/bali-leasehold-terms-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-leasehold-terms-data/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Source: Rise Real Bali project database (Airtable), snapshot 9 October 2026. Lea
 - [Leasehold vs Freehold in Bali: What You Own and What It Costs](../2-checks/leasehold-vs-freehold-bali.md)
 - [Bali Freehold Property: What's for Sale and Prices](bali-freehold-property-data.md)
 - [Bali Leasehold Extensions: What Happens When the Lease Runs Out](../2-checks/bali-leasehold-extension.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

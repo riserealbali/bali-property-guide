@@ -1,21 +1,10 @@
----
-title: "PT PMA pod zakup na Bali: kiedy się opłaca i ile kosztuje"
-description: "PT PMA pod willę na Bali: zasada kapitału Rp 2,5 mld od października 2025, prawo HGB, koszty bieżące i podatki, i kiedy spółka to przesada."
-canonical_url: "https://riserealbali.com/pl/guides/pt-pma-for-property-bali/"
-language: pl
-topics: ["PT PMA", "freehold", "zakładanie spółki", "najem willi", "nieruchomości na Bali"]
-areas: ["melasti", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # PT PMA pod zakup na Bali: kiedy spółka ma sens i ile kosztuje
 
 > **W skrócie**
 >
 > PT PMA to indonezyjska spółka z zagranicznymi wspólnikami, rejestrowana przez system OSS. Od października 2025 r. minimalny wpłacony kapitał wynosi Rp 2,5 mld, przy planie inwestycyjnym powyżej Rp 10 mld na kod działalności, bez gruntu i budynków (rozporządzenie BKPM 5/2025). Spółka ma HGB przez maksymalnie 80 lat, nigdy Hak Milik.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/pt-pma-for-property-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/pt-pma-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Nie, żeby mieć udziały. Wiza ma znaczenie tylko wtedy, gdy planujesz mieszka�
 ### Czy jedna PT PMA może mieć kilka willi?
 
 Tak. To jedna z praktycznych przewag nad Hak Pakai, które ogranicza się do jednej nieruchomości na osobę lub rodzinę.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

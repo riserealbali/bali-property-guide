@@ -1,21 +1,10 @@
----
-title: "Sanur Villas for Sale: Prices and Completed Homes"
-description: "Sanur villas cost a median Rp 4.56 bn across 10 villas in 7 projects. Completed homes, lease terms, and Nusa Dua comparison."
-canonical_url: "https://riserealbali.com/guides/sanur-villas-for-sale/"
-language: en
-topics: ["Sanur villas for sale", "Sanur", "villas", "research", "prices"]
-areas: ["sanur"]
-last_updated: "2026-11-07"
-author: "Dmitrii Rogov"
----
-
 # Sanur Villas for Sale: 10 Villas, Most Already Completed
 
 > **Short answer**
 >
 > A villa in Sanur has a median asking price of Rp 4.56 bn across 10 villas in 7 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. 7 of the 10 villas are completed, so you can rent one out or move in at once. The median is below Nusa Dua villas.
 
-[Read the full guide](https://riserealbali.com/guides/sanur-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/sanur-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
 - [Luxury Villas for Sale in Bali: Prices and Areas](bali-luxury-villas-for-sale.md)
 - [Mid-Range Villas for Sale in Bali: Prices by Area](bali-mid-range-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

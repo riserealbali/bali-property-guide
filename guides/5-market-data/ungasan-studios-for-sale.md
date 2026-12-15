@@ -1,21 +1,10 @@
----
-title: "Studios for Sale in Ungasan: Prices and Floor Plans"
-description: "Studios for Sale in Ungasan · asking range Rp 1.57 bn – Rp 2.83 bn. Listings · 9."
-canonical_url: "https://riserealbali.com/guides/ungasan-studios-for-sale/"
-language: en
-topics: ["Studios for Sale in Ungasan"]
-areas: ["ungasan"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Studios for Sale in Ungasan: Prices and Floor Plans
 
 > **Short answer**
 >
 > Our catalog has 9 listings in 5 projects marked for sale, with asking prices of Rp 1.57 bn to Rp 2.83 bn. The figures come from the December 3, 2026 Airtable snapshot. Use the range to shortlist units before comparing the terms of a specific contract.
 
-[Read the full guide](https://riserealbali.com/guides/ungasan-studios-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/ungasan-studios-for-sale/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Source: Rise Real Bali, Airtable Units, snapshot December 3, 2026. Filter: units
 - [Ungasan Villas for Sale: Prices, Bedrooms and Lease Terms](ungasan-villas-for-sale.md)
 - [Uluwatu vs Ungasan: Comparing Completed Homes for Sale](uluwatu-vs-ungasan-ready-villas.md)
 - [Bali Ocean View Property: What the View Adds to Price](bali-ocean-view-property-price-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

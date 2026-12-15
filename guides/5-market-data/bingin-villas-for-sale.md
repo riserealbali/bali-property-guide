@@ -1,21 +1,10 @@
----
-title: "Villas for Sale in Bingin, Bali: Prices and Build Stages"
-description: "Villas for sale in Bingin, Bali: 9 listings from Rp 3.35 bn to Rp 6.99 bn. Prices by bedrooms, build stages, and what to check."
-canonical_url: "https://riserealbali.com/guides/bingin-villas-for-sale/"
-language: en
-topics: ["Bingin villas for sale", "Bingin", "villas", "research", "prices"]
-areas: ["bingin", "uluwatu"]
-last_updated: "2026-11-15"
-author: "Dmitrii Rogov"
----
-
 # Villas for Sale in Bingin: 9 Listings From 3 Projects
 
 > **Short answer**
 >
 > Villas for sale in Bingin, Bali, range from Rp 3.35 bn to Rp 6.99 bn across 9 listings in 3 projects. One-bedroom villas cost Rp 3.35–3.89 bn, and two-bedroom villas Rp 3.92–5.84 bn. The figures come from the Rise Real Bali snapshot of 15 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/bingin-villas-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bingin-villas-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 15 November 2026. Main sample: 
 - [Bukit Villas for Sale Outside Uluwatu: Prices](bukit-villas-for-sale.md)
 - [Two-Bedroom Villas for Sale in Bali: What Each Budget Buys](bali-2-bedroom-villas-for-sale.md)
 - [Affordable Villas for Sale in Bali: Prices by Area](bali-affordable-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

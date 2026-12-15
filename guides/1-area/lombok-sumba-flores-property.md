@@ -1,21 +1,10 @@
----
-title: "Beyond Bali: Lombok, Sumba, Flores and Nusa Penida for Property Buyers"
-description: "Property beyond Bali in 2026: land prices, airports and rental demand on Lombok, the Gilis, Nusa Penida, Labuan Bajo and Sumba, plus the law and exit risk."
-canonical_url: "https://riserealbali.com/guides/lombok-sumba-flores-property/"
-language: en
-topics: ["Lombok", "Sumba", "Labuan Bajo", "Nusa Penida", "islands"]
-areas: ["sanur", "canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Beyond Bali: Lombok, Sumba, Flores and Nusa Penida for property buyers
 
 > **Short answer**
 >
 > The islands around Bali trade a cheaper entry for a slower exit. South Lombok beach land asks Rp 2.7–6.2 million per m², against over Rp 10 million in Canggu. Lombok's airport grew 16.6% in the first half of 2026 (Antara), but buyers are thin when you come to sell. Plan to hold five to ten years.
 
-[Read the full guide](https://riserealbali.com/guides/lombok-sumba-flores-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/lombok-sumba-flores-property/
 
 ## Key figures
 
@@ -79,3 +68,5 @@ Airport traffic, investment and visitor figures come from dated reports by airpo
 - [Sumba Villas for Sale: Prices and Lease Terms](../5-market-data/sumba-villas-for-sale.md)
 - [Bali Tourism Statistics: Arrivals, Markets and the 2026 Plateau](bali-tourism-statistics.md)
 - [Bali vs Phuket: Where Property Nets More](bali-vs-phuket-property.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

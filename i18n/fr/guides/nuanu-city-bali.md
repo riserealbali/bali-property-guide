@@ -1,21 +1,10 @@
----
-title: "Nuanu City à Bali : ce que c'est et ce qui s'y construit"
-description: "Nuanu Creative City à Bali : où elle se trouve, ce qui est ouvert, écoles, festivals, ce qui se construit et comment acheter sur place, en roupies."
-canonical_url: "https://riserealbali.com/fr/guides/nuanu-city-bali/"
-language: fr
-topics: ["Nuanu", "Nyanyi", "Tabanan", "ville planifiée", "écoles"]
-areas: ["nyanyi", "seseh", "pererenan", "kedungu", "cemagi"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Nuanu City, Bali : ce qui est ouvert, ce qui arrive et ce que cela change pour un acheteur
 
 > **En bref**
 >
 > Nuanu Creative City est une ville planifiée de 44 hectares sur la côte de Nyanyi, à Tabanan, à 15–30 minutes de Canggu. Elle a ouvert officiellement le 30 août 2025, après plus de Rp 2 400 Md d'investissements (SWA, 2026). Plus de 30 lieux fonctionnent déjà, d'une école internationale à un beach club, et un quartier gastronomique ouvrira fin 2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/nuanu-city-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/nuanu-city-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Oui, surtout en leasehold (bail de longue durée) avec une prolongation inscrite
 ### Quel rendement locatif une villa de Nuanu peut-elle générer ?
 
 Les brochures des projets annoncent des rendements bruts supérieurs à 10 % par an. Après gestion, impôts et nuits vacantes, notre modèle donne à une villa avec piscine à Nyanyi 7–9 % net avec 70 % d'occupation. Nous modélisons chaque projet à partir de son propre contrat de gestion.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

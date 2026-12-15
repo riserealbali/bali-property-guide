@@ -1,21 +1,10 @@
----
-title: "Bali vs Phuket: Where Property Nets More"
-description: "Bali vs Phuket for property investors: price per m², condo freehold vs leasehold, the 30-year Thai lease ruling, rental tax and net yield on each island."
-canonical_url: "https://riserealbali.com/guides/bali-vs-phuket-property/"
-language: en
-topics: ["Phuket", "Thailand", "comparison", "net yield", "leasehold"]
-areas: ["canggu", "pererenan", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Bali vs Phuket: where property nets more
 
 > **Short answer**
 >
 > Bali usually nets more. Phuket usually gives you the stronger title. A managed Bali villa returns 6–10% net in our model, against 4–6% net that agencies quote for Phuket condos. But in Thailand a foreigner can hold a condo freehold within the building's 49% foreign quota, while in Bali the standard route is a leasehold of 25–30 years.
 
-[Read the full guide](https://riserealbali.com/guides/bali-vs-phuket-property/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-vs-phuket-property/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Bali prices per square meter are medians from our catalog of published listings 
 - [Bali vs Turkey Property: Ownership, Yield, Citizenship](../5-market-data/bali-vs-turkey-property.md)
 - [Is Bali Property a Good Investment? A 10-Year Model](is-bali-property-a-good-investment.md)
 - [Canggu and Pererenan Villa Yields: 2026 Calculation](canggu-pererenan-villa-yield-report.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

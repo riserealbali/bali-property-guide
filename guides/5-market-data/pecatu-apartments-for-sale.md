@@ -1,21 +1,10 @@
----
-title: "Pecatu Apartments for Sale: Suites and Prices"
-description: "Apartments for sale in Pecatu, Bali: 10 apartments, suites, and studios in 4 projects, median Rp 6.29 bn. Prices by type and stage."
-canonical_url: "https://riserealbali.com/guides/pecatu-apartments-for-sale/"
-language: en
-topics: ["Pecatu apartments for sale", "Pecatu", "apartments", "research"]
-areas: ["pecatu", "bingin"]
-last_updated: "2026-11-21"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Pecatu: 10 Apartments, Suites, and Studios
 
 > **Short answer**
 >
 > Apartments for sale in Pecatu, Bali, range from Rp 4.07 bn to Rp 44.25 bn across 10 units in 4 projects. The median asking price is Rp 6.29 bn. Units under 100 m² cost Rp 4.07–7.35 bn. 4 suites are sold off-plan. The figures come from the Rise Real Bali snapshot of 21 November 2026.
 
-[Read the full guide](https://riserealbali.com/guides/pecatu-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/pecatu-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 21 November 2026. Main sample: 
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
 - [Bali Ocean View Apartments for Sale: Prices and Areas](bali-ocean-view-apartments-for-sale.md)
 - [Off-Plan Apartments for Sale in Bali: Prices](bali-off-plan-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

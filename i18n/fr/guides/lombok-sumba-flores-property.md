@@ -1,21 +1,10 @@
----
-title: "Investir hors de Bali : Lombok, Sumba, Flores et Nusa Penida pour les acheteurs"
-description: "Immobilier hors de Bali en 2026 : prix des terrains, aéroports et location à Lombok, aux Gili, à Nusa Penida, Labuan Bajo et Sumba. Droit et risque de sortie."
-canonical_url: "https://riserealbali.com/fr/guides/lombok-sumba-flores-property/"
-language: fr
-topics: ["Lombok", "Sumba", "Labuan Bajo", "Nusa Penida", "îles"]
-areas: ["sanur", "canggu", "uluwatu"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Au-delà de Bali : Lombok, Sumba, Flores et Nusa Penida pour acheter un bien
 
 > **En bref**
 >
 > Les îles autour de Bali échangent une entrée moins chère contre une sortie plus lente. Les terrains de plage du sud de Lombok se demandent de Rp 2,7 à 6,2 M le m², contre plus de Rp 10 M à Canggu. L'aéroport de Lombok a progressé de 16,6 % au premier semestre 2026 (Antara), mais les acheteurs se font rares au moment de revendre. Prévoyez de détenir de cinq à dix ans.
 
-[En savoir plus](https://riserealbali.com/fr/guides/lombok-sumba-flores-property/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/investir-lombok-sumba-flores/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ La vue y coûte moins cher que sur l'île de Bali : Rp 2,7 à 4,5 Md pour une
 ### Y a-t-il des vols internationaux à Sumba ?
 
 Pas en septembre 2026. Les aéroports de Tambolaka et de Waingapu n'assurent que des vols intérieurs, et l'allongement prévu de la piste de Tambolaka n'a pas de calendrier.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

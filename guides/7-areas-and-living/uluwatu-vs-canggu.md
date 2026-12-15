@@ -1,21 +1,10 @@
----
-title: "Uluwatu vs Canggu: Rent, Prices and Daily Life"
-description: "Uluwatu or Canggu? Compare what a villa earns per night, what it costs to buy and to rent, plus zoning and daily life, in rupiah with our base-case net yields."
-canonical_url: "https://riserealbali.com/guides/uluwatu-vs-canggu/"
-language: en
-topics: ["Uluwatu", "Canggu", "area comparison", "rental income", "where to live"]
-areas: ["uluwatu", "canggu"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu or Canggu: where should you buy, rent or live in Bali?
 
 > **Short answer**
 >
 > Choose Uluwatu for rental income and the ocean, and Canggu for resale and daily convenience. Over the 12 months to July 2026, Uluwatu averaged Rp 4.3 million a night at 46% occupancy, against Canggu's Rp 3.9 million at 37.5% (AirROI). Two-bedroom villas cost about the same: a median Rp 5.85 billion in Uluwatu and Rp 5.46 billion in Canggu.
 
-[Read the full guide](https://riserealbali.com/guides/uluwatu-vs-canggu/)
+Source: Rise Real Bali, https://riserealbali.com/guides/uluwatu-vs-canggu/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Nightly rates and occupancy are AirROI's averages for the 12 months to July 2026
 - [Canggu vs Pererenan: Prices, Rents and Who Each Suits](../1-area/canggu-vs-pererenan.md)
 - [Seminyak vs Canggu: Where to Live, Stay and Invest](seminyak-vs-canggu.md)
 - [Canggu Apartments and Studios for Sale: Prices](../5-market-data/canggu-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

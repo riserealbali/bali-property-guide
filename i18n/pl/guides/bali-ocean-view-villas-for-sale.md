@@ -1,21 +1,10 @@
----
-title: "Wille z widokiem na ocean na sprzedaż na Bali: ceny według okolicy"
-description: "Wille z widokiem na ocean na Bali · przedział cen Rp 3,23 mld – Rp 16,28 mld. Oferty · 27."
-canonical_url: "https://riserealbali.com/pl/guides/bali-ocean-view-villas-for-sale/"
-language: pl
-topics: ["Wille z widokiem na ocean na Bali"]
-areas: ["uluwatu", "ungasan", "nusa-dua", "sanur"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Wille z widokiem na ocean na sprzedaż na Bali: ceny według okolicy
 
 > **W skrócie**
 >
 > W katalogu jest 27 ofert sprzedaży w 17 projektach, od Rp 3,23 mld do Rp 16,28 mld. Dane pochodzą z Airtable według stanu na 3 grudnia 2026 r. Przedział pomaga wybrać lokale do oględzin przed porównaniem umów.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-ocean-view-villas-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wille-z-widokiem-na-ocean-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Tabela etapów pokazuje, które lokale oznaczono jako ukończone. Potwierdź dos
 ### Czy te ceny pomogą wycenić odsprzedaż?
 
 Przy odsprzedaży porównaj niedawne transakcje i uwzględnij stan nieruchomości, czas trwania umowy oraz lokalizację.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

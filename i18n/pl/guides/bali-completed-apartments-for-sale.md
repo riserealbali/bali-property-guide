@@ -1,21 +1,10 @@
----
-title: "Gotowe apartamenty na sprzedaż na Bali: ceny według okolicy"
-description: "Gotowe apartamenty na Bali · przedział cen Rp 1,41 mld – Rp 58,41 mld. Oferty · 66."
-canonical_url: "https://riserealbali.com/pl/guides/bali-completed-apartments-for-sale/"
-language: pl
-topics: ["Gotowe apartamenty na Bali"]
-areas: ["uluwatu", "ungasan", "canggu", "ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # Gotowe apartamenty na sprzedaż na Bali: ceny według okolicy
 
 > **W skrócie**
 >
 > W katalogu jest 66 ofert sprzedaży w 33 projektach, od Rp 1,41 mld do Rp 58,41 mld. Dane pochodzą z Airtable według stanu na 4 grudnia 2026 r. Przedział pomaga wybrać lokale do oględzin przed porównaniem umów.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-completed-apartments-for-sale/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/gotowe-apartamenty-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Ustal termin ze sprzedawcą i przed rezerwacją obejrzyj dokładnie ten lokal.
 ### Czy te ceny pomogą wycenić odsprzedaż?
 
 Przy odsprzedaży porównaj niedawne transakcje i uwzględnij stan nieruchomości, czas trwania umowy oraz lokalizację.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

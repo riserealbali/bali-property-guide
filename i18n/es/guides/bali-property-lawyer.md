@@ -1,21 +1,10 @@
----
-title: "Abogado inmobiliario en Bali: qué revisa y cuánto cobra"
-description: "Quién puede ser tu abogado inmobiliario en Bali, qué comprueba, cuánto cobra según las guías de 2026 (Rp 5–30 millones) y 15 preguntas antes de firmar."
-canonical_url: "https://riserealbali.com/es/guides/bali-property-lawyer/"
-language: es
-topics: ["abogado inmobiliario", "revisión legal", "advokat", "carta de encargo", "revisión del contrato"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # ¿Necesitas un abogado para comprar en Bali? Qué comprueba y cuánto cobra
 
 > **En resumen**
 >
 > Un abogado inmobiliario en Bali trabaja solo para ti: es un advokat, abogado indonesio con licencia, y comprueba la titularidad, la capacidad del vendedor, la zonificación, las licencias y el contrato. Un abogado extranjero no puede ejercer derecho indonesio (Ley 18/2003). Las guías de 2026 sitúan la revisión en Rp 5–30 millones. El notario, en cambio, debe ser neutral.
 
-[Leer más](https://riserealbali.com/es/guides/bali-property-lawyer/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/abogado-inmobiliario-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Dos guías de precios de 2026, con fecha, citan tarifas fijas de Rp 5–20 millo
 ### ¿Qué ley regula la compra de un inmueble en Bali?
 
 La legislación nacional indonesia se aplica en toda la isla. La Ley Agraria Básica (5/1960) fija los derechos sobre el suelo, el PP 24/1997 regula el registro y las escrituras ante PPAT, y el PP 16/2021 las licencias de obra. Las normas provinciales de Bali añaden la zonificación. Un abogado las lee junto con tu contrato.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Szkoły międzynarodowe na Bali: czesne, programy i listy oczekujących"
-description: "Czesne szkół międzynarodowych na Bali na 2026–27 w rupiach: Canggu Community School, Bali Island School, Green School, opłaty wpisowe, wizy i kolejki."
-canonical_url: "https://riserealbali.com/pl/guides/bali-international-schools/"
-language: pl
-topics: ["szkoły", "rodziny", "czesne", "wizy", "przeprowadzka"]
-areas: ["canggu", "umalas", "sanur", "ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # Szkoły międzynarodowe na Bali: ile naprawdę kosztuje rok i jak zdobyć miejsce
 
 > **W skrócie**
 >
 > Rok w szkole międzynarodowej na Bali kosztuje ok. Rp 53–329 mln w 2026–27, przed opłatami jednorazowymi. Canggu Community School liczy Rp 117–272 mln, Bali Island School Rp 54,6–301,7 mln plus roczna opłata kapitałowa, a Green School Rp 185–329 mln. Wniosek składa się 6–12 miesięcy wcześniej.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-international-schools/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/szkoly-miedzynarodowe-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Dzieci w wieku szkolnym zwykle mają wizę studencką E30A, obejmującą szkoł�
 ### Które rejony Bali są najbliżej szkół?
 
 W naszym katalogu mediana odległości do najbliższej szkoły lub przedszkola wyniosła 278 m w Seminyak, 695 m w Canggu i 769 m w Umalas. W Ungasan było to 1,3 km, a w Uluwatu 2,4 km.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

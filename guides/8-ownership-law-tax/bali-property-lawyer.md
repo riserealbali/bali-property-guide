@@ -1,21 +1,10 @@
----
-title: "Bali Property Lawyer: Role, Fees and How to Choose One"
-description: "Who can be your Bali property lawyer, what they check, what published 2026 fees run (Rp 5–30 million) and 15 questions to ask before you sign."
-canonical_url: "https://riserealbali.com/guides/bali-property-lawyer/"
-language: en
-topics: ["Property lawyer", "Legal due diligence", "Advocates", "Engagement letter", "Lease review"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Do you need a property lawyer in Bali? What they check and what they charge
 
 > **Short answer**
 >
 > No law makes you hire one, but a Bali property lawyer is the only professional in the deal who works for you alone. A licensed Indonesian advocate checks the title, the seller's authority, zoning, permits and the contract. Published 2026 price guides put a flat-fee review at Rp 5–30 million. The notary must stay neutral.
 
-[Read the full guide](https://riserealbali.com/guides/bali-property-lawyer/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-property-lawyer/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Statute texts come from Law 18/2003, Law 2/2014, PP 24/1997, Law 24/2009, Law 40
 - [Common Mistakes Buying Property in Bali (and Their Cost)](common-mistakes-buying-property-in-bali.md)
 - [Off-Plan vs Completed in Bali: Does the Stage Change the Price?](../5-market-data/bali-off-plan-vs-completed-prices-data.md)
 - [Bali Property Valuation: How to Value a Villa](../6-rental-yields/bali-property-valuation.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

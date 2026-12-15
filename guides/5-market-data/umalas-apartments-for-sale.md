@@ -1,21 +1,10 @@
----
-title: "Apartments for Sale in Umalas: Prices and Layouts"
-description: "Apartments for Sale in Umalas · asking range Rp 2.39 bn – Rp 11.05 bn. Listings · 6."
-canonical_url: "https://riserealbali.com/guides/umalas-apartments-for-sale/"
-language: en
-topics: ["Apartments for Sale in Umalas"]
-areas: ["umalas"]
-last_updated: "2026-12-03"
-author: "Dmitrii Rogov"
----
-
 # Apartments for Sale in Umalas: Prices and Layouts
 
 > **Short answer**
 >
 > Our catalog has 6 listings in 2 projects marked for sale, with asking prices of Rp 2.39 bn to Rp 11.05 bn. The figures come from the December 3, 2026 Airtable snapshot. Use the range to shortlist units before comparing the terms of a specific contract.
 
-[Read the full guide](https://riserealbali.com/guides/umalas-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/umalas-apartments-for-sale/
 
 ## Key figures
 
@@ -73,3 +62,5 @@ Source: Rise Real Bali, Airtable Units, snapshot December 3, 2026. Filter: apart
 - [Two-Bedroom Units in Bali: Price per m² and Areas](bali-2-bedroom-apartments-for-sale.md)
 - [Three-bedroom apartments for sale in Bali: asking prices and sizes](bali-3-bedroom-apartments-for-sale.md)
 - [Bali Apartments for Sale: Prices, Areas and How to Buy](bali-apartments-for-sale-prices.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

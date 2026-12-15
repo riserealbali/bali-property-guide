@@ -1,21 +1,10 @@
----
-title: "Odbiór willi na Bali: co sprawdzić przed podpisem"
-description: "Lista kontrolna odbioru willi na Bali: siedem obszarów do sprawdzenia, kto odpowiada za wady, jakie dokumenty odebrać i jak podpisać protokół warunkowy."
-canonical_url: "https://riserealbali.com/pl/guides/villa-handover-checklist-bali/"
-language: pl
-topics: ["Odbiór willi", "Lista usterek", "Odpowiedzialność za wady", "SLF", "Inspekcja"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # Odbiór willi na Bali: lista usterek do obejścia, zanim podpiszesz protokół
 
 > **W skrócie**
 >
 > Lista odbioru willi obejmuje siedem obszarów: basen, instalację elektryczną, wodę, klimatyzację, dach ze stolarką, odwodnienie i pakiet mebli. Obejdź je przed podpisaniem protokołu i każdą usterkę zapisz. Ustawa 2/2017 utrzymuje odpowiedzialność wykonawcy za awarię konstrukcji do 10 lat po odbiorze końcowym, ale drobne wady najłatwiej zgłosić podczas odbioru.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/villa-handover-checklist-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/odbior-willi-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zacznij od basenu i filtracji, instalacji elektrycznej, ciśnienia wody i ciepł
 ### Czy mogę odmówić odbioru willi, jeśli ma usterki?
 
 Rozstrzyga umowa. Wiele umów przedwstępnych ustala termin odbioru i tryb zgłaszania usterek, a willa z otwartymi wadami nie osiągnęła faktycznego ukończenia. Zamiast odmawiać wprost, podpisz protokół warunkowy z listą wszystkich otwartych pozycji i datami oraz powiąż ostatnią płatność z SLF.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

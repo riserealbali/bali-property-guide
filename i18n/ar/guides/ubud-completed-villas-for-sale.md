@@ -1,21 +1,10 @@
----
-title: "فلل جاهزة للسكن في أوبود: الأسعار والمخططات"
-description: "فلل جاهزة للسكن في أوبود · نطاق الأسعار 2.66 مليار روبية – 31.86 مليار روبية. العروض · 29."
-canonical_url: "https://riserealbali.com/ar/guides/ubud-completed-villas-for-sale/"
-language: ar
-topics: ["فلل جاهزة للسكن في أوبود"]
-areas: ["ubud"]
-last_updated: "2026-12-04"
-author: "Dmitrii Rogov"
----
-
 # فلل جاهزة للسكن في أوبود: الأسعار والمخططات
 
 > **باختصار**
 >
 > يضم الكتالوج 29 عرضاً للبيع في 24 مشاريع، من 2.66 مليار روبية إلى 31.86 مليار روبية. الأرقام من لقطة Airtable في 4 ديسمبر 2026. يساعدك النطاق على اختيار وحدات للمعاينة قبل المقارنة بين العقود.
 
-[المزيد](https://riserealbali.com/ar/guides/ubud-completed-villas-for-sale/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/ubud-completed-villas-for-sale/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل تُستخدم هذه الأسعار لتقييم إعادة البيع؟
 
 لتقييم إعادة البيع، قارن الصفقات الحديثة مع مراعاة حالة العقار ومدة العقد والموقع.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

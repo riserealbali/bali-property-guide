@@ -1,21 +1,10 @@
----
-title: "Jubilarse en Bali: visado, presupuesto y dónde vivir"
-description: "Jubilarse en Bali: reglas de los permisos E33F y E33E, presupuesto mensual en rupias, sanidad, impuestos y qué puede comprar un jubilado. Datos de 2026."
-canonical_url: "https://riserealbali.com/es/guides/retire-in-bali/"
-language: es
-topics: ["Jubilación", "Visado de jubilado", "E33E", "E33F", "Coste de vida"]
-areas: ["sanur", "ubud", "nusa-dua"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Cómo jubilarse en Bali: el permiso, el presupuesto mensual y qué puedes comprar
 
 > **En resumen**
 >
 > Para jubilarte en Bali necesitas un permiso de estancia para jubilados, desde los 55 años. El E33F, de un año, se tramita con un patrocinador. El E33E, de hasta cinco años, no lo exige, pero pide unos Rp 895 millones en un banco estatal. Una pareja necesita unos Rp 11,8 millones al mes sin contar el alquiler (cálculo nuestro).
 
-[Leer más](https://riserealbali.com/es/guides/retire-in-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/jubilarse-en-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ No. Los dos permisos prohíben el trabajo asalariado para empleadores locales y 
 ### ¿Es más barato jubilarse en Bali que en casa?
 
 En el día a día, a menudo sí. Una persona sola gasta cerca de Rp 5,2 millones al mes sin alquiler, y una visita al médico de cabecera privado cuesta Rp 350.000 en BIMC. El seguro reduce la diferencia, porque la cobertura internacional para edades avanzadas se fija por edad y antecedentes. Pide primero un presupuesto y compara después el total mensual completo.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

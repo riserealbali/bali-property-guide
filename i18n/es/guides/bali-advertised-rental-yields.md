@@ -1,21 +1,10 @@
----
-title: "Rentabilidad de la obra nueva en Bali: lo que anuncian 57 proyectos"
-description: "La obra nueva en Bali anuncia una rentabilidad mediana del 14%; solo 15 de 176 la dan neta. Ocupación por zona y lo que queda al propietario. Rise Real Bali."
-canonical_url: "https://riserealbali.com/es/guides/bali-advertised-rental-yields/"
-language: es
-topics: ["rentabilidad por alquiler", "estudio", "ocupación", "alquiler vacacional", "obra nueva"]
-areas: ["canggu", "uluwatu", "pererenan", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Qué rentabilidad por alquiler anuncia la obra nueva en Bali y cuánto queda neto
 
 > **En resumen**
 >
 > La rentabilidad por alquiler mediana que anuncia la obra nueva en Bali es del 14% anual. El dato cubre 176 tipologías de 57 proyectos de la base de Rise Real Bali, a 9 de octubre de 2026. En 80 casos se indica antes de gastos, en 81 no se aclara la base y solo 15 dicen neta. El propietario conserva alrededor del 60% de los ingresos tras gestión, mantenimiento e impuestos. Así, un 14% bruto equivale a cerca de un 8,4% neto.
 
-[Leer más](https://riserealbali.com/es/guides/bali-advertised-rental-yields/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/rentabilidad-alquiler-obra-nueva-bali/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Multiplique por 0,6 aproximadamente: gestión 18%, mantenimiento 12% e impuestos
 ### ¿Qué impuestos paga el propietario de una villa en Bali?
 
 Nuestro modelo usa un 10% de los ingresos. Un no residente puede tener un 20% sobre los ingresos brutos según PPh 26. Un asesor fiscal determina cuál se aplica.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

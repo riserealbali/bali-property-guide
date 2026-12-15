@@ -1,21 +1,10 @@
----
-title: "Bali Villa Construction Materials: Frames, Walls, Roofs"
-description: "What Bali villas are built from: concrete frames, brick, batako or hebel walls, roofs, teak vs merbau and bamboo, with dated prices and what to ask."
-canonical_url: "https://riserealbali.com/guides/bali-villa-construction-materials/"
-language: en
-topics: ["construction", "materials", "teak", "bamboo", "building quality"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # What Bali villas are built from: concrete, blockwork, teak and bamboo, and what each costs
 
 > **Short answer**
 >
 > Most Bali villas stand on a cast-in-place reinforced concrete frame designed to the SNI 1726:2019 earthquake standard, with blockwork walls and a metal or concrete roof. Teak, merbau and bamboo go into joinery, ceilings and pavilions. A 50 kg bag of cement cost Rp 63,000–70,000 in March 2026 (Medcom), and BPS recorded a 9.52% rise in construction material prices over the twelve months to August.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-construction-materials/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-construction-materials/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Materials by building part describe practice in the villas we review. No registe
 - [Bali Villa ROI: Where the Return Actually Comes From](bali-villa-roi.md)
 - [Large Villa in Bali: 6–8 Bedrooms, Prices and Costs](large-villa-bali.md)
 - [Bali Off-Plan Handover Dates by Area](../5-market-data/bali-handover-dates-by-area.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

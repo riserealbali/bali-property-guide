@@ -1,21 +1,10 @@
----
-title: "ROI willi na Bali: skąd naprawdę bierze się zwrot"
-description: "ROI willi na Bali w 10 lat: czynsz, wzrost cen, ubytek leasehold i koszty wyjścia dla willi za Rp 4 mld oraz ile ją trzymać. IRR w rupiach."
-canonical_url: "https://riserealbali.com/pl/guides/bali-villa-roi/"
-language: pl
-topics: ["ROI", "IRR", "leasehold", "model 10-letni", "okres trzymania"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # ROI willi na Bali w dziesięć lat: czynsz, wzrost ceny, ubytek leasehold i wyjście
 
 > **W skrócie**
 >
 > Willa na leasehold za Rp 4 mld oddaje w dziesięć lat około 1,5 raza wyłożone Rp 4,4 mld, a IRR wynosi około 5,2% (nasz model). Czynsz dokłada Rp 3,36 mld, ale jedna trzecia leasehold wygasa i zabiera Rp 1,33 mld. Wzrost cen o 2,5% rocznie odzyskuje Rp 0,75 mld.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-villa-roi/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/roi-willi-na-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zaplanuj dziesięć lat. Po trzech latach nasz model daje IRR około 0,5%, bo ko
 ### Czy nieruchomość na Bali daje więcej niż indonezyjskie obligacje?
 
 W wariancie bazowym nie. 10-letnie obligacje skarbowe dawały 7,29% w dniu 30 lipca 2026 r., a willa bazowa ma IRR 5,2%. Dorówna im dopiero przy wzroście cen około 6% rocznie i obłożeniu 60% albo około 4% rocznie przy obłożeniu 70%.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

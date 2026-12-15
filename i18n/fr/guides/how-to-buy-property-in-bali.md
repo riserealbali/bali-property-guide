@@ -1,21 +1,10 @@
----
-title: "Comment acheter à Bali : les étapes, y compris à distance"
-description: "Acheter à Bali en tant qu’étranger : choisir entre leasehold, Hak Pakai, PT PMA, verser 10 % d’acompte chez le notaire, conclure à distance avec l’apostille."
-canonical_url: "https://riserealbali.com/fr/guides/how-to-buy-property-in-bali/"
-language: fr
-topics: ["processus d'achat", "leasehold", "Hak Pakai", "apostille", "notaire"]
-areas: ["uluwatu", "kedungu", "virgin-beach"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Comment acheter un bien immobilier à Bali, étape par étape, y compris depuis l'étranger
 
 > **En bref**
 >
 > Un étranger achète un bien à Bali par l'une de trois structures juridiques : leasehold, Hak Pakai ou société PT PMA. L'enchaînement : choisir la structure, réserver par un acompte détenu par le notaire, faire les vérifications préalables, signer devant un notaire ou un PPAT, puis recevoir les clés. Une transaction propre se conclut en quatre à huit semaines, selon le guide 2026 d'Excel Bali.
 
-[En savoir plus](https://riserealbali.com/fr/guides/how-to-buy-property-in-bali/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/comment-acheter-un-bien-a-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Cela dépend de la structure. Quand un titre foncier change de mains, vous payez
 ### Où verser l'acompte ?
 
 Chez le notaire qui conduit la transaction, sur le compte indiqué dans le protocole d'accord (MOU) signé. Si les vérifications font apparaître un problème, l'acompte déposé chez le notaire est toujours là.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

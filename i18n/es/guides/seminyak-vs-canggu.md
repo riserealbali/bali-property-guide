@@ -1,21 +1,10 @@
----
-title: "Seminyak o Canggu: dónde vivir, alojarte e invertir"
-description: "Seminyak o Canggu: tarifas por noche, precios de villas, años de leasehold, alquiler a largo plazo, playa, tráfico y colegios, comparados en rupias."
-canonical_url: "https://riserealbali.com/es/guides/seminyak-vs-canggu/"
-language: es
-topics: ["Seminyak", "Canggu", "Seminyak o Canggu", "ingresos por alquiler", "alquiler a largo plazo"]
-areas: ["seminyak", "canggu", "umalas", "berawa"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # ¿Seminyak o Canggu? Qué zona de Bali encaja con tu estancia, tu casa y tu dinero
 
 > **En resumen**
 >
 > Seminyak encaja si quieres una zona ya hecha, poco trayecto al aeropuerto y la tarifa por noche más alta de la isla, Rp 4,92 millones. Canggu, si buscas surf, cafés y el mercado de reventa más amplio. Con datos de AirROI hasta julio de 2026, un anuncio de Seminyak factura de media Rp 514 millones al año, y uno de Canggu, Rp 376 millones.
 
-[Leer más](https://riserealbali.com/es/guides/seminyak-vs-canggu/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/seminyak-o-canggu/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Sí, si el leasehold es lo bastante largo. Seminyak tiene la tarifa por noche m�
 ### ¿Qué playa es mejor, la de Seminyak o la de Canggu?
 
 Batu Bolong, en Canggu, es mejor para aprender a surfear; Seminyak gana en atardeceres y beach clubs. En las dos hay corrientes fuertes, así que báñate entre las banderas, donde vigilan los socorristas. Ninguna sirve para niños pequeños que necesiten agua tranquila.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

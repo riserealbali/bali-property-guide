@@ -1,21 +1,10 @@
----
-title: "Bali Land Price Growth by Area: Three- to Ten-Year Series"
-description: "Bali land price growth by area: 2014–2025 series for Ubud, Canggu, Uluwatu and Kedungu. Why estimates differ and what Bank Indonesia's IHPR measures."
-canonical_url: "https://riserealbali.com/guides/bali-land-price-growth-by-area/"
-language: en
-topics: ["Bali land prices", "land price growth", "research", "Canggu", "Uluwatu"]
-areas: ["canggu", "uluwatu", "ubud", "kedungu"]
-last_updated: "2026-10-27"
-author: "Dmitrii Rogov"
----
-
 # Bali Land Price Growth by Area: What Three- to Ten-Year Series Show
 
 > **Short answer**
 >
 > Indo-Terra puts land price growth in premium areas at 200–400% for 2014–2024, in a January 2026 review. Magnum Estate estimates 15–30% growth across Bali over two years, May 2026. Canggu's median listing price added 1.1% in one quarter, according to COCO in March 2026. The samples cover different periods and measure asking prices, so their percentages are not directly comparable.
 
-[Read the full guide](https://riserealbali.com/guides/bali-land-price-growth-by-area/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-land-price-growth-by-area/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Sources are limited to the series in section 2 of the supplied dataset and Bank 
 - [Bali Ocean View Property: What the View Adds to Price](bali-ocean-view-property-price-data.md)
 - [Bali Villa Strategy by Goal: Live, Rent Out or Preserve Capital](bali-villa-strategy-by-goal.md)
 - [Bali Villa Rental Yield by Area: Gross vs Net](../4-owning/bali-villa-rental-yield.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

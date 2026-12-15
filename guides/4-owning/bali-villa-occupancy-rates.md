@@ -1,21 +1,10 @@
----
-title: "Bali Villa Occupancy Rates and Seasonality"
-description: "Bali villa occupancy: 36% for the average listing, 60–75% for a managed villa, hotel occupancy by month and what the rainy season does to income."
-canonical_url: "https://riserealbali.com/guides/bali-villa-occupancy-rates/"
-language: en
-topics: ["occupancy", "seasonality", "rainy season", "high season", "Nyepi"]
-areas: ["uluwatu", "pererenan", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Bali villa occupancy rates and seasonality
 
 > **Short answer**
 >
 > The average short-term rental in Bali filled 36% of nights over the 12 months to September 2026 (AirROI), and main villa areas ran at 36–46%. Star hotels swung from 46.6% in March 2025 to 69.5% that August (BPS Bali). Well-managed villas reach 60–75% a year. February and March are the weakest months.
 
-[Read the full guide](https://riserealbali.com/guides/bali-villa-occupancy-rates/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-villa-occupancy-rates/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Listing occupancy comes from AirROI's trailing 12-month data, checked in Septemb
 - [Bali Villa Running Costs: Utilities, Pool, Staff and Upkeep](bali-villa-running-costs.md)
 - [Selling a Villa in Bali: Tax, Commission and Time on Market](selling-a-villa-in-bali.md)
 - [Four or Five Bedrooms: What a Family Home Costs](../5-market-data/bali-4-bedroom-villa-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

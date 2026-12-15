@@ -1,21 +1,10 @@
----
-title: "Bali Land Size per Villa: 1–4 Bedrooms and a Pool"
-description: "Catalog medians for one to five-plus bedrooms, KDB and KDH rules, a 120 m² footprint example, and a Canggu leasehold budget for five ares."
-canonical_url: "https://riserealbali.com/guides/bali-land-size-per-villa/"
-language: en
-topics: ["villa plot size", "Bali land", "are", "KDB", "private pool"]
-areas: []
-last_updated: "2026-10-28"
-author: "Dmitrii Rogov"
----
-
 # How Many Ares for a Bali Villa with 1–4 Bedrooms and a Pool?
 
 > **Short answer**
 >
 > Rise Real Bali's catalog snapshot on 24 October 2026 puts median plots at 100 m² for one bedroom, 140 m² for two, 248 m² for three, and 420 m² for four bedrooms. That equals 1, 1.4, 2.48, and 4.2 ares. Private pools are not universal in any bedroom group, so a new villa brief should allow separately for the pool, terrace, and parking.
 
-[Read the full guide](https://riserealbali.com/guides/bali-land-size-per-villa/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-land-size-per-villa/
 
 ## Key figures
 
@@ -81,3 +70,5 @@ The analysis uses the Rise Real Bali catalog, Badung RTRW 2025–2045, tarubali,
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](bali-3-bedroom-villa-prices-data.md)
 - [Four or Five Bedrooms: What a Family Home Costs](bali-4-bedroom-villa-prices-data.md)
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

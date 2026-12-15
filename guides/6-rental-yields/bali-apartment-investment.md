@@ -1,21 +1,10 @@
----
-title: "Bali Apartment Investment: Ownership, Yield, Exit"
-description: "Bali apartments for sale: strata title or leasehold, the Rp 2 bn floor for foreigners, studio vs one-bedroom yield, service charges and resale."
-canonical_url: "https://riserealbali.com/guides/bali-apartment-investment/"
-language: en
-topics: ["apartment investment", "strata title", "leasehold", "studio vs one-bedroom", "service charge"]
-areas: ["canggu", "seseh", "ungasan", "nusa-dua"]
-last_updated: "2026-10-05"
-author: "Dmitrii Rogov"
----
-
 # Bali apartments for sale: what you own, what they earn and how you exit
 
 > **Short answer**
 >
 > Bali apartment investment starts at about half the price of a villa: a median Rp 2.51 bn against Rp 5.46 bn in our catalog, October 2026. Nearly every unit is leasehold, and a foreigner's strata title starts at Rp 2 bn. Our model puts a managed studio at 5–9% net a year, depending on occupancy.
 
-[Read the full guide](https://riserealbali.com/guides/bali-apartment-investment/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-apartment-investment/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Catalog figures are medians of published listings on October 5, 2026, converted 
 - [Boutique Hotel Investment in Bali: Cost and Licensing](boutique-hotel-investment-bali.md)
 - [Long Term Rental in Bali: What Owners Earn and Keep](bali-long-term-rental-investment.md)
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](../5-market-data/bali-apartment-vs-villa-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

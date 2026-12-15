@@ -1,21 +1,10 @@
----
-title: "Matériaux de construction d'une villa à Bali : structure, murs, toiture"
-description: "De quoi sont faites les villas de Bali : ossature béton, murs en brique, batako ou hebel, toitures, teck ou merbau, bambou, prix datés, questions à poser."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-construction-materials/"
-language: fr
-topics: ["construction", "matériaux", "teck", "bambou", "qualité de construction"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # De quoi sont faites les villas de Bali : béton, parpaings, teck et bambou, et ce que coûte chaque matériau
 
 > **En bref**
 >
 > La plupart des villas de Bali reposent sur une ossature en béton armé coulé sur place, calculée selon la norme parasismique SNI 1726:2019, avec des murs en blocs et une toiture en métal ou en béton. Le teck, le merbau et le bambou servent aux menuiseries, aux plafonds et aux pavillons. Un sac de ciment de 50 kg coûtait de Rp 63 000 à 70 000 en mars 2026 (Medcom), et le BPS a relevé une hausse de 9,52 % des prix des matériaux de construction sur les douze mois jusqu'en août.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-construction-materials/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/materiaux-construction-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Dans un projet d'école à Denpasar en 2026, le batako a coûté Rp 402 M, la 
 ### Comment protéger une villa de Bali des termites ?
 
 Traitez le sol sous la dalle, utilisez du bois traité, rendez les pièces d'eau étanches et éloignez l'eau des murs. Le test du BRIN sur 45 bois indonésiens a montré que peu résistent fortement aux deux types de termites. Ne vous fiez pas à l'essence seule.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

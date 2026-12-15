@@ -1,21 +1,10 @@
----
-title: "Retire in Bali: Visa, Budget and Where to Live"
-description: "Retiring in Bali: E33F and E33E permit rules, a monthly budget in rupiah, healthcare, tax and what retirees can own. Thresholds checked in 2026."
-canonical_url: "https://riserealbali.com/guides/retire-in-bali/"
-language: en
-topics: ["Retirement", "Retirement visa", "E33E", "E33F", "Cost of living"]
-areas: ["sanur", "ubud", "nusa-dua"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # How to retire in Bali: the permit, the monthly budget and what you can own
 
 > **Short answer**
 >
 > To retire in Bali, you need a retirement stay permit, open from age 55. The one-year E33F runs through a sponsor. The five-year E33E needs no sponsor but asks for about Rp 895 million in a state bank. Couples need about Rp 11.8 million monthly before rent (our count).
 
-[Read the full guide](https://riserealbali.com/guides/retire-in-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/retire-in-bali/
 
 ## Key figures
 
@@ -81,3 +70,5 @@ Permit thresholds come from the Directorate General of Immigration cards for the
 - [Sanur Property for Sale: Prices, Rents and Who Should Buy](sanur-property.md)
 - [Healthcare and Insurance in Bali for Expats](healthcare-and-insurance-in-bali.md)
 - [Living in Bali: The Pros and Cons Owners Don't Hear From Brochures](living-in-bali-pros-and-cons.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

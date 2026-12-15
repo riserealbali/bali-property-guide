@@ -1,21 +1,10 @@
----
-title: "Off-Plan vs Completed in Bali: Does the Stage Change the Price?"
-description: "Does off-plan cost less in Bali? 912 unit types by stage: completed villas Rp 42.1 mn per m², off-plan Rp 41.2 mn. Leases, yields."
-canonical_url: "https://riserealbali.com/guides/bali-off-plan-vs-completed-prices-data/"
-language: en
-topics: ["Bali property prices", "research", "off-plan", "new builds", "construction stage"]
-areas: ["canggu", "uluwatu", "ubud"]
-last_updated: "2026-10-20"
-author: "Dmitrii Rogov"
----
-
 # Off-Plan vs Completed Property in Bali: Prices by Construction Stage for 912 Unit Types
 
 > **Short answer**
 >
 > A completed villa in Bali lists at almost the same rate per m² as an off-plan one: Rp 42.1 mn against Rp 41.2 mn. Completed apartments are 15% cheaper per m² than off-plan ones. Based on 912 unit types, Rise Real Bali database, 20 October 2026. Completed villas carry shorter leases: 25.4 years against 30.
 
-[Read the full guide](https://riserealbali.com/guides/bali-off-plan-vs-completed-prices-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-off-plan-vs-completed-prices-data/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Off-Plan Apartments for Sale in Bali: Prices](bali-off-plan-apartments-for-sale.md)
 - [Bali Townhouse and Penthouse Prices in Data](bali-townhouse-penthouse-prices-data.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

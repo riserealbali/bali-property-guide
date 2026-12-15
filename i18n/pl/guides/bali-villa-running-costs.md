@@ -1,21 +1,10 @@
----
-title: "Koszty utrzymania willi na Bali: prąd, basen, personel"
-description: "Ile kosztuje utrzymanie willi na Bali: taryfy za prąd i wodę, pensje personelu, serwis basenu, walka z pleśnią i naprawy w trzecim–piątym roku."
-canonical_url: "https://riserealbali.com/pl/guides/bali-villa-running-costs/"
-language: pl
-topics: ["koszty utrzymania", "prąd", "woda", "personel", "pleśń"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Koszty utrzymania willi na Bali: media, basen, personel i konserwacja
 
 > **W skrócie**
 >
 > Utrzymanie willi z basenem i jedną do trzech sypialni na Bali kosztuje ok. Rp 10,5–18,2 mln miesięcznie przed opłatą za zarządzanie (Alpha Partner Bali, maj 2026). Personel to największa pozycja. Prąd kosztuje Rp 1 699,53 za kWh przy przyłączu od 3500 VA (PLN, trzeci kwartał 2026).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-villa-running-costs/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/koszty-utrzymania-willi-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Utrzymuj wilgotność wewnątrz poniżej 60% dzięki wentylacji, klimatyzacji al
 ### Ile kosztuje personel willi na Bali?
 
 Ogrodnik lub technik basenowy zarabia Rp 3–4 mln miesięcznie, nocny stróż Rp 3,1–4 mln, a menedżer willi Rp 8–12 mln. Do tego dochodzi premia THR w wysokości jednej pensji rocznie i ok. 10–11,7% na ubezpieczenie BPJS.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

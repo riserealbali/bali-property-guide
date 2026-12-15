@@ -1,21 +1,10 @@
----
-title: "Bali New-Build Yields: What 57 Projects Advertise"
-description: "Bali new builds advertise a median 14% yield; only 15 of 176 say net. Market occupancy by area and what an owner keeps. Rise Real Bali research."
-canonical_url: "https://riserealbali.com/guides/bali-advertised-rental-yields/"
-language: en
-topics: ["rental yield", "research", "occupancy", "short-term rental", "new builds"]
-areas: ["canggu", "uluwatu", "pererenan", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # What Rental Yields Do Bali New Builds Advertise, and What Is Left Net
 
 > **Short answer**
 >
 > The median rental yield advertised by Bali new builds is 14% a year, across 176 unit types in 57 projects in the Rise Real Bali database as of 9 October 2026. In 80 cases it is stated before costs, in 81 the basis is not given, and only 15 say net. Owners keep about 60% of revenue after management, upkeep and tax, so 14% gross is roughly 8.4% net.
 
-[Read the full guide](https://riserealbali.com/guides/bali-advertised-rental-yields/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-advertised-rental-yields/
 
 ## Key figures
 
@@ -78,3 +67,5 @@ Advertised yields from developer materials in the Rise Real Bali project databas
 - [Long Term Rental in Bali: What Owners Earn and Keep](../6-rental-yields/bali-long-term-rental-investment.md)
 - [Bali Villa for Rental Income: What to Buy and What Developers Claim](bali-villa-for-rental-income.md)
 - [Bali New-Build Prices: Data From 395 Projects](bali-new-build-prices-2026.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

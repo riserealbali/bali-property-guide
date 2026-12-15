@@ -1,21 +1,10 @@
----
-title: "Uluwatu vs Ungasan: Comparing Completed Homes for Sale"
-description: "Compare current asking prices in Uluwatu / Ungasan. Find the layouts and stages worth checking before a viewing. Rp 2.19 bn – Rp 12.56 bn."
-canonical_url: "https://riserealbali.com/guides/uluwatu-vs-ungasan-ready-villas/"
-language: en
-topics: ["Uluwatu / Ungasan"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu vs Ungasan: Comparing Completed Homes for Sale
 
 > **Short answer**
 >
 > December 10 snapshot. Asking prices in this sample range from Rp 2.19 bn – Rp 12.56 bn. The Rise Real Bali catalog snapshot for Uluwatu / Ungasan contains 26 priced listings across 18 listed developments. Where sizes are recorded, floor areas run from 50 to 284 m². The tables show the asking prices by layout and construction stage so you can select comparable units before arranging a viewing.
 
-[Read the full guide](https://riserealbali.com/guides/uluwatu-vs-ungasan-ready-villas/)
+Source: Rise Real Bali, https://riserealbali.com/guides/uluwatu-vs-ungasan-ready-villas/
 
 ## Key figures
 
@@ -72,3 +61,5 @@ Rise Real Bali Airtable Units snapshot, December 10, 2026. Includes listings mar
 - [Uluwatu Villas for Sale: Prices, Views and Build Stages](uluwatu-villas-for-sale.md)
 - [Ungasan Villas for Sale: Prices, Bedrooms and Lease Terms](ungasan-villas-for-sale.md)
 - [1-Bedroom Villas for Sale in Bali: Prices by Area](bali-1-bedroom-villas-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

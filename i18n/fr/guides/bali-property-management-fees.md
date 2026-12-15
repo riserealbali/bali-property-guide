@@ -1,21 +1,10 @@
----
-title: "Gestion locative à Bali : frais de gestion et garanties de loyer"
-description: "À Bali, la gestion locative prélève 15 à 20 % des revenus, les exploitants de resorts environ 23 %. Clauses décisives du revenu, test d’une garantie de loyer."
-canonical_url: "https://riserealbali.com/fr/guides/bali-property-management-fees/"
-language: fr
-topics: ["gestion locative", "frais de gestion", "garantie de loyer", "PBJT", "impôt sur les revenus locatifs"]
-areas: ["nusa-dua", "ubud", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Frais de gestion locative à Bali et garanties de loyer : ce que le contrat doit prévoir
 
 > **En bref**
 >
 > À Bali, les gestionnaires de villas prélèvent 15 à 20 % des revenus sur le milieu de gamme, 20 à 25 % en entrée de gamme et 12 à 15 % pour les villas haut de gamme. Les exploitants de resorts prennent environ 23 %. Une fois déduits frais, entretien, vacance et impôt, le propriétaire garde environ 55 à 60 %. Les garanties de loyer versent un pourcentage fixe du prix pendant une durée déterminée, en général quelques années.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-property-management-fees/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/frais-gestion-locative-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Si vous êtes résident fiscal en Indonésie, un impôt libératoire de 10 % du
 ### Puis-je séjourner dans ma propre villa si elle est gérée ?
 
 Oui, dans la limite des nuits réservées au propriétaire dans le contrat. Les exploitants réservent souvent juillet, août et les semaines du Nouvel An aux clients payants : fixez vos dates avant de signer.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

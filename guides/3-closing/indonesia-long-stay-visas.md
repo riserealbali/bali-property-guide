@@ -1,21 +1,10 @@
----
-title: "KITAS and Long-Stay Visas in Indonesia for Property Owners"
-description: "Visa on arrival, D1, remote-worker, investor, Second Home and retirement permits compared, with fees in rupiah and what a KITAS opens up for owners."
-canonical_url: "https://riserealbali.com/guides/indonesia-long-stay-visas/"
-language: en
-topics: ["KITAS", "KITAP", "e-VOA", "Second Home visa", "E33G"]
-areas: ["ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # KITAS and long-stay visas in Indonesia: which one fits a Bali property owner
 
 > **Short answer**
 >
 > Most foreign owners who live in Bali hold a KITAS, a one- or two-year stay permit chosen by income source. Remote workers take the E33G with about Rp 1.07 bn a year of foreign income, and company investors take the E28A with Rp 10 bn in shares. Short visits use the Rp 500,000 visa on arrival.
 
-[Read the full guide](https://riserealbali.com/guides/indonesia-long-stay-visas/)
+Source: Rise Real Bali, https://riserealbali.com/guides/indonesia-long-stay-visas/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Visa on arrival terms follow the e-VOA section of evisa.imigrasi.go.id and the Y
 - [Long Term Rental in Bali: What Owners Earn and Keep](../6-rental-yields/bali-long-term-rental-investment.md)
 - [Bali Property Taxes for Foreigners: Buying, Owning, Selling](bali-property-taxes-for-foreigners.md)
 - [Notary and PPAT in Bali: What They Do and What They Charge](notary-ppat-bali.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

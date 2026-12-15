@@ -1,21 +1,10 @@
----
-title: "مشاريع فلل جديدة في بالي معروضة للبيع حسب المنطقة"
-description: "مشاريع فلل جديدة في بالي: 280 فيلا على الخارطة في 132 مشروعاً قبل التسليم، والوسيط 5.49 مليار روبية. المناطق ومراحل البناء وما يجب فحصه."
-canonical_url: "https://riserealbali.com/ar/guides/new-villa-developments-bali/"
-language: ar
-topics: ["مشاريع فلل جديدة في بالي", "فلل على الخارطة", "فلل", "أبحاث", "بناء جديد"]
-areas: ["uluwatu", "ubud", "nusa-dua", "canggu"]
-last_updated: "2026-11-18"
-author: "Dmitrii Rogov"
----
-
 # مشاريع فلل جديدة في بالي: 280 فيلا تُباع على الخارطة قبل التسليم
 
 > **باختصار**
 >
 > تعرض مشاريع الفلل الجديدة في بالي 280 فيلا في 132 مشروعاً، على الخارطة أو قيد الإنشاء. وسيط سعر الطلب 5.49 مليار روبية. تضم أولواتو وأوبود أكبر عدد من المشاريع الجديدة. الأرقام من لقطة بيانات Rise Real Bali بتاريخ 15 نوفمبر 2026.
 
-[المزيد](https://riserealbali.com/ar/guides/new-villa-developments-bali/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/new-villa-developments-bali/
 
 ## حقائق
 
@@ -49,3 +38,5 @@ author: "Dmitrii Rogov"
 ### هل يمكن للأجنبي الشراء على الخارطة في بالي؟
 
 نعم، بالإيجار الطويل أو عبر شركة PT PMA تحوز حق المساطحة HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Charges d'une villa à Bali : électricité, eau, piscine, personnel et entretien"
-description: "Ce que coûte une villa avec piscine à Bali : électricité, eau, salaires du personnel, entretien de la piscine, moisissures et réparations des années 3 à 5."
-canonical_url: "https://riserealbali.com/fr/guides/bali-villa-running-costs/"
-language: fr
-topics: ["charges d'exploitation", "électricité", "eau", "personnel", "moisissures"]
-areas: ["canggu", "ubud", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Charges d'une villa à Bali : électricité, eau, piscine, personnel et entretien
 
 > **En bref**
 >
 > Faire tourner une villa de une à trois chambres avec piscine à Bali coûte environ Rp 10,5 à 18,2 M par mois, hors frais de gestion (Alpha Partner Bali, mai 2026). Le personnel est le premier poste. L'électricité coûte Rp 1 699,53 le kWh pour les raccordements de 3 500 VA ou plus (PLN, troisième trimestre 2026).
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-villa-running-costs/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/charges-entretien-villa-bali/
 
 ## Chiffres clés
 
@@ -45,3 +34,5 @@ Gardez l'humidité intérieure sous 60 % avec la ventilation, la climatisation 
 ### Combien coûte le personnel d'une villa à Bali ?
 
 Un jardinier ou technicien piscine gagne Rp 3 à 4 M par mois, un gardien de nuit Rp 3,1 à 4 M et un responsable de villa Rp 8 à 12 M. Ajoutez une prime THR d'un mois de salaire par an et environ 10 à 11,7 % pour l'assurance BPJS.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

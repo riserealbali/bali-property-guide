@@ -1,21 +1,10 @@
----
-title: "NPWP and Tax Residency in Indonesia for Foreign Owners"
-description: "How a foreigner gets a free NPWP through Coretax, the 183-day residency test, and resident rates of 5–35% on worldwide income versus 20% for non-residents."
-canonical_url: "https://riserealbali.com/guides/npwp-tax-residency-indonesia/"
-language: en
-topics: ["NPWP", "tax residency", "Coretax", "183 days", "tax treaty"]
-areas: ["ubud", "sanur"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # NPWP and tax residency in Indonesia: what a foreign owner needs and when
 
 > **Short answer**
 >
 > An NPWP is Indonesia's 16-digit tax number. Foreigners with a KITAS or KITAP register free through the Coretax portal, usually within one to five working days. Spend more than 183 days here in any 12 months and you're a tax resident, which means you're taxed on worldwide income at 5–35%.
 
-[Read the full guide](https://riserealbali.com/guides/npwp-tax-residency-indonesia/)
+Source: Rise Real Bali, https://riserealbali.com/guides/npwp-tax-residency-indonesia/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ Registration steps and documents follow the tax office's Coretax rules (PER-7/PJ
 - [KITAS and Long-Stay Visas in Indonesia for Property Owners](indonesia-long-stay-visas.md)
 - [Can Foreigners Get a Mortgage in Bali? Financing Options That Exist](bali-mortgage-for-foreigners.md)
 - [Bali Property Taxes for Foreigners: Buying, Owning, Selling](bali-property-taxes-for-foreigners.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

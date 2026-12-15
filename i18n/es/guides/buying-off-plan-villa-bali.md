@@ -1,21 +1,10 @@
----
-title: "Comprar sobre plano en Bali: reserva, calendario de pagos y entrega"
-description: "Comprar sobre plano en Bali: señal frente a depósito, el calendario 30/30/40, qué dice el PP 12/2021 si cancelas, retrasos de obra y la lista para la entrega."
-canonical_url: "https://riserealbali.com/es/guides/buying-off-plan-villa-bali/"
-language: es
-topics: ["sobre plano", "calendario de pagos", "depósito de reserva", "entrega", "promotora"]
-areas: ["nyanyi", "kedungu", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Comprar sobre plano en Bali: reserva, calendario de pagos y entrega
 
 > **En resumen**
 >
 > Una compra sobre plano en Bali tiene cuatro pasos: reserva, revisión de documentos, contrato con pagos ligados al avance de obra y entrega con acta de inspección. El calendario más habitual es 30/30/40, casi siempre sin intereses. Cada pago debe ir unido a una fase que se vea en la obra, y el último, a la llegada del certificado de habitabilidad (SLF).
 
-[Leer más](https://riserealbali.com/es/guides/buying-off-plan-villa-bali/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/comprar-sobre-plano-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Lo que diga el contrato: penalización por día de retraso, derecho a suspender 
 ### ¿Es seguro comprar sobre plano en Bali si en España estoy acostumbrado al aval?
 
 En Indonesia no existe el aval obligatorio de las cantidades entregadas a cuenta que conoces de España. La seguridad sale de revisar los papeles del proyecto, pagar a la cuenta de empresa de la promotora y ligar cada pago a una fase de obra comprobable.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

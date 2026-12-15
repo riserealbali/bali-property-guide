@@ -1,21 +1,10 @@
----
-title: "Gestión de villas en Bali: comisiones y garantías de alquiler"
-description: "Gestión de villas en Bali: del 15 al 20 % de la facturación, cerca del 23 % un resort. Las cláusulas que deciden tu ingreso y cómo probar una garantía."
-canonical_url: "https://riserealbali.com/es/guides/bali-property-management-fees/"
-language: es
-topics: ["gestión de villas", "comisión de gestión", "garantía de alquiler", "PBJT", "impuesto sobre el alquiler"]
-areas: ["nusa-dua", "ubud", "canggu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Gestión de villas en Bali: comisiones, garantías de alquiler y lo que debe decir el contrato
 
 > **En resumen**
 >
 > La gestora se queda con el 15–20 % de lo que factura la villa en el segmento medio, con el 20–25 % en las económicas y con el 12–15 % en las de lujo. Los operadores de resort cobran cerca del 23 %. Tras comisión, mantenimiento, noches vacías e impuestos, al dueño le queda un 55–60 %. Una garantía de alquiler paga un porcentaje fijo del precio durante pocos años.
 
-[Leer más](https://riserealbali.com/es/guides/bali-property-management-fees/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/gestion-villas-bali/
 
 ## Datos
 
@@ -45,3 +34,5 @@ Si eres residente fiscal en Indonesia, un 10 % final del alquiler bruto (PP 34/2
 ### ¿Puedo alojarme en mi villa si está gestionada?
 
 Sí, dentro de las noches del dueño que fije el contrato. Las gestoras suelen reservar julio, agosto y las semanas de Año Nuevo para huéspedes que pagan, así que pacta tus fechas antes de firmar.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

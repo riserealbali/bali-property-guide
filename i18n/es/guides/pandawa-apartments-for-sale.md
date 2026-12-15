@@ -1,21 +1,10 @@
----
-title: "Apartamentos en venta cerca de Pandawa: precios, superficies y fase"
-description: "Compara los precios anunciados en Pandawa, los tipos de unidad y las fases antes de organizar la visita. Rp 1,75 mil millones – Rp 3,7 mil millones."
-canonical_url: "https://riserealbali.com/es/guides/pandawa-apartments-for-sale/"
-language: es
-topics: ["Pandawa"]
-areas: ["pandawa"]
-last_updated: "2026-12-09"
-author: "Dmitrii Rogov"
----
-
 # Apartamentos en venta cerca de Pandawa: precios, superficies y fase
 
 > **En resumen**
 >
 > El catálogo de Rise Real Bali para Pandawa recoge 8 ofertas con precio. La muestra reúne 3 proyectos. Entre las fichas con superficie indicada, los tamaños van de 32 a 70 m². Las tablas permiten cotejar precios y fases antes de elegir qué viviendas visitar.
 
-[Leer más](https://riserealbali.com/es/guides/pandawa-apartments-for-sale/)
+Fuente: Rise Real Bali, https://riserealbali.com/es/guias/apartamentos-en-venta-pandawa/
 
 ## Datos
 
@@ -49,3 +38,5 @@ Consulta las fichas del catálogo y pide el plano actualizado de la unidad que t
 ### ¿Cómo preparo el presupuesto para una visita?
 
 Separa la superficie interior de la terraza. Antes de fijar el presupuesto, solicita por escrito qué incluye el precio anunciado.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

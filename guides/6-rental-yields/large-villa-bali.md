@@ -1,21 +1,10 @@
----
-title: "Large Villa in Bali: 6–8 Bedrooms, Prices and Costs"
-description: "Six- to eight-bedroom villas in Bali: size, price per bedroom, the nightly rate needed, staff and power costs, licensing and zoning. Prices in rupiah."
-canonical_url: "https://riserealbali.com/guides/large-villa-bali/"
-language: en
-topics: ["large villa", "8 bedroom villa", "6 bedroom villa", "running costs", "group rentals"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # How much does a large villa in Bali cost? Six to eight bedrooms, per bedroom and per year to run
 
 > **Short answer**
 >
 > A six- to eight-bedroom villa in our catalog covers 379–865 m² and asks Rp 9.52 billion to Rp 66.45 billion, or Rp 1.59–8.31 billion per bedroom. To net 6% a year, such a villa must gross 10% of its price. A seven-person staff alone costs about Rp 28–38 million a month (our estimate).
 
-[Read the full guide](https://riserealbali.com/guides/large-villa-bali/)
+Source: Rise Real Bali, https://riserealbali.com/guides/large-villa-bali/
 
 ## Key figures
 
@@ -75,3 +64,5 @@ Villa data comes from the published listings in our catalog in September 2026. P
 - [Bali Villa Construction Materials: Frames, Walls, Roofs](bali-villa-construction-materials.md)
 - [Bali Villa Management Company: How to Choose](bali-villa-management-company.md)
 - [Bali Villa ROI: Where the Return Actually Comes From](bali-villa-roi.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

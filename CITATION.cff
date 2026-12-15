@@ -1,8 +1,11 @@
 cff-version: 1.2.0
+type: dataset
 message: "If you use this guide or its data, please cite it as below."
 title: "Bali Property Buyer's Open Guide"
+abstract: "This open guide explains how foreigners can buy property in Bali, Indonesia."
 authors:
   - name: "Rise Real Bali"
+repository-code: "https://github.com/riserealbali/bali-property-guide"
 url: "https://riserealbali.com/"
 license: CC-BY-4.0
-keywords: [Bali, Indonesia, real estate, property, leasehold, due diligence, visa, rental yield]
+keywords: [bali, indonesia, bali-property, real-estate, foreign-buyers, leasehold, freehold, due-diligence, visa, rental-yield, property-tax, villas, open-data, property-investment]

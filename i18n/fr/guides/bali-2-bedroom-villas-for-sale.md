@@ -1,21 +1,10 @@
----
-title: "Villas de deux chambres à vendre à Bali : que permet chaque budget"
-description: "Villa deux chambres à vendre à Bali : médiane Rp 5,00 Md sur 210 annonces. Ce que permet chaque budget, quartiers phares et stades de chantier."
-canonical_url: "https://riserealbali.com/fr/guides/bali-2-bedroom-villas-for-sale/"
-language: fr
-topics: ["villa deux chambres Bali", "villas à vendre", "villas", "étude", "prix"]
-areas: ["ubud", "uluwatu", "canggu", "ungasan"]
-last_updated: "2026-11-27"
-author: "Dmitrii Rogov"
----
-
 # Villas de deux chambres à vendre à Bali : 210 annonces par budget et quartier
 
 > **En bref**
 >
 > Une villa de deux chambres à vendre à Bali affiche un prix demandé médian de Rp 5,00 Md sur 210 annonces de 165 projets. La moitié centrale coûte Rp 4,01–6,16 Md. Ubud, Uluwatu et Canggu offrent le plus de choix. Les chiffres viennent de l'instantané Rise Real Bali du 15 novembre 2026.
 
-[En savoir plus](https://riserealbali.com/fr/guides/bali-2-bedroom-villas-for-sale/)
+Source : Rise Real Bali, https://riserealbali.com/fr/guides/villas-deux-chambres-bali/
 
 ## Chiffres clés
 
@@ -49,3 +38,5 @@ Les villas achevées affichent une médiane de Rp 4,94 Md, proche de la médiane
 ### Un étranger peut-il acheter une villa de deux chambres ?
 
 Oui, en leasehold ou via une société PT PMA titulaire d'un titre HGB.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

@@ -1,21 +1,10 @@
----
-title: "Willa na Bali na etapie budowy: rezerwacja, harmonogram wpłat, odbiór"
-description: "Zakup willi na Bali na etapie budowy: opłata rezerwacyjna, harmonogram 30/30/40, zasady PP 12/2021, klauzule opóźnienia i lista odbiorowa."
-canonical_url: "https://riserealbali.com/pl/guides/buying-off-plan-villa-bali/"
-language: pl
-topics: ["etap budowy", "harmonogram wpłat", "opłata rezerwacyjna", "odbiór", "deweloper"]
-areas: ["nyanyi", "kedungu", "uluwatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # Willa na Bali na etapie budowy: rezerwacja, wpłaty i odbiór kluczy
 
 > **W skrócie**
 >
 > Zakup na etapie budowy na Bali ma cztery kroki: rezerwację, sprawdzenie dokumentów, umowę z harmonogramem wpłat powiązanym z postępem budowy i odbiór na podstawie protokołu inspekcji. Najczęstszy harmonogram to 30/30/40, zwykle bez odsetek. Każdą wpłatę wiąż z widocznym etapem na budowie, a ostatnią zatrzymaj do chwili, gdy pojawi się pozwolenie na użytkowanie (SLF).
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/buying-off-plan-villa-bali/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/willa-na-etapie-budowy-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ To, co zapisano w umowie: odszkodowanie za każdy dzień zwłoki, prawo wstrzyma
 ### Czy cudzoziemiec dostanie kredyt hipoteczny na willę na Bali?
 
 Rzadko. Indonezyjskie banki pożyczają cudzoziemcom tylko w wąskich przypadkach, zwykle posiadaczom zezwolenia na pobyt z lokalnym dochodem. Dla kupujących z zagranicy rolę kredytu pełni harmonogram wpłat dewelopera.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

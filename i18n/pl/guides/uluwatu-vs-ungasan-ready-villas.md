@@ -1,21 +1,10 @@
----
-title: "Uluwatu czy Ungasan? Gdzie kupić ukończony dom"
-description: "Porównaj ceny ofertowe w Uluwatu / Ungasan, rodzaje lokali i etapy budowy przed oględzinami. Rp 2,19 mld – Rp 12,56 mld."
-canonical_url: "https://riserealbali.com/pl/guides/uluwatu-vs-ungasan-ready-villas/"
-language: pl
-topics: ["Uluwatu / Ungasan"]
-areas: []
-last_updated: "2026-12-10"
-author: "Dmitrii Rogov"
----
-
 # Uluwatu czy Ungasan? Gdzie kupić ukończony dom
 
 > **W skrócie**
 >
 > Zestawienie z 10 grudnia. Ceny ofertowe: Rp 2,19 mld – Rp 12,56 mld. W zestawieniu Rise Real Bali dla Uluwatu / Ungasan znalazło się 26 ofert z ceną. Liczba inwestycji wynosi 18. Metraż lokali z uzupełnionym polem wynosi od 50 do 284 m². Tabele ułatwiają porównanie cen, układów i postępu budowy przed wyborem lokalu do obejrzenia.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/uluwatu-vs-ungasan-ready-villas/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/uluwatu-ungasan-gotowy-dom/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Katalog nieruchomości. Zacznij od willi o podobnym metrażu w pobliskich okolic
 ### Jak ustalić budżet przed oględzinami?
 
 Porównaj powierzchnię domu i działki, liczbę sypialni oraz pisemny spis wyposażenia. Obejrzyj konkretny lokal, sprawdź urządzenia i zapytaj, kiedy dom może zostać przekazany bez lokatorów.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

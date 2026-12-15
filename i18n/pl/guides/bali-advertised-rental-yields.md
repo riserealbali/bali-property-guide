@@ -1,21 +1,10 @@
----
-title: "Rentowność na Bali: co deklaruje 57 nowych projektów"
-description: "Nowe inwestycje na Bali deklarują medianę 14% rentowności; tylko 15 ze 176 podaje netto. Obłożenie według rejonów i zysk właściciela. Badanie Rise Real Bali."
-canonical_url: "https://riserealbali.com/pl/guides/bali-advertised-rental-yields/"
-language: pl
-topics: ["rentowność najmu", "badanie", "obłożenie", "najem krótkoterminowy", "nowe inwestycje"]
-areas: ["canggu", "uluwatu", "pererenan", "ubud", "nusa-dua"]
-last_updated: "2026-10-09"
-author: "Dmitrii Rogov"
----
-
 # Jaką rentowność najmu deklarują nowe inwestycje na Bali i ile zostaje netto
 
 > **W skrócie**
 >
 > Mediana rentowności najmu deklarowanej przez nowe inwestycje na Bali to 14% rocznie. Dane obejmują 176 typów lokali w 57 projektach z bazy Rise Real Bali, stan na 9 października 2026. W 80 przypadkach to wartość przed kosztami, w 81 podstawa nie jest podana, a tylko 15 mówi o netto. Po zarządzaniu, utrzymaniu i podatku właścicielowi zostaje około 60% przychodu. 14% brutto to więc około 8,4% netto.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-advertised-rental-yields/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/deklarowana-rentownosc-najmu-bali/
 
 ## Fakty
 
@@ -49,3 +38,5 @@ Pomnóż przez około 0,6: zarządzanie 18%, utrzymanie 12% i podatek 10% zabier
 ### Jaki podatek płaci właściciel willi na Bali?
 
 Nasz model przyjmuje 10% przychodu. Nierezydent może podlegać stawce 20% od przychodu brutto na podstawie PPh 26. O tym, która zasada ma zastosowanie, decyduje doradca podatkowy.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

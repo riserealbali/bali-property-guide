@@ -1,21 +1,10 @@
----
-title: "Canggu Apartments and Studios for Sale: Prices"
-description: "Canggu apartments cost a median Rp 2.88 bn across 48 apartments, studios, and lofts. Prices by type, completed units, furniture, and lease terms."
-canonical_url: "https://riserealbali.com/guides/canggu-apartments-for-sale/"
-language: en
-topics: ["Canggu apartments for sale", "Canggu", "apartments", "studios", "research"]
-areas: ["canggu"]
-last_updated: "2026-11-08"
-author: "Dmitrii Rogov"
----
-
 # Canggu Apartments and Studios for Sale: 48 Units in Small Complexes
 
 > **Short answer**
 >
 > Apartments in Canggu have a median asking price of Rp 2.88 bn across 48 apartments, studios, and lofts in 22 projects. The figures come from the Rise Real Bali snapshot of 24 October 2026. The villa median in the area is Rp 6.20 bn. 18 of 48 units are completed.
 
-[Read the full guide](https://riserealbali.com/guides/canggu-apartments-for-sale/)
+Source: Rise Real Bali, https://riserealbali.com/guides/canggu-apartments-for-sale/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali, Airtable Units, snapshot 24 October 2026. Main sample: d
 - [Canggu Property Prices: Data From 60 Projects](canggu-property-prices-data.md)
 - [Canggu Villas for Sale: Prices, Bedrooms and Lease Terms](canggu-villas-for-sale.md)
 - [Nuanu Apartments for Sale: Studios, Penthouses, Lease Terms](nuanu-apartments-for-sale.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

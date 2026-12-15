@@ -1,21 +1,10 @@
----
-title: "الفحص القانوني لعقار في بالي: القائمة الكاملة قبل دفعة الحجز"
-description: "كيف تتحقق من شهادة أرض في بالي، وما يغطيه فحص مكتب الأراضي بقيمة 50,000 روبية، ولماذا لم يعد الـgirik كافياً، والقائمة الواجب مراجعتها قبل دفعة الحجز."
-canonical_url: "https://riserealbali.com/ar/guides/bali-property-due-diligence-checklist/"
-language: ar
-topics: ["الفحص القانوني", "شهادة الأرض", "girik", "PPAT", "الاحتيال"]
-areas: ["uluwatu", "pecatu"]
-last_updated: "2026-09-24"
-author: "Dmitrii Rogov"
----
-
 # الفحص القانوني لعقار في بالي: ماذا تتحقق منه قبل دفعة الحجز
 
 > **باختصار**
 >
 > يبدأ الفحص القانوني لعقار في بالي بشهادة الأرض. البحث المجاني في تطبيق Sentuh Tanahku التابع لهيئة الأراضي يُظهر نوع الحق ومساحة القطعة ومدته، والفحص الرسمي في مكتب الأراضي يكلّف 50,000 روبية بموجب PP 128/2015. أما الرهون والتصنيف العمراني والرخص فتحتاج فحوصاً منفصلة، كلها قبل دفعة الحجز.
 
-[المزيد](https://riserealbali.com/ar/guides/bali-property-due-diligence-checklist/)
+المصدر: Rise Real Bali, https://riserealbali.com/ar/guides/bali-property-due-diligence-checklist/
 
 ## حقائق
 
@@ -45,3 +34,5 @@ author: "Dmitrii Rogov"
 ### متى يجب إجراء الفحص القانوني؟
 
 قبل دفعة الحجز، حين لا يزال بإمكانك الانسحاب بلا تكلفة. بمجرد تحرك المال، يضعف موقفك التفاوضي ويصبح أي استرداد رهناً بصياغة العقد. الفحص الأساسي للملكية والتصنيف والرخص يستغرق بضعة أيام.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.

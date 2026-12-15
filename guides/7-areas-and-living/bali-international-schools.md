@@ -1,21 +1,10 @@
----
-title: "International Schools in Bali: Fees, Curricula and Waitlists"
-description: "Bali international school fees for 2026–27 in rupiah: Canggu Community School, Bali Island School, Green School, entry fees, visas and waitlists."
-canonical_url: "https://riserealbali.com/guides/bali-international-schools/"
-language: en
-topics: ["schools", "families", "school fees", "visas", "relocation"]
-areas: ["canggu", "umalas", "sanur", "ubud", "seminyak"]
-last_updated: "2026-09-25"
-author: "Dmitrii Rogov"
----
-
 # International schools in Bali: what a year really costs and how to get a place
 
 > **Short answer**
 >
 > A year at a Bali international school costs about Rp 53–329 million in 2026–27, before one-off fees. Canggu Community School charges Rp 117–272 million, Bali Island School Rp 54.6–301.7 million plus a yearly capital levy, and Green School Rp 185–329 million. Apply 6–12 months ahead.
 
-[Read the full guide](https://riserealbali.com/guides/bali-international-schools/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-international-schools/
 
 ## Key figures
 
@@ -80,3 +69,5 @@ Tuition and fees come from each school's own fee schedule for 2026–27, checked
 - [Cost of Living in Bali: A Monthly Budget by Household](cost-of-living-in-bali.md)
 - [Best Area to Buy Property in Bali: Matching the Area to How You'll Use It](../1-area/best-area-to-buy-property-in-bali.md)
 - [Bali 3-Bedroom Villa Prices: 138 Villas in Data](../5-market-data/bali-3-bedroom-villa-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

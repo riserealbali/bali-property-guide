@@ -1,21 +1,10 @@
----
-title: "Furnished Property in Bali: Turnkey vs Unfurnished Data"
-description: "Furnishing of 212 Bali new-build unit types: turnkey, fully or semi-furnished. Semi-furnished villa m² is 17% cheaper. Rise Real Bali data."
-canonical_url: "https://riserealbali.com/guides/bali-furnished-property-data/"
-language: en
-topics: ["Bali property prices", "research", "furnished", "turnkey", "villas"]
-areas: ["canggu", "uluwatu"]
-last_updated: "2026-10-16"
-author: "Dmitrii Rogov"
----
-
 # Is Bali New-Build Property Sold Furnished? Data From 212 Unit Types
 
 > **Short answer**
 >
 > In the Rise Real Bali database on 16 October 2026, furnishing is stated for 212 unit types: 99 turnkey, 81 fully furnished and 32 semi-furnished. A turnkey villa meter costs Rp 41.6 mn; a semi-furnished one Rp 34.7 mn, 17% less.
 
-[Read the full guide](https://riserealbali.com/guides/bali-furnished-property-data/)
+Source: Rise Real Bali, https://riserealbali.com/guides/bali-furnished-property-data/
 
 ## Key figures
 
@@ -74,3 +63,5 @@ Source: Rise Real Bali project database (Airtable) built from developer price li
 - [Bali Villa With a Private Pool: Price Data by Area](bali-villa-private-pool-data.md)
 - [Bali Apartment vs Villa: Prices, Size and Yield Data](bali-apartment-vs-villa-data.md)
 - [Bali Townhouse and Penthouse Prices in Data](bali-townhouse-penthouse-prices-data.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

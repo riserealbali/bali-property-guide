@@ -1,21 +1,10 @@
----
-title: "Transfer Money Out of Indonesia: Limits, Tax and Papers"
-description: "Moving money out of Indonesia has no cap, but banks now ask for proof above about Rp 448 million. Limits, tax on rent and sales, documents and costs."
-canonical_url: "https://riserealbali.com/guides/transfer-money-out-of-indonesia/"
-language: en
-topics: ["money transfer", "repatriation", "Bank Indonesia", "withholding tax", "selling a villa"]
-areas: []
-last_updated: "2026-10-03"
-author: "Dmitrii Rogov"
----
-
 # How to get your money out of Indonesia: rent, sale proceeds and the paperwork banks want
 
 > **Short answer**
 >
 > Indonesia puts no cap on money leaving the country. Since July 1, 2026, though, your bank must see proof of the deal behind any foreign-currency transfer above about Rp 448 million, and behind purchases above about Rp 179 million of foreign currency in a month (Bank Indonesia, PADG 13 and 15/2026). Keep your lease, withholding slips or sale deed ready.
 
-[Read the full guide](https://riserealbali.com/guides/transfer-money-out-of-indonesia/)
+Source: Rise Real Bali, https://riserealbali.com/guides/transfer-money-out-of-indonesia/
 
 ## Key figures
 
@@ -76,3 +65,5 @@ The thresholds are drawn from the texts and official summaries of PADG 11/2026, 
 - [Rental Income Tax in Indonesia: PPh 26, PHR and Who Pays](../4-owning/indonesia-rental-income-tax.md)
 - [Bali Building Height Limit: The 15 Meter Rule Explained](bali-building-height-limit.md)
 - [Bali Villa Insurance: What It Covers and What It Costs](bali-property-insurance.md)
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali. [Buying property in Bali in four steps](https://riserealbali.com/guides/buyer-journey/)

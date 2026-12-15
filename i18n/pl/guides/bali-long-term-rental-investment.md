@@ -1,21 +1,10 @@
----
-title: "Wynajem długoterminowy na Bali: ile zostaje właścicielowi"
-description: "Wynajem długoterminowy na Bali: ile dają umowy roczne, stopa netto willi za Rp 4 mld, podatek 10% i 20%, zasady umowy i kiedy lepszy jest najem na doby."
-canonical_url: "https://riserealbali.com/pl/guides/bali-long-term-rental-investment/"
-language: pl
-topics: ["wynajem długoterminowy", "wynajem roczny", "wynajem miesięczny", "stopa zwrotu z najmu", "podatek wynajmującego"]
-areas: ["canggu", "pererenan", "seminyak", "ubud", "sanur"]
-last_updated: "2026-10-08"
-author: "Dmitrii Rogov"
----
-
 # Wynajem długoterminowy na Bali jako inwestycja: umowy roczne i miesięczne
 
 > **W skrócie**
 >
 > Willa na Bali wynajmowana na umowy roczne daje w naszym modelu około 8% brutto i 5–6,5% netto. Właściciel płaci podatek zryczałtowany 10% od czynszu brutto, a nierezydent 20%, najemca zaś płaci media. Najem na doby może to pobić, ale oznacza więcej pustych dni i więcej pracy.
 
-[Czytaj dalej](https://riserealbali.com/pl/guides/bali-long-term-rental-investment/)
+Źródło: Rise Real Bali, https://riserealbali.com/pl/poradniki/wynajem-dlugoterminowy-bali/
 
 ## Fakty
 
@@ -45,3 +34,5 @@ Zwykle tak. Prąd rozlicza się według licznika, poza czynszem, po taryfie PLN 
 ### Czy mogę sprzedać willę, w której mieszka najemca?
 
 Tak. Kodeks cywilny (art. 1576) utrzymuje najem w mocy po sprzedaży, chyba że umowa stanowi inaczej. Kupujący przejmuje najemcę i pozostały okres. Jeśli możesz sprzedać wcześniej, wpisz do umowy klauzulę wyjścia i okres wypowiedzenia, zanim podpiszesz.
+
+Rise Real Bali (https://riserealbali.com/) is a real estate agency in Bali.
